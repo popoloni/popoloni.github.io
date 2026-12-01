@@ -1,6 +1,6 @@
 {
-  "release": "13.6",
-  "date": "2026-11-23",
+  "release": "13.7.1",
+  "date": "2026-12-01",
   "baseline_commit": "e4efb753f222f5fdc2264592fbf28c8e26011f83",
   "baseline_payload_file_sha256": "41a6957a298f8b30f5bdf632b5bedc4b01499d03eb2f03d4e7abd7035982d88c",
   "new_topics": [
@@ -346,13 +346,13 @@
       "edition": "First edition",
       "asin": "B0HSPH86CG",
       "summary": "A practical handbook in which engineers define an outcome, delegate a bounded change to a coding agent, observe the work and decide what can be accepted. A reservation service and a Treasury router carry those decisions into implementation, verification, release and recovery.",
-      "scope": "5.6.1 identifies the source manuscript. The author's final KDP metadata names this as first commercial edition. The ASIN and Amazon URL were supplied by the author.",
-      "source": "ESA_Review_5_6_1_20261123.epub",
-      "source_sha256": "f3f70d1d1c327a50b67302f96ecff3822432fc3d4da4030043951708c7051b2f",
-      "print_source": "ESA_Review_5_6_1_7x10_20261123.pdf",
-      "print_source_sha256": "ef4b2d418579145bd83488959ae6db35c9de4e27d280d1be0fd0a18c989273d2",
+      "scope": "First commercial edition, 23 November 2026; production revision 5.6.2, 27 November 2026. Chapter titles, page locators, missions and appendices were checked against this final English PDF and EPUB. The author’s public announcement links the supplied Amazon ASIN.",
+      "source": "ESA_EN_5_6_2.epub",
+      "source_sha256": "7fea4cd90d4432b22e24fa3fde87a1c4d2062e1b5d2f8f97a94535623c21ee24",
+      "print_source": "ESA_EN_5_6_2_7x10.pdf",
+      "print_source_sha256": "876d14f88891b5b4c390d0eb8c283e01fdfc8cd08e8575f07f01d08d9df0d4dc",
       "print_locator_note": "Printed page numbers in the 7 × 10 English edition; TOC on pp. iii–iv.",
-      "metadata_source": "ESA_5_6_1_KDP_Metadata_Copy_Paste.txt",
+      "metadata_source": "ESA_EN_5_6_2_7x10.pdf, copyright page (physical page 2)",
       "cover_provenance": "Author-supplied EPUB, EPUB/media/book.jpg.",
       "chapters": [
         {
@@ -1349,5 +1349,6 @@
       "ndse2_cited_edition": "English 13.7.3, 7 × 10 print edition. Section numbers in ESA refer to this edition. The Atlas NDSE2 companion retains its separate 13.7.1 extraction."
     }
   ],
-  "reading_scope": "Book membership follows the supplied tables of contents. Explicit ESA references give the source locator in the book. Topic assignments, cross-reading and practice links are editorial. The original self-published source cards remain available under the historical edition."
+  "reading_scope": "Book membership follows the supplied tables of contents. Explicit ESA references give the source locator in the book. Topic assignments, cross-reading and practice links are editorial. The original self-published source cards remain available under the historical edition.",
+  "edition_correction_review": "source/edition_correction_review.json"
 }

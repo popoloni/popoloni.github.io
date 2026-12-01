@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "atlas_current.html",
-    "snapshot": "2026-11-23",
-    "site_version": "13.6",
+    "snapshot": "2026-12-01",
+    "site_version": "13.7.1",
     "count": 13,
     "note": "Materialized view of the current audited graph; complete node fields retained. Source inspection and publication status are recorded per item. The builder performs no new empirical validation."
   },
@@ -642,6 +642,696 @@
         "label": "Choosing Practices and Recognizing Their Limits",
         "kind": "published_book_chapter",
         "node_class": "NDSE2_PUBLISHED_EDITION_20261018"
+      }
+    }
+  ],
+  "editorial_relationships": [
+    {
+      "source": "W230",
+      "target": "NDSE2:C02",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Choose outcome measures beyond token counts.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W231",
+      "target": "NDSE2:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Examine maintenance costs beyond immediate functional correctness.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W232",
+      "target": "NDSE2:C06",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Evaluate the provenance of security-remediation claims.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W233",
+      "target": "NDSE2:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Broaden quality assessment beyond passing tests.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W234",
+      "target": "NDSE2:C07",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Study an explicit independent oracle and its specification boundary.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W235",
+      "target": "NDSE2:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Calibrate trust in explanations against independently observable evidence.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W236",
+      "target": "NDSE2:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Allocate review attention to intent and consequential change.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W237",
+      "target": "NDSE2:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Separate agent capability from the quality of human oversight.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W238",
+      "target": "NDSE2:C10",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Design learning checks beyond finished artifacts.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W239",
+      "target": "NDSE2:C10",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Separate completing a task from being able to maintain its result.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W240",
+      "target": "NDSE2:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Keep authorized intent distinct from an agent’s proposal.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W240",
+      "target": "NDSE2:C10",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Assess explainability and ability to modify delivered code.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W241",
+      "target": "NDSE2:C11",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Allow adoption support to respond to different experiences.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W242",
+      "target": "NDSE2:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Separate evidence about hiring flows from claims about job destruction.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W243",
+      "target": "NDSE2:C11",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Agree responsibilities and accountability inside the team.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W244",
+      "target": "NDSE2:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare aggregate economic patterns with team-level adoption evidence.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W245",
+      "target": "NDSE2:C07",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Examine the assumptions behind an evidential conclusion.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W246",
+      "target": "NDSE2:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Evaluate migration quality within its architecture and context.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W247",
+      "target": "NDSE2:C09",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Check freshness and provenance of persistent project knowledge.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W248",
+      "target": "NDSE2:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Separate document quality from design correctness.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W249",
+      "target": "NDSE2:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "State invariants, negative requirements and changes explicitly.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W250",
+      "target": "NDSE2:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Evaluate how harness changes affect agent capability.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W251",
+      "target": "NDSE2:C09",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Distinguish reliable context facts from aspirational constraints.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W252",
+      "target": "NDSE2:C09",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Treat new memory rules as testable hypotheses.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W253",
+      "target": "NDSE2:C09",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Maintain consistent, repository-specific instructions.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W254",
+      "target": "NDSE2:C09",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Verify whether repository guidance is actually followed.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W255",
+      "target": "NDSE2:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Separate stated-task success from latent-defect prevention.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W255",
+      "target": "NDSE2:C07",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "basis": "Independent editorial recommendation based on the source annotation and the chapter outline.",
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Probe failure modes beyond the generator’s own review.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P128",
+      "target": "NDSE2:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Connect behavioral obligations with explicit invariants.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P128",
+      "target": "NDSE2:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare design constraints with downstream quality checks.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P128",
+      "target": "NDSE2:C06",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Use the overview as qualified supply-chain reading.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P128",
+      "target": "NDSE2:C07",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Examine checker expectations and workload coverage.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "NDSE2:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare runtime architecture and provider dependencies.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "NDSE2:C07",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Discuss task-specific evaluations for a changed execution route.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "NDSE2:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Separate serving expense from complete engineering return.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "NDSE2:C02",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare activity counts with accepted outcomes.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "NDSE2:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Discuss review omissions and understanding.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "NDSE2:C09",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Examine ownership when generation is delegated.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "NDSE2:C11",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare solo and organizational coordination constraints.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "NDSE2:C07",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare layered testing with oracle independence.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "NDSE2:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Examine automated review and retained human accountability.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "NDSE2:C09",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Discuss stewardship without reading every generated line.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "NDSE2:C11",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare company workflow roles and coordination.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "NDSE2:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Separate runtime savings from delivered outcomes.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
       }
     }
   ],

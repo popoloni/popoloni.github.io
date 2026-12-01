@@ -1,5 +1,6 @@
-// Static catalogue navigation. A bare URL preserves the original W001-W193 view.
+// Static catalogue navigation. Retired IDs are compatibility routes, not graph records.
 const catalogueFiles={W:'polimi',O:'osmani',P:'pragmatic-engineer',F:'fowler',B:'books',N:'ndse2',R:'reviewed-chapters',PAT:'practices'};
+let atlasRetiredRoute=null;
 const originalNodeDetails=renderNodeDetails;
 renderNodeDetails=function(n,resetScroll=true){
  originalNodeDetails(n,resetScroll);
@@ -47,6 +48,11 @@ renderNodeDetails=function(n,resetScroll=true){
   const u=safeURL(n.r.attributes.latest_version_url);
   if(u){const a=document.createElement('a');a.className='external-link';a.href=u;a.target='_blank';a.rel='noopener noreferrer';a.textContent='Read the superseding expanded article';$('inspectorBody').appendChild(a);}
  }
+ if(atlasRetiredRoute?.target===n.id){
+  const note=document.createElement('p');note.className='micro';note.dataset.retiredRoute=atlasRetiredRoute.source;
+  note.textContent='This identifier was retired. The selected record is its current reading destination; the replacement is editorial and does not transfer a published citation.';
+  $('inspectorBody').appendChild(note);
+ }
 };
 function applyCatalogueURL(search=location.search){
  const urlParams=new URLSearchParams(search);
@@ -58,13 +64,17 @@ function applyCatalogueURL(search=location.search){
   else if(validCollections.length===1&&validCollections[0]==='PAT')S.grouping='family';
   const basis=urlParams.get('chapterBasis');
   if(['mapped','actual'].includes(basis))S.chapterBasis=basis;
-  const group=urlParams.get('group');
+  const requestedGroup=urlParams.get('group');
+  const group=atlasRetiredVolumeAliases[requestedGroup] || requestedGroup;
   const groupLists={theme:allThemeIDs,chapter:allChapterIDs,topic:allTopicIDs,volume:allVolumeIDs,family:allFamilyIDs};
   const groupKeys={theme:'themeFilters',chapter:'chapterFilters',topic:'topicFilters',volume:'volumeFilters',family:'familyFilters'};
   if(groupLists[S.grouping]?.includes(group))S[groupKeys[S.grouping]]=new Set([group]);
   const contexts=(urlParams.get('context')||'').split(',').filter(c=>D.nodeGroups.some(g=>g.id===c));
   if(contexts.length)S.context=new Set(contexts);
-  const n=byID.get(urlParams.get('node'));
+  const requestedNode=urlParams.get('node');
+  const resolvedNode=atlasRetiredNodeAliases[requestedNode] || requestedNode;
+  const n=byID.get(resolvedNode);
+  atlasRetiredRoute=requestedNode!==resolvedNode?{source:requestedNode,target:resolvedNode}:null;
   // Legacy v13 practice URLs omitted their collection. Upgrade those links to
   // the dedicated practice view without leaving the original W corpus active.
   if(n?.r.collection==='PAT'&&!validCollections.length){S.collections=new Set(['PAT']);S.context=new Set();if(!grouping)S.grouping='family';}

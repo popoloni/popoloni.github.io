@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "atlas_current.html",
-    "snapshot": "2026-11-23",
-    "site_version": "13.6",
+    "snapshot": "2026-12-01",
+    "site_version": "13.7.1",
     "count": 7,
     "note": "Materialized view of the current audited graph; complete node fields retained. Source inspection and publication status are recorded per item. The builder performs no new empirical validation."
   },
@@ -348,7 +348,22 @@
         "url_role": "individual_book",
         "publisher": "Packt Publishing",
         "isbn": "9781808766411",
-        "ebook_isbn": "9781808766404"
+        "ebook_isbn": "9781808766404",
+        "publication_verification": {
+          "reviewed_on": "2026-12-01",
+          "isbn": "9781808766411",
+          "sources": [
+            "https://www.oreilly.com/library/view/loop-engineering-for/9781808766411/",
+            "https://github.com/popoloni/loopeng4aiagents"
+          ],
+          "scope": "Publisher identity, title and six chapter titles corroborated; direct Packt page was not retrievable."
+        },
+        "edition_review": {
+          "release": "13.7.1",
+          "reviewed_on": "2026-12-01",
+          "review_path": "source/edition_correction_review.json",
+          "scope": "Confirm Packt as the current loop publication with six chapters; retain the independently documented publication metadata."
+        }
       }
     },
     {
@@ -401,16 +416,44 @@
         "cover_alt": "Engineering Software with Agentic AI by Enrico Papalini",
         "amazon_url": "https://www.amazon.com/dp/B0HSPH86CG",
         "amazon_asin": "B0HSPH86CG",
-        "amazon_verification": "Exact product destination supplied by the author.",
+        "amazon_verification": "The exact Amazon ASIN supplied by the author is also linked from the author’s public publication announcement. Direct Amazon product fields were not retrievable.",
         "title": "Engineering Software with Agentic AI",
         "subtitle": "Reliable Change with Coding Agents",
         "author": "Enrico Papalini",
         "edition_number": "1",
         "status": "Published",
         "chapter_count": 12,
-        "metadata_source": "ESA_Review_5_6_1_20261123.epub",
+        "metadata_source": "ESA_EN_5_6_2.epub; ESA_EN_5_6_2_7x10.pdf, copyright page and Contents pp. iii–iv",
         "url": "https://www.amazon.com/dp/B0HSPH86CG",
-        "url_role": "individual_book"
+        "url_role": "individual_book",
+        "production_revision": "5.6.2",
+        "production_revision_date": "2026-11-27",
+        "source_verification": {
+          "reviewed_on": "2026-12-01",
+          "files": [
+            {
+              "name": "ESA_EN_5_6_2.epub",
+              "sha256": "7fea4cd90d4432b22e24fa3fde87a1c4d2062e1b5d2f8f97a94535623c21ee24",
+              "bytes": 3980443
+            },
+            {
+              "name": "ESA_EN_5_6_2_7x10.pdf",
+              "sha256": "876d14f88891b5b4c390d0eb8c283e01fdfc8cd08e8575f07f01d08d9df0d4dc",
+              "bytes": 1435544
+            }
+          ],
+          "scope": "Final English print and EPUB titles, locators, chapter scope, missions and appendices checked; existing classification remains valid."
+        },
+        "publication_date": "2026-11-23",
+        "imprint": "Independently published",
+        "isbn_7x10": "9798145287479",
+        "publisher": "Independently published",
+        "edition_review": {
+          "release": "13.7.1",
+          "reviewed_on": "2026-12-01",
+          "review_path": "source/edition_correction_review.json",
+          "scope": "Verify published ESA identity and structure against final production revision 5.6.2; preserve first edition and chapter text."
+        }
       }
     }
   ],
@@ -780,13 +823,6 @@
       "source_locator": "Author-supplied Packt interior, copyright page (unnumbered), paragraph above the ISBN and disclaimer."
     },
     {
-      "source": "PUB:V11:V05",
-      "target": "PUB:PACKT",
-      "relation": "BOOK_EDITION_SUCCESSOR",
-      "rationale": "The author designates the Packt book as the current Loop Engineering catalogue entry.",
-      "source_locator": "Author instruction and the two edition records"
-    },
-    {
       "source": "ESA:M:G1",
       "target": "PUB:ESA",
       "relation": "BOOK_SUPPLEMENT_OF",
@@ -1058,6 +1094,13 @@
       "relation": "BOOK_CITES_CHAPTER",
       "rationale": "References the versioned example of an external CLI loop and its controlled local runtime.",
       "source_locator": "Working glossary, “Terminology across the books”, final paragraph; reference 92"
+    },
+    {
+      "source": "NDSE2:S13.06",
+      "target": "PUB:PACKT",
+      "relation": "BOOK_RELATED_READING",
+      "rationale": "The current loop-engineering book is Packt. This updates further-reading navigation while preserving the original manuscript citation only in the correction audit.",
+      "source_locator": "Current published Packt volume, verified table of contents"
     }
   ],
   "practice_relationships": []

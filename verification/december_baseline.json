@@ -1,0 +1,3072 @@
+{
+  "commit": "02ec3faa823ddc4091ac50384a6f1984c938c8b2",
+  "branch": "main",
+  "files": [
+    {
+      "path": ".nojekyll",
+      "git_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "live_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "AGGIORNARE_v13_6.md",
+      "git_sha256": "18fe6723d668516f0321d093fe76e5c28d242ad44c9dcb396c1eb1ae0120151b",
+      "live_sha256": "18fe6723d668516f0321d093fe76e5c28d242ad44c9dcb396c1eb1ae0120151b",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "ATTRIBUTION.md",
+      "git_sha256": "e33610c2c64da89d423d32a147fcde416bfa920edfe36617929d861ae3745bea",
+      "live_sha256": "e33610c2c64da89d423d32a147fcde416bfa920edfe36617929d861ae3745bea",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "DEPLOYMENT.md",
+      "git_sha256": "eaa6d2199372e63150cae43b46748005d228ce83105e83f007beb32bf286739d",
+      "live_sha256": "eaa6d2199372e63150cae43b46748005d228ce83105e83f007beb32bf286739d",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "README.md",
+      "git_sha256": "03ac572d2062c5eb784e5f1a40e5fa859bec7f46e8fba060189fa5699668c73b",
+      "live_sha256": "03ac572d2062c5eb784e5f1a40e5fa859bec7f46e8fba060189fa5699668c73b",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "SHA256SUMS.txt",
+      "git_sha256": "858f6fa22330d905fafba08ecddb99768869cb537b314993e9fef82ef2acbc08",
+      "live_sha256": "858f6fa22330d905fafba08ecddb99768869cb537b314993e9fef82ef2acbc08",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "UPDATE_20261018.html",
+      "git_sha256": "1577279eda268d699e07f35a0d86d5d1da66386048d9f4290a96c8811ce5089c",
+      "live_sha256": "1577279eda268d699e07f35a0d86d5d1da66386048d9f4290a96c8811ce5089c",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "UPDATE_v13_1_20261018.html",
+      "git_sha256": "d42b4395c3c84b93f304b49b3f46b67f789d0dfa7d7f7af14cc9f878254d2ff7",
+      "live_sha256": "d42b4395c3c84b93f304b49b3f46b67f789d0dfa7d7f7af14cc9f878254d2ff7",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "UPDATE_v13_2_20261018.html",
+      "git_sha256": "6dd74e4c1aa18718a39546fccb6e30ea7761f3bba1b87ff4b50067a33701bbe7",
+      "live_sha256": "6dd74e4c1aa18718a39546fccb6e30ea7761f3bba1b87ff4b50067a33701bbe7",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "UPDATE_v13_3_20261106.html",
+      "git_sha256": "6fb49796e2c9514e70186f5b7a0463e1c64cd2d74cfa2671bbeeddf057945bb5",
+      "live_sha256": "6fb49796e2c9514e70186f5b7a0463e1c64cd2d74cfa2671bbeeddf057945bb5",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "UPDATE_v13_4_20261106.html",
+      "git_sha256": "9dd3e63932d427fae57ab26e151ff7bbe2bc6105ee50ca4186e2f1ca834c54c8",
+      "live_sha256": "9dd3e63932d427fae57ab26e151ff7bbe2bc6105ee50ca4186e2f1ca834c54c8",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "UPDATE_v13_5_20261107.html",
+      "git_sha256": "c077966863f5277a35d978374fbb290623fdd64fe3f1fb946bd876276c3f6faa",
+      "live_sha256": "c077966863f5277a35d978374fbb290623fdd64fe3f1fb946bd876276c3f6faa",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "UPDATE_v13_6_20261123.html",
+      "git_sha256": "416f2182a7a5f3b4bb4ce173c6046e97764c0078fe894eddf1e6e338d8f0c296",
+      "live_sha256": "416f2182a7a5f3b4bb4ce173c6046e97764c0078fe894eddf1e6e338d8f0c296",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "about.html",
+      "git_sha256": "fe009feb81a1c26e9aec9830d1534d7b1b786fb9b455eb3b142e051e45c40dd0",
+      "live_sha256": "fe009feb81a1c26e9aec9830d1534d7b1b786fb9b455eb3b142e051e45c40dd0",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "assets/atlas-preview.webp",
+      "git_sha256": "3d8c9c1ee73a5941b6e0a84c38d06d23e6d7bc90c46c5d89eec6ff54c546e4f9",
+      "live_sha256": "3d8c9c1ee73a5941b6e0a84c38d06d23e6d7bc90c46c5d89eec6ff54c546e4f9",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "assets/books.css",
+      "git_sha256": "95dfbca7bcd3f79b10e42dafbfdee1f39efcbcb4bdc1af2ef6dd28053b9dbc0e",
+      "live_sha256": "95dfbca7bcd3f79b10e42dafbfdee1f39efcbcb4bdc1af2ef6dd28053b9dbc0e",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "assets/books/NDSE2_cover.jpg",
+      "git_sha256": "d567a4293c156dcb7060ccc66800897e27c286736460a088c47cce0de016428e",
+      "live_sha256": "d567a4293c156dcb7060ccc66800897e27c286736460a088c47cce0de016428e",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "assets/books/NDseries.png",
+      "git_sha256": "e04c7dff813fe97935c4412c70c837876290a6ab2c578f6669e4fe9ceb159d08",
+      "live_sha256": "e04c7dff813fe97935c4412c70c837876290a6ab2c578f6669e4fe9ceb159d08",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "assets/books/engineering-software-agentic-ai.jpg",
+      "git_sha256": "c3491b8ed564b52cbc0303b355c9961e79259c820c35c262354c91197874a071",
+      "live_sha256": "c3491b8ed564b52cbc0303b355c9961e79259c820c35c262354c91197874a071",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "assets/books/loop-engineering-packt.jpg",
+      "git_sha256": "f7ecea19bb214716965b6fc4d38772ea5984e7cb3fe9d503e61353390f193df3",
+      "live_sha256": "f7ecea19bb214716965b6fc4d38772ea5984e7cb3fe9d503e61353390f193df3",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "assets/catalogues.js",
+      "git_sha256": "87bab662b9c8ddcdc4298ab0bef369617572dee505cdc67f58f9fcb4c208079e",
+      "live_sha256": "87bab662b9c8ddcdc4298ab0bef369617572dee505cdc67f58f9fcb4c208079e",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "assets/enrico-papalini.jpg",
+      "git_sha256": "cecd6882e47da30bc362fa23d367fd0e3755ee81fc80a9b2f601694f801b048f",
+      "live_sha256": "cecd6882e47da30bc362fa23d367fd0e3755ee81fc80a9b2f601694f801b048f",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "assets/practice-links.css",
+      "git_sha256": "f5fa9a3a955bc1138b37f9cedb8baa54c2f8004a2907ad47d83a069caab6c667",
+      "live_sha256": "f5fa9a3a955bc1138b37f9cedb8baa54c2f8004a2907ad47d83a069caab6c667",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "assets/site.css",
+      "git_sha256": "6c6e37ea97979d65b4bf040fd35d6a9ed43881921a8f9a5fba48a56349ed2c6b",
+      "live_sha256": "6c6e37ea97979d65b4bf040fd35d6a9ed43881921a8f9a5fba48a56349ed2c6b",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "attribution.html",
+      "git_sha256": "e77690f7f02e5d52b38668238862a749895ef20c4effb36640f941cd8ff7431a",
+      "live_sha256": "e77690f7f02e5d52b38668238862a749895ef20c4effb36640f941cd8ff7431a",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/books.html",
+      "git_sha256": "eb5fd871d75be641b96d143811a9093232f762a387cb8e1ba286155760decc34",
+      "live_sha256": "eb5fd871d75be641b96d143811a9093232f762a387cb8e1ba286155760decc34",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/chapters.html",
+      "git_sha256": "8e9c0e3cbd13e2ad209cb60d0d29c9f6145d6d298cc29d3a21b0da8317e96d71",
+      "live_sha256": "8e9c0e3cbd13e2ad209cb60d0d29c9f6145d6d298cc29d3a21b0da8317e96d71",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/chapters/c01.html",
+      "git_sha256": "95dc3a2cee4f1d5f8f923113afd3d78e9e03d495b9f4f25088c7da0e1be86da6",
+      "live_sha256": "95dc3a2cee4f1d5f8f923113afd3d78e9e03d495b9f4f25088c7da0e1be86da6",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/chapters/c02.html",
+      "git_sha256": "0a5226a6c6685bba924f95c9301892ed1119fcb5f85a96616993f1678b751708",
+      "live_sha256": "0a5226a6c6685bba924f95c9301892ed1119fcb5f85a96616993f1678b751708",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/chapters/c03.html",
+      "git_sha256": "4716f627bb5634ca47ef2ea763935c4e47fa8afb7eb3c8cdf693bdd8d7f39bdc",
+      "live_sha256": "4716f627bb5634ca47ef2ea763935c4e47fa8afb7eb3c8cdf693bdd8d7f39bdc",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/chapters/c04.html",
+      "git_sha256": "2f10e450817831d50a0f2c9db4068248343e991d2c8ce0356f98138af5540e58",
+      "live_sha256": "2f10e450817831d50a0f2c9db4068248343e991d2c8ce0356f98138af5540e58",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/chapters/c05.html",
+      "git_sha256": "df03187b7bcbfa5ca2a606d76a41c19ec38fcb4c3e940a1b42c7ce1efb6afffb",
+      "live_sha256": "df03187b7bcbfa5ca2a606d76a41c19ec38fcb4c3e940a1b42c7ce1efb6afffb",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/chapters/c06.html",
+      "git_sha256": "e782f35c301b095dad25dfa4d9a55d7911f093035b5a0c88a5212eef331d549c",
+      "live_sha256": "e782f35c301b095dad25dfa4d9a55d7911f093035b5a0c88a5212eef331d549c",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/chapters/c07.html",
+      "git_sha256": "44c418af2036c482dd70eeaa22f5697b0296221911a1b21cce4ac440a0d79542",
+      "live_sha256": "44c418af2036c482dd70eeaa22f5697b0296221911a1b21cce4ac440a0d79542",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/chapters/c08.html",
+      "git_sha256": "8ff3c8d489679acba57904cc622481d96b2e2dcca4152e99e40ee470c0d96dcc",
+      "live_sha256": "8ff3c8d489679acba57904cc622481d96b2e2dcca4152e99e40ee470c0d96dcc",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/chapters/c09.html",
+      "git_sha256": "eff1a8ca020cf28c88dc3e54e9f96052043b36924250d3b808631908ebf9e985",
+      "live_sha256": "eff1a8ca020cf28c88dc3e54e9f96052043b36924250d3b808631908ebf9e985",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/chapters/c10.html",
+      "git_sha256": "f376b02dc5c6a7966f2f1f847f29a80ba848c73edacc5e6cedad90d7cb138d3b",
+      "live_sha256": "f376b02dc5c6a7966f2f1f847f29a80ba848c73edacc5e6cedad90d7cb138d3b",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/chapters/c11.html",
+      "git_sha256": "3f47535973443f53c7bfd06079c9b561b348466a8204435630e530d09fd809a5",
+      "live_sha256": "3f47535973443f53c7bfd06079c9b561b348466a8204435630e530d09fd809a5",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/chapters/c12.html",
+      "git_sha256": "f5fa9b8dbccaf7abdac658ac4eda995ebac3f87410943c068bdf94e00eef7153",
+      "live_sha256": "f5fa9b8dbccaf7abdac658ac4eda995ebac3f87410943c068bdf94e00eef7153",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/chapters/c13.html",
+      "git_sha256": "8a6a0410b4778646898960398395d59a086a555ad061f3fe11811f805f44ffaf",
+      "live_sha256": "8a6a0410b4778646898960398395d59a086a555ad061f3fe11811f805f44ffaf",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/fowler.html",
+      "git_sha256": "c8e6a981d37b42c24841e88c572a56fd38e94a25983eb8ce0ef29502996c8507",
+      "live_sha256": "c8e6a981d37b42c24841e88c572a56fd38e94a25983eb8ce0ef29502996c8507",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/index.html",
+      "git_sha256": "40b2b19cd9f0004bf8664fa6bb3d2ecd59b27c3e3566e3617c54928a78b7e336",
+      "live_sha256": "40b2b19cd9f0004bf8664fa6bb3d2ecd59b27c3e3566e3617c54928a78b7e336",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/ndse2.html",
+      "git_sha256": "6f4039d9ccec2012fa9f24390d3bd95e78fb0a2acfb53f527e885f5f0d3b0115",
+      "live_sha256": "6f4039d9ccec2012fa9f24390d3bd95e78fb0a2acfb53f527e885f5f0d3b0115",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/occurrences.html",
+      "git_sha256": "102c2e107b740a8403118e877eed7b093ee5b48f4f0d53ab3a590d8b5d2745c1",
+      "live_sha256": "102c2e107b740a8403118e877eed7b093ee5b48f4f0d53ab3a590d8b5d2745c1",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/osmani.html",
+      "git_sha256": "fa9db3bfac5959b3a7e6a6118e1b9e2b42f0e9c8e46a70ae2922fbf33627e43a",
+      "live_sha256": "fa9db3bfac5959b3a7e6a6118e1b9e2b42f0e9c8e46a70ae2922fbf33627e43a",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/polimi.html",
+      "git_sha256": "537eedfc71c58111740af4b11c2f386939f0946c88acea30947c4905076909ee",
+      "live_sha256": "537eedfc71c58111740af4b11c2f386939f0946c88acea30947c4905076909ee",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/practice-map.html",
+      "git_sha256": "273f7c1bc5746a23c4e1d538f3283ce62beed24c43b1c02fad29abce2d65804b",
+      "live_sha256": "273f7c1bc5746a23c4e1d538f3283ce62beed24c43b1c02fad29abce2d65804b",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/practices.html",
+      "git_sha256": "c334486ee0bcf8215d1d96ff8b1731dbd01fc795240c01850a0feb46882e61cf",
+      "live_sha256": "c334486ee0bcf8215d1d96ff8b1731dbd01fc795240c01850a0feb46882e61cf",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/pragmatic-engineer.html",
+      "git_sha256": "a4e759943ff8be3a75f1161f5ebc4060ed9e362da7747fa2c4fb170adba0f8cf",
+      "live_sha256": "a4e759943ff8be3a75f1161f5ebc4060ed9e362da7747fa2c4fb170adba0f8cf",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/reviewed-chapters.html",
+      "git_sha256": "e297fd7b24e8e843ee6bbb161cf1593008acc4533ef09caa570a3809e1aaba55",
+      "live_sha256": "e297fd7b24e8e843ee6bbb161cf1593008acc4533ef09caa570a3809e1aaba55",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/streams.html",
+      "git_sha256": "a0b60e7f47d4b278d34858cda0cd27227f06db50eedb2ee9f9617109dabb4d0f",
+      "live_sha256": "a0b60e7f47d4b278d34858cda0cd27227f06db50eedb2ee9f9617109dabb4d0f",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/streams/code-quality-security.html",
+      "git_sha256": "b736bc03c19260647eb6f12be66f8223aa8f76cda465ec94d38a6b86794c288a",
+      "live_sha256": "b736bc03c19260647eb6f12be66f8223aa8f76cda465ec94d38a6b86794c288a",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/streams/economics.html",
+      "git_sha256": "bdf2fb08e13ee3fdd2208f5b924ee46b9a7154411347fffc36123748f148b275",
+      "live_sha256": "bdf2fb08e13ee3fdd2208f5b924ee46b9a7154411347fffc36123748f148b275",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/streams/engineering-structure.html",
+      "git_sha256": "cd2a8d523b7c880578023c544960b15e4e7f8bbcfe58763681dddaa04449ee3f",
+      "live_sha256": "cd2a8d523b7c880578023c544960b15e4e7f8bbcfe58763681dddaa04449ee3f",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/streams/jobs-roles.html",
+      "git_sha256": "c96ae90ed92e7cdc125dc21e9e768d2cd68e3fff759a725f1358f64a7e9f75c4",
+      "live_sha256": "c96ae90ed92e7cdc125dc21e9e768d2cd68e3fff759a725f1358f64a7e9f75c4",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/streams/productivity.html",
+      "git_sha256": "78cf54acababce6dfec5b379ee012b39bf2bc0598cc5c1e10b00963bfc38dc2f",
+      "live_sha256": "78cf54acababce6dfec5b379ee012b39bf2bc0598cc5c1e10b00963bfc38dc2f",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/streams/skills-learning.html",
+      "git_sha256": "a5ae775e76ec5d8b6dd8a17bc2bc8206103af41530a3ed6a6e2773203217fda2",
+      "live_sha256": "a5ae775e76ec5d8b6dd8a17bc2bc8206103af41530a3ed6a6e2773203217fda2",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/streams/system-knowledge-memory.html",
+      "git_sha256": "2fdac5a06f69ee0941ba662e2a856e388946c2cb599fff105f2d7e24b3d5ee19",
+      "live_sha256": "2fdac5a06f69ee0941ba662e2a856e388946c2cb599fff105f2d7e24b3d5ee19",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/streams/verification-review.html",
+      "git_sha256": "eb3d2822d16af60d4237291ae2f8968420a0457a422ce33cbf07dafb10b38492",
+      "live_sha256": "eb3d2822d16af60d4237291ae2f8968420a0457a422ce33cbf07dafb10b38492",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/streams/what-agents-can-do.html",
+      "git_sha256": "c1bf3b2d9cf24e4f52af5a9b811a16eaa9d808584f24dcfe0aabbd3de8e6fa4c",
+      "live_sha256": "c1bf3b2d9cf24e4f52af5a9b811a16eaa9d808584f24dcfe0aabbd3de8e6fa4c",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics.html",
+      "git_sha256": "43ad3dc8410435b7b4c134736e5ff2a8c00af1e66863d7a80894391fcce27dd6",
+      "live_sha256": "43ad3dc8410435b7b4c134736e5ff2a8c00af1e66863d7a80894391fcce27dd6",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/agent-context-and-persistent-memory.html",
+      "git_sha256": "f0800358cd0eaca56b6cef1e2e668b701742e1e34430db7436803802d5822567",
+      "live_sha256": "f0800358cd0eaca56b6cef1e2e668b701742e1e34430db7436803802d5822567",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/agent-failure-and-escalation.html",
+      "git_sha256": "67a4174cf165ae23c7aef04f5846ce5c60f085fde1f9222ea40572f08b2e0cd1",
+      "live_sha256": "67a4174cf165ae23c7aef04f5846ce5c60f085fde1f9222ea40572f08b2e0cd1",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/ai-as-reviewer.html",
+      "git_sha256": "e2dff376832a45e0b4c0b9b599ee93ae17c8327d3816f054714d9da31b84dd09",
+      "live_sha256": "e2dff376832a45e0b4c0b9b599ee93ae17c8327d3816f054714d9da31b84dd09",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/architecture-and-modularity.html",
+      "git_sha256": "8f0692b084ba135a6162ae482e0d5bdb6a45e2b7918e0937f12e1070c7858aff",
+      "live_sha256": "8f0692b084ba135a6162ae482e0d5bdb6a45e2b7918e0937f12e1070c7858aff",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/automation-bias-and-trust.html",
+      "git_sha256": "c08bf1bd8f38f477e620c46cde4e8032f72a216d92e20f21d7e172d27ba62138",
+      "live_sha256": "c08bf1bd8f38f477e620c46cde4e8032f72a216d92e20f21d7e172d27ba62138",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/benchmarks-and-construct-validity.html",
+      "git_sha256": "1e85480f6dc5c7d13e6478c70f394f84c18065c08dfef7858ce0f3c19c8c3073",
+      "live_sha256": "1e85480f6dc5c7d13e6478c70f394f84c18065c08dfef7858ce0f3c19c8c3073",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/code-reuse-and-duplication.html",
+      "git_sha256": "dac36f40b9b18badd635fe915c9f8d840deae66e87d9d8c16767d7e83c7e85d5",
+      "live_sha256": "dac36f40b9b18badd635fe915c9f8d840deae66e87d9d8c16767d7e83c7e85d5",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/cognitive-offloading-and-skill-debt.html",
+      "git_sha256": "63a41dc902f76c8cf86b9b3a0f487d985d1e5ea90cafd273949e115894922b90",
+      "live_sha256": "63a41dc902f76c8cf86b9b3a0f487d985d1e5ea90cafd273949e115894922b90",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/compatibility-replay-and-decision-history.html",
+      "git_sha256": "39241bf41542779b7f5fd059cee122507a6bae239eb2259321b1c64d775fc705",
+      "live_sha256": "39241bf41542779b7f5fd059cee122507a6bae239eb2259321b1c64d775fc705",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/concurrency-and-idempotency.html",
+      "git_sha256": "27a15978e57e55f93bf8ef491b711f4b99db3627dec920ea1bf6c8d6e4fa3272",
+      "live_sha256": "27a15978e57e55f93bf8ef491b711f4b99db3627dec920ea1bf6c8d6e4fa3272",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/controlled-productivity-evidence.html",
+      "git_sha256": "2f55d4211bbacc10e2496fe7ae1bbc43ac9229708ed5336913ed5a4f720da637",
+      "live_sha256": "2f55d4211bbacc10e2496fe7ae1bbc43ac9229708ed5336913ed5a4f720da637",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/dataset-provenance-and-dependency.html",
+      "git_sha256": "5c46f62bd429d149df7028686d14c66fda95614e1ed7efad362c6e60059e56a6",
+      "live_sha256": "5c46f62bd429d149df7028686d14c66fda95614e1ed7efad362c6e60059e56a6",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/delegated-authority-and-action-budgets.html",
+      "git_sha256": "e991a2e57e3702bba34d9c56c8504edf13ef98cc9004f99d559ceb3a1bee26e6",
+      "live_sha256": "e991a2e57e3702bba34d9c56c8504edf13ef98cc9004f99d559ceb3a1bee26e6",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/dependencies-and-agent-supply-chain.html",
+      "git_sha256": "dd6b9cfb9ee227ae7f490378947eabee46574a0f0edd2b622db8ed01accc00f2",
+      "live_sha256": "dd6b9cfb9ee227ae7f490378947eabee46574a0f0edd2b622db8ed01accc00f2",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/developer-workflow-and-adoption.html",
+      "git_sha256": "da90026bdb00d79d063e071f6f2e17170d6d751d48f71c888c23f65383ef62e1",
+      "live_sha256": "da90026bdb00d79d063e071f6f2e17170d6d751d48f71c888c23f65383ef62e1",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/economic-costs-and-return.html",
+      "git_sha256": "76de7e9c97ab87102d26db633ba6d1950a1fd1ccb7039ce70272613e51b816e6",
+      "live_sha256": "76de7e9c97ab87102d26db633ba6d1950a1fd1ccb7039ce70272613e51b816e6",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/employment-and-early-career-roles.html",
+      "git_sha256": "db07b986f0f6894b8ce161430ac431415044254e6b6a392cd5db0a29a0d80762",
+      "live_sha256": "db07b986f0f6894b8ce161430ac431415044254e6b6a392cd5db0a29a0d80762",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/evaluation-methodology-and-baselines.html",
+      "git_sha256": "335b9870b150eacc4afae1baa0ae42ce257022f32db505dc670bf1db6fee20c7",
+      "live_sha256": "335b9870b150eacc4afae1baa0ae42ce257022f32db505dc670bf1db6fee20c7",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/expect-delegate-observe-decide-edod.html",
+      "git_sha256": "8387957bb53c66b7083dc2b459312b4a69fbdcac896c4c48220755467f60c135",
+      "live_sha256": "8387957bb53c66b7083dc2b459312b4a69fbdcac896c4c48220755467f60c135",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/human-agent-collaboration.html",
+      "git_sha256": "08d9d99a37a626498fcf586830186074c965d75afad5103a27c8920b19af6db9",
+      "live_sha256": "08d9d99a37a626498fcf586830186074c965d75afad5103a27c8920b19af6db9",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/human-cognitive-load.html",
+      "git_sha256": "d2ad6ee70647ad7cd6b15545f0acac0b7beef2d2f6aa587c3035672d244f7972",
+      "live_sha256": "d2ad6ee70647ad7cd6b15545f0acac0b7beef2d2f6aa587c3035672d244f7972",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/independent-verification-and-oracles.html",
+      "git_sha256": "9c2ead3353d0354923217da8f73f139b085afbee5deeaf956ecf85d07b30b8e8",
+      "live_sha256": "9c2ead3353d0354923217da8f73f139b085afbee5deeaf956ecf85d07b30b8e8",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/long-running-agent-execution.html",
+      "git_sha256": "7e1d3eb39d4588dabb6f9fc65f1c4a2916eddd5bc1146a9078cf6fbdc767db21",
+      "live_sha256": "7e1d3eb39d4588dabb6f9fc65f1c4a2916eddd5bc1146a9078cf6fbdc767db21",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/onboarding-and-developer-fluency.html",
+      "git_sha256": "db7489687fc92221fe92c6a2e0ab3a307ee20608ee7dc0072adaf771dc399d5d",
+      "live_sha256": "db7489687fc92221fe92c6a2e0ab3a307ee20608ee7dc0072adaf771dc399d5d",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/operational-diagnosis-and-recovery.html",
+      "git_sha256": "cf1a962848a08d2e3dad1c243ced44fdb1dd982efe213585fcfc401b0b28fb88",
+      "live_sha256": "cf1a962848a08d2e3dad1c243ced44fdb1dd982efe213585fcfc401b0b28fb88",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/output-versus-shipped-value.html",
+      "git_sha256": "5958d697cca54cb4631515711615487022f6b63781e32cdb3a6cae5e276ed751",
+      "live_sha256": "5958d697cca54cb4631515711615487022f6b63781e32cdb3a6cae5e276ed751",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/ownership-and-knowledge-transfer.html",
+      "git_sha256": "6a39a27129cfa088bbbc19dd99ad6918158113b3a79415d322a508d39c19541f",
+      "live_sha256": "6a39a27129cfa088bbbc19dd99ad6918158113b3a79415d322a508d39c19541f",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/prompt-injection-and-malicious-tools.html",
+      "git_sha256": "588bfbd050043264ec1d178ffefe69c728b13c0bfaecbb32767e5f4b1daa621e",
+      "live_sha256": "588bfbd050043264ec1d178ffefe69c728b13c0bfaecbb32767e5f4b1daa621e",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/remote-work-and-apprenticeship.html",
+      "git_sha256": "7b1155da55e3ff5e27b37b2c6acd5e6055a9973363cdf19d1f655223b18cf726",
+      "live_sha256": "7b1155da55e3ff5e27b37b2c6acd5e6055a9973363cdf19d1f655223b18cf726",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/review-capacity-and-maintainers.html",
+      "git_sha256": "5ee35505d1630673d23241b6cdf64058e1b1791f3f9087088ec3a204d8ffb151",
+      "live_sha256": "5ee35505d1630673d23241b6cdf64058e1b1791f3f9087088ec3a204d8ffb151",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/skills-formation-and-teaching.html",
+      "git_sha256": "2f1a277240e01698eab58d807257d23b00907a532780512f63d1458c8ed34c28",
+      "live_sha256": "2f1a277240e01698eab58d807257d23b00907a532780512f63d1458c8ed34c28",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/specifications-and-governance.html",
+      "git_sha256": "5b2f5523fa1265ca689854a9471024149053e3a700a02fd52d73d3152fedd051",
+      "live_sha256": "5b2f5523fa1265ca689854a9471024149053e3a700a02fd52d73d3152fedd051",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/system-understanding-and-rationale.html",
+      "git_sha256": "662de3710c9cde8eaaa63ec01c2f199189071dcf9aa45b7ffc84c0531d209226",
+      "live_sha256": "662de3710c9cde8eaaa63ec01c2f199189071dcf9aa45b7ffc84c0531d209226",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/technical-debt-and-complexity.html",
+      "git_sha256": "2759fab41337d2da922505285d1ad2d57d40f646fd32bedfd99c1ca887637368",
+      "live_sha256": "2759fab41337d2da922505285d1ad2d57d40f646fd32bedfd99c1ca887637368",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/topics/vulnerability-and-secure-code.html",
+      "git_sha256": "4506990074d026cd9d2de67a179000a226862d93c8effb8bdcf161c0e2948b91",
+      "live_sha256": "4506990074d026cd9d2de67a179000a226862d93c8effb8bdcf161c0e2948b91",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/volumes.html",
+      "git_sha256": "6c982bdb528bea66a4ae760628d361d34a3ea7562efe124cc807c6cb15232d7c",
+      "live_sha256": "6c982bdb528bea66a4ae760628d361d34a3ea7562efe124cc807c6cb15232d7c",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/volumes/v01.html",
+      "git_sha256": "9f13beadf85b776681a11c86f5c25b4ce2185e751f8f3dcb0baba1c1ec9f1820",
+      "live_sha256": "9f13beadf85b776681a11c86f5c25b4ce2185e751f8f3dcb0baba1c1ec9f1820",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/volumes/v02.html",
+      "git_sha256": "5dc8ce94a0b103e3a137fa4f34bb9e27a7d15b79edb9ec135ab64cb00e2d7dbf",
+      "live_sha256": "5dc8ce94a0b103e3a137fa4f34bb9e27a7d15b79edb9ec135ab64cb00e2d7dbf",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/volumes/v03.html",
+      "git_sha256": "1bdd7c5a0605e46db6442a0b636c0959b0650c8120816cb59148d6baec0a4e50",
+      "live_sha256": "1bdd7c5a0605e46db6442a0b636c0959b0650c8120816cb59148d6baec0a4e50",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/volumes/v04.html",
+      "git_sha256": "6a5c7366556944b17bad23c9472826fbf45e7c6579acc3dc29d74c6cd407e111",
+      "live_sha256": "6a5c7366556944b17bad23c9472826fbf45e7c6579acc3dc29d74c6cd407e111",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/volumes/v05-h.html",
+      "git_sha256": "5db93b5208e88f80784389d604169054627e515b89804776a3fa4dbf336503e5",
+      "live_sha256": "5db93b5208e88f80784389d604169054627e515b89804776a3fa4dbf336503e5",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/volumes/v05.html",
+      "git_sha256": "e0ba321ba56eb240d58f98b9fcb47e9b07255faed57522e90d688e8e3fafdb04",
+      "live_sha256": "e0ba321ba56eb240d58f98b9fcb47e9b07255faed57522e90d688e8e3fafdb04",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/volumes/v06.html",
+      "git_sha256": "54e115a1018c2d731226e4b813522eae26fa5818eca21d302c13fd26dc2ca064",
+      "live_sha256": "54e115a1018c2d731226e4b813522eae26fa5818eca21d302c13fd26dc2ca064",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "catalogues/volumes/v07.html",
+      "git_sha256": "247a542ecd8cbd0a6d85516e34999517712fc941153cd0a451b1f29f8b6f278a",
+      "live_sha256": "247a542ecd8cbd0a6d85516e34999517712fc941153cd0a451b1f29f8b6f278a",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogue-data.zip",
+      "git_sha256": "c38cf1151b9e7799823bbe825919b2a2a70f50a3264b2a6875c856fec67a2a71",
+      "live_sha256": "c38cf1151b9e7799823bbe825919b2a2a70f50a3264b2a6875c856fec67a2a71",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/all-sources.csv",
+      "git_sha256": "f258dd3e786fde3fca4e6007c8afefa04efdc59fb9638ce9961f76f27b0ecb73",
+      "live_sha256": "f258dd3e786fde3fca4e6007c8afefa04efdc59fb9638ce9961f76f27b0ecb73",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/all-sources.json",
+      "git_sha256": "3fdeb0de8dd95f35663f6a4c9e01c119de879cfd6b7fa6425e2e4f108c86ed0e",
+      "live_sha256": "3fdeb0de8dd95f35663f6a4c9e01c119de879cfd6b7fa6425e2e4f108c86ed0e",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/books.csv",
+      "git_sha256": "c8543355e5d49847405f8ea62a4ceea42b5e8ab18b2a19e1038b2ddeabc71b29",
+      "live_sha256": "c8543355e5d49847405f8ea62a4ceea42b5e8ab18b2a19e1038b2ddeabc71b29",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/books.json",
+      "git_sha256": "2036df9557fca66a3c072f9d3a65710d30b25d5eaf0f8ec9b6725ab49edbbeb4",
+      "live_sha256": "2036df9557fca66a3c072f9d3a65710d30b25d5eaf0f8ec9b6725ab49edbbeb4",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/fowler.csv",
+      "git_sha256": "1a9ed90fa2da92e3b32c7d393f7810960da66d8da516c02333b8fcc2aff8f9a8",
+      "live_sha256": "1a9ed90fa2da92e3b32c7d393f7810960da66d8da516c02333b8fcc2aff8f9a8",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/fowler.json",
+      "git_sha256": "1bef063623a613e2ee4378473f5baf1bb2266ca9580809fec6258f5e58332c51",
+      "live_sha256": "1bef063623a613e2ee4378473f5baf1bb2266ca9580809fec6258f5e58332c51",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/ndse2-chapter-citations.json",
+      "git_sha256": "787d2516ac6f82c9b49462cacbb36801b4211bfddb6d585764740df97c21b1fb",
+      "live_sha256": "787d2516ac6f82c9b49462cacbb36801b4211bfddb6d585764740df97c21b1fb",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/ndse2-citation-occurrences.csv",
+      "git_sha256": "b7c18ece5c1d48407b0fd96cfc1478e0ac2fedc44e100817075d067a4c875280",
+      "live_sha256": "b7c18ece5c1d48407b0fd96cfc1478e0ac2fedc44e100817075d067a4c875280",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/ndse2-sections.json",
+      "git_sha256": "12819e9b0b11330ccb5892eae7d657f19d88924bbf36370d619b28b51349ba0b",
+      "live_sha256": "12819e9b0b11330ccb5892eae7d657f19d88924bbf36370d619b28b51349ba0b",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/ndse2.csv",
+      "git_sha256": "a02dea4680437ea6ace00a45a414de286d38da106d31f734c5f582784bca2850",
+      "live_sha256": "a02dea4680437ea6ace00a45a414de286d38da106d31f734c5f582784bca2850",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/ndse2.json",
+      "git_sha256": "cfd99bdad33c332a3bedf0fe49f736807f5cf869a0a1f9f8b0e9124276977f52",
+      "live_sha256": "cfd99bdad33c332a3bedf0fe49f736807f5cf869a0a1f9f8b0e9124276977f52",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/occurrences.csv",
+      "git_sha256": "54751922ac2c0cdb9f23b8baea923ee6f010ac05be45d1216e9225aeccf55a0d",
+      "live_sha256": "54751922ac2c0cdb9f23b8baea923ee6f010ac05be45d1216e9225aeccf55a0d",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/occurrences.json",
+      "git_sha256": "277fde6521e9a4114a934bd4a52578700a61cd426985a39831882e4b3baca895",
+      "live_sha256": "277fde6521e9a4114a934bd4a52578700a61cd426985a39831882e4b3baca895",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/osmani.csv",
+      "git_sha256": "acf00e5c7525fb82b0ad50bb0d2d6439bcccb38a6ca4de85b7f63167fc46113d",
+      "matches": true,
+      "live_sha256": "acf00e5c7525fb82b0ad50bb0d2d6439bcccb38a6ca4de85b7f63167fc46113d",
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/osmani.json",
+      "git_sha256": "a8c19f2c8a836cb7f3c9e8f571332a3a4faec72aeb7151923cdad85c4c6f95f0",
+      "live_sha256": "a8c19f2c8a836cb7f3c9e8f571332a3a4faec72aeb7151923cdad85c4c6f95f0",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/polimi.csv",
+      "git_sha256": "5645c0672c84cb77dd7e76d58caba79d7efb16a1815537712749b6c3a0eaec96",
+      "live_sha256": "5645c0672c84cb77dd7e76d58caba79d7efb16a1815537712749b6c3a0eaec96",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/polimi.json",
+      "git_sha256": "b28275b9f7c5b6c4eaf8b691679615bbc6df8bdce194a9df7ff7f297065f3f7b",
+      "live_sha256": "b28275b9f7c5b6c4eaf8b691679615bbc6df8bdce194a9df7ff7f297065f3f7b",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/practice-families.csv",
+      "git_sha256": "0119ebee7bbc82050a470bcfaf1e22eddba0255accd54725fc469f20aa56efb2",
+      "live_sha256": "0119ebee7bbc82050a470bcfaf1e22eddba0255accd54725fc469f20aa56efb2",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/practice-families.json",
+      "git_sha256": "18631f3ea2115fa77b51c322795801378d28ca27b2b0dca0aff9d11333a2b83e",
+      "live_sha256": "18631f3ea2115fa77b51c322795801378d28ca27b2b0dca0aff9d11333a2b83e",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/practices.csv",
+      "git_sha256": "42bfacf41713e43330f8deadbdce4c38c636b8e1a50f6a12307056868e153556",
+      "live_sha256": "42bfacf41713e43330f8deadbdce4c38c636b8e1a50f6a12307056868e153556",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/practices.json",
+      "git_sha256": "45e05cd3b2f3a327d105feb5fb786fbc39fec56cf2d625c25493ea7bfc5a88f9",
+      "live_sha256": "45e05cd3b2f3a327d105feb5fb786fbc39fec56cf2d625c25493ea7bfc5a88f9",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/pragmatic-engineer.csv",
+      "git_sha256": "d0fc4657af5e163535a70f4e46ae38d8e2ef7a78127c86731d53fbd60300db1f",
+      "live_sha256": "d0fc4657af5e163535a70f4e46ae38d8e2ef7a78127c86731d53fbd60300db1f",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/pragmatic-engineer.json",
+      "git_sha256": "17f7cd2386429b3a35d98797140b2b86ea373d9fbab504fa27e4bd69d5105a6e",
+      "live_sha256": "17f7cd2386429b3a35d98797140b2b86ea373d9fbab504fa27e4bd69d5105a6e",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/published-books.csv",
+      "git_sha256": "d19d3700b072e185dcb434944af82c1921c67481a719b77b6d56f896c0ba6f28",
+      "live_sha256": "d19d3700b072e185dcb434944af82c1921c67481a719b77b6d56f896c0ba6f28",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/published-books.json",
+      "git_sha256": "c90f62587cd841fc0deb9d140776acbeb437c2d9c84f44b18299b2d883b6c748",
+      "live_sha256": "c90f62587cd841fc0deb9d140776acbeb437c2d9c84f44b18299b2d883b6c748",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/reviewed-chapters.csv",
+      "git_sha256": "2c17af9fafce25152faa383bbcb5eba2359c0fb2b7b1bcd0f8709e20b3dbd659",
+      "live_sha256": "2c17af9fafce25152faa383bbcb5eba2359c0fb2b7b1bcd0f8709e20b3dbd659",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/catalogues/reviewed-chapters.json",
+      "git_sha256": "4ee8c15f80b8f16ad99bf62c2090719135fd459d8a1f27beb473914b0e030fbd",
+      "live_sha256": "4ee8c15f80b8f16ad99bf62c2090719135fd459d8a1f27beb473914b0e030fbd",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/graph/atlas_payload_current.json",
+      "git_sha256": "b399b8e773b779c44d193882fb9c52510442cd3dcccdde7b6e1c5d4da8687bcf",
+      "live_sha256": "b399b8e773b779c44d193882fb9c52510442cd3dcccdde7b6e1c5d4da8687bcf",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/graph/atlas_payload_v13.json",
+      "git_sha256": "863c74a5a65db10a38e348c482cc5d5ab288cde921c9d691215404d9f48c94c5",
+      "live_sha256": "863c74a5a65db10a38e348c482cc5d5ab288cde921c9d691215404d9f48c94c5",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/graph/knowledge_graph_current.graphml",
+      "git_sha256": "fef011ee7002305bd5e950cc975b00d5f2b4174cdfab2e52f6999ccdeaed012e",
+      "live_sha256": "fef011ee7002305bd5e950cc975b00d5f2b4174cdfab2e52f6999ccdeaed012e",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/graph/knowledge_graph_current.json",
+      "git_sha256": "515e9317769a5aea4b8f4896583f22a19701eef2470debbc75089c9aa9b62b7a",
+      "live_sha256": "515e9317769a5aea4b8f4896583f22a19701eef2470debbc75089c9aa9b62b7a",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/graph/knowledge_graph_v12.graphml",
+      "git_sha256": "8ee3d388af8c58017cf53919827d6556728fc18c29918d8ae139b9a5dd32e1ca",
+      "live_sha256": "8ee3d388af8c58017cf53919827d6556728fc18c29918d8ae139b9a5dd32e1ca",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/graph/knowledge_graph_v12.json",
+      "git_sha256": "aced6df4ebd8c87ca2c023154aba1fc963ec2972bd6b10352a4861d6c0ec39a8",
+      "live_sha256": "aced6df4ebd8c87ca2c023154aba1fc963ec2972bd6b10352a4861d6c0ec39a8",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/graph/knowledge_graph_v13.graphml",
+      "git_sha256": "896c628fe54fcd04db8b4d1260371428f6326de31580a557a93142640adb60a3",
+      "live_sha256": "896c628fe54fcd04db8b4d1260371428f6326de31580a557a93142640adb60a3",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/graph/knowledge_graph_v13.json",
+      "git_sha256": "d24ce69e00332c17ff35e2bce936b7ff1f5eaa76af983d13566adc1e5355b9aa",
+      "live_sha256": "d24ce69e00332c17ff35e2bce936b7ff1f5eaa76af983d13566adc1e5355b9aa",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/originals/CURRENT_RECORD_INDEX.md",
+      "git_sha256": "6441b04f9920a87fd085ea5587a4cea2b90c1b46a8315856d1dba872e0cd6ac7",
+      "live_sha256": "6441b04f9920a87fd085ea5587a4cea2b90c1b46a8315856d1dba872e0cd6ac7",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/originals/FAMILIES.json",
+      "git_sha256": "a7201d53f519bca0132394d2de0fe459ea77a8ccc3e942be05ec0e8300daa2b5",
+      "live_sha256": "a7201d53f519bca0132394d2de0fe459ea77a8ccc3e942be05ec0e8300daa2b5",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/originals/Orosz_P001_P123_AUDITED_v3.bib",
+      "git_sha256": "4a9b07cf5e8e57f049f9047a68e14059483a8283a5e1ef706fc2603cf4715cc2",
+      "live_sha256": "4a9b07cf5e8e57f049f9047a68e14059483a8283a5e1ef706fc2603cf4715cc2",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/originals/Orosz_P001_P123_Annotated_Bibliography_AUDITED_v3.md",
+      "git_sha256": "2713c5d3805a8d6545c60603ac80b3e496dfe505a55e50ace266e979a7ecc7af",
+      "live_sha256": "2713c5d3805a8d6545c60603ac80b3e496dfe505a55e50ace266e979a7ecc7af",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/originals/Osmani_50_Annotated_Bibliography_CANONICAL_v3.md",
+      "git_sha256": "06321bdd189607c4d563213b2ceef80bd2e70f1eb6782e7477362d7440eab57e",
+      "live_sha256": "06321bdd189607c4d563213b2ceef80bd2e70f1eb6782e7477362d7440eab57e",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/originals/Osmani_50_Reviewed_O_ID_Crosswalk.csv",
+      "git_sha256": "62e6cbc7f8ac8b209532d6ac4a5d87b1963c3077109f74f2dd955cc21e24ceab",
+      "live_sha256": "62e6cbc7f8ac8b209532d6ac4a5d87b1963c3077109f74f2dd955cc21e24ceab",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/originals/P123_annotated_records_AUDITED_v3.json",
+      "git_sha256": "675db4c1b4adad6cc3fc5068d047727b4d3903385785b0e81f28ba23cc7f8ea1",
+      "live_sha256": "675db4c1b4adad6cc3fc5068d047727b4d3903385785b0e81f28ba23cc7f8ea1",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/originals/PATTERN_OCCURRENCES.json",
+      "git_sha256": "8268f6e38a25f6d31146217b9a8e7d5fe8f1f638123fcf06c76baec86c35bd6b",
+      "live_sha256": "8268f6e38a25f6d31146217b9a8e7d5fe8f1f638123fcf06c76baec86c35bd6b",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/originals/PRACTICE_CONCEPTS.json",
+      "git_sha256": "ef6450c9519a913c094e2b7b8cf2ad58504f7f0402da25cb0f6e89c8a00cf94b",
+      "live_sha256": "ef6450c9519a913c094e2b7b8cf2ad58504f7f0402da25cb0f6e89c8a00cf94b",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/originals/Research_and_Corrigendum.bib",
+      "git_sha256": "9bd1ada81466fa61d6cbe18f341a722fd120427e383f2605e63030f94db59da2",
+      "live_sha256": "9bd1ada81466fa61d6cbe18f341a722fd120427e383f2605e63030f94db59da2",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/originals/SOURCE_111_DISPOSITIONS.json",
+      "git_sha256": "b091eea991b6b72a3756c4c6f4b00e53639be32b36cc6c413633e420680401b4",
+      "live_sha256": "b091eea991b6b72a3756c4c6f4b00e53639be32b36cc6c413633e420680401b4",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/originals/fowler_additive_overlay.graphml",
+      "git_sha256": "1cd590bf25950c887ba0618a4315aa9c3b4c8af557f886c1472a8a289c1fe0e2",
+      "live_sha256": "1cd590bf25950c887ba0618a4315aa9c3b4c8af557f886c1472a8a289c1fe0e2",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/originals/fowler_catalogue.csv",
+      "git_sha256": "736e250ed8d3ea28cffd8bb606637b58608001970b9baf7687f25858c1e1132e",
+      "live_sha256": "736e250ed8d3ea28cffd8bb606637b58608001970b9baf7687f25858c1e1132e",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/originals/fowler_catalogue.json",
+      "git_sha256": "55925002b6304abbbcf672223450042b2499e5a2d1bcdc6af6b810eaafb48bf4",
+      "live_sha256": "55925002b6304abbbcf672223450042b2499e5a2d1bcdc6af6b810eaafb48bf4",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/originals/fowler_overlay.json",
+      "git_sha256": "4154fa5280b5dc0b4d4255db94d3dc3dbe6c0b67c2684d376f96da74499bc089",
+      "live_sha256": "4154fa5280b5dc0b4d4255db94d3dc3dbe6c0b67c2684d376f96da74499bc089",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/originals/fowler_references.bib",
+      "git_sha256": "691f0c0b4812e98674ae915d9657c3b033efb8364ace4fcd3f31b1878af7ebef",
+      "live_sha256": "691f0c0b4812e98674ae915d9657c3b033efb8364ace4fcd3f31b1878af7ebef",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/originals/fowler_relations.csv",
+      "git_sha256": "ecf840b97a107b7cd4e54376e16ae093e03af26db349d42695d8b07670344c6b",
+      "live_sha256": "ecf840b97a107b7cd4e54376e16ae093e03af26db349d42695d8b07670344c6b",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/practice_coverage.json",
+      "git_sha256": "9119e150e58ce7425975f219a65a3926b938e4678fe3d89da818c6c227fd970d",
+      "live_sha256": "9119e150e58ce7425975f219a65a3926b938e4678fe3d89da818c6c227fd970d",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/practice_links.json",
+      "git_sha256": "526f87ef383e45742334b1f2078998f89950a5fd602d5567e817cc04288c3b95",
+      "live_sha256": "526f87ef383e45742334b1f2078998f89950a5fd602d5567e817cc04288c3b95",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/updates/ndse2_citation_occurrences.json",
+      "git_sha256": "65aef2eb62124901b8df0f5f6ce7aa9c7fde76ab9686df0f8751dc9e41bcffbe",
+      "live_sha256": "65aef2eb62124901b8df0f5f6ce7aa9c7fde76ab9686df0f8751dc9e41bcffbe",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/updates/ndse2_source_manifest.json",
+      "git_sha256": "b0245faf6419f7c6c40631472b9285bdd8bafc143f2defc8e6833586077979b3",
+      "live_sha256": "b0245faf6419f7c6c40631472b9285bdd8bafc143f2defc8e6833586077979b3",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/updates/polimi_review_v13_3_20261106.json",
+      "git_sha256": "d5254b5c787684b49f8db9dbd785d6a51d0d41be8470a61e024d60973cbdb316",
+      "live_sha256": "d5254b5c787684b49f8db9dbd785d6a51d0d41be8470a61e024d60973cbdb316",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/updates/practice_links_review_v13_5_20261107.json",
+      "git_sha256": "8c9669449433ce5aed39d301b5b08cb3929ccbef3143abbb497685bf7a6846bb",
+      "live_sha256": "8c9669449433ce5aed39d301b5b08cb3929ccbef3143abbb497685bf7a6846bb",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/updates/practices_review_v13_1_20261018.json",
+      "git_sha256": "b99a19fcc63902575fe6c9a99c641c384c2b2d3960d9f8224de104ba3b7000f1",
+      "live_sha256": "b99a19fcc63902575fe6c9a99c641c384c2b2d3960d9f8224de104ba3b7000f1",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/updates/publications_review_v13_2_20261018.json",
+      "git_sha256": "6369e00cb9e76c11fd83c0fb7cdbf95b8b1e6a613ff6b6c09b438b0941a9d31a",
+      "live_sha256": "6369e00cb9e76c11fd83c0fb7cdbf95b8b1e6a613ff6b6c09b438b0941a9d31a",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/updates/source_review_20261018.json",
+      "git_sha256": "380ab6646594b5d4ef122de003008d0f1b6b610e4baed728bd8b6439e6faac63",
+      "live_sha256": "380ab6646594b5d4ef122de003008d0f1b6b610e4baed728bd8b6439e6faac63",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "data/updates/source_review_v13_4_20261106.json",
+      "git_sha256": "0ec2c99feb601519669495351372a2da9af9421481a5943844208ac3fa8e63d8",
+      "live_sha256": "0ec2c99feb601519669495351372a2da9af9421481a5943844208ac3fa8e63d8",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "downloads.html",
+      "git_sha256": "155975148d5fd74c270e366b9b1828fd568d9a3c9141a5372f66341a74c217e1",
+      "live_sha256": "155975148d5fd74c270e366b9b1828fd568d9a3c9141a5372f66341a74c217e1",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "index.html",
+      "git_sha256": "7ea313380c701fc378a2a7f69ab4153960ebdd123c758a661b86f1fc0256e0c6",
+      "live_sha256": "7ea313380c701fc378a2a7f69ab4153960ebdd123c758a661b86f1fc0256e0c6",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "knowledge-atlas.html",
+      "git_sha256": "04f6884df3dcce559fb4bc615a8997c5a26ad535c3825a4620ecf369f19a4ad3",
+      "live_sha256": "04f6884df3dcce559fb4bc615a8997c5a26ad535c3825a4620ecf369f19a4ad3",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/PUBLICATION_UPDATES.md",
+      "git_sha256": "5ff441915cd91e31f92fba59666b923e26de10e64e2f19819e5ca5288eba7d22",
+      "live_sha256": "5ff441915cd91e31f92fba59666b923e26de10e64e2f19819e5ca5288eba7d22",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/article_update_20261018.json",
+      "git_sha256": "05990cf2a8ea536d9c25d349df8bda13e27b9c3faf8d76798bc7ade4a3e21f63",
+      "live_sha256": "05990cf2a8ea536d9c25d349df8bda13e27b9c3faf8d76798bc7ade4a3e21f63",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/atlas_current.html",
+      "git_sha256": "f0425024a24d29e21ac3f073af15fc7514dcdae6abde60f15fe538aa75c942df",
+      "live_sha256": "f0425024a24d29e21ac3f073af15fc7514dcdae6abde60f15fe538aa75c942df",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/atlas_navigation_patch.js",
+      "git_sha256": "19d75022989dfa24f658e76459d48400b27c4ffaad66cc972e7a18d8f7a87d4d",
+      "live_sha256": "19d75022989dfa24f658e76459d48400b27c4ffaad66cc972e7a18d8f7a87d4d",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/atlas_v12_original.html",
+      "git_sha256": "c908bfa327cd3ad17dd6aa824ee8f440310f2be25c3d584d2e451e8342fb8dfc",
+      "live_sha256": "c908bfa327cd3ad17dd6aa824ee8f440310f2be25c3d584d2e451e8342fb8dfc",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/atlas_v13_current.html",
+      "git_sha256": "a22e520984f0482f8a7d5f890e5a38c4f48082effe9c948d382322a5c1ee2546",
+      "live_sha256": "a22e520984f0482f8a7d5f890e5a38c4f48082effe9c948d382322a5c1ee2546",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/atlas_v13_template.py",
+      "git_sha256": "8cd02fb094ec13fce06724ae6ef3dea37136f9a9f3ca391dea4b70c6d6ccfc0a",
+      "live_sha256": "8cd02fb094ec13fce06724ae6ef3dea37136f9a9f3ca391dea4b70c6d6ccfc0a",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/author_provenance.json",
+      "git_sha256": "5ee8f915740c8babdba1c3457f10868afa46b02bf13ad7333b7e6d095aae89be",
+      "live_sha256": "5ee8f915740c8babdba1c3457f10868afa46b02bf13ad7333b7e6d095aae89be",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/CUMULATIVE_UPDATE.txt",
+      "git_sha256": "ab9ec782a78879979ed591aa5a9c7e9a986e0de04561cfa2180f8aaccf1a485e",
+      "live_sha256": "ab9ec782a78879979ed591aa5a9c7e9a986e0de04561cfa2180f8aaccf1a485e",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/POLIMI_UPDATE.txt",
+      "git_sha256": "7aeae15a5f108dc4ecdbd0aa860255885b19713008e0f51165e473b81fa3e668",
+      "live_sha256": "7aeae15a5f108dc4ecdbd0aa860255885b19713008e0f51165e473b81fa3e668",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/PRACTICES_UPDATE.txt",
+      "git_sha256": "83a3aa6b6b5beb031c7fdc0281190b1411a0253624c44fc247774106b875ac39",
+      "live_sha256": "83a3aa6b6b5beb031c7fdc0281190b1411a0253624c44fc247774106b875ac39",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/PRACTICE_LINKS_UPDATE.txt",
+      "git_sha256": "5675a5136d5e4955e69d2b5533922304c7fe7711dcd32a52f6eb700af5d4aa3b",
+      "live_sha256": "5675a5136d5e4955e69d2b5533922304c7fe7711dcd32a52f6eb700af5d4aa3b",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/PRACTITIONER_UPDATE.txt",
+      "git_sha256": "8b588f682fa7a44c15042b705c5e724e1bf9e75049715b2045499229b91804c6",
+      "live_sha256": "8b588f682fa7a44c15042b705c5e724e1bf9e75049715b2045499229b91804c6",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/atlas_cli.py",
+      "git_sha256": "3dc79b910ffb71be3849885deb60676e8cab648bb53ed7107fdf110f16615e5c",
+      "live_sha256": "3dc79b910ffb71be3849885deb60676e8cab648bb53ed7107fdf110f16615e5c",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/atlas_graph.py",
+      "git_sha256": "b66ab3c1a785f8b1647c1f202a42ae715e34bf26a242e1696c73fa4b98e405ab",
+      "live_sha256": "b66ab3c1a785f8b1647c1f202a42ae715e34bf26a242e1696c73fa4b98e405ab",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/atlas_validate.py",
+      "git_sha256": "7e48a41db56c12ae5e066dcc289aa05727382716d4b6de7dc83d1088fa40d210",
+      "live_sha256": "7e48a41db56c12ae5e066dcc289aa05727382716d4b6de7dc83d1088fa40d210",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/book_tools.py",
+      "git_sha256": "86c44b52b27d40696801331abea2435cab364996fd9bc8a454d01805386c90bd",
+      "live_sha256": "86c44b52b27d40696801331abea2435cab364996fd9bc8a454d01805386c90bd",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/browser_check.js",
+      "git_sha256": "6dd038d59fb112c1537d7f3783769168305cd1ed29587e91800f1099bb149196",
+      "live_sha256": "6dd038d59fb112c1537d7f3783769168305cd1ed29587e91800f1099bb149196",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/build_ndse2_pages.py",
+      "git_sha256": "aa1fe03d08c00f1ac037a4b8197cea8ed843cb0a3b54eaef8ed43786282f37b5",
+      "live_sha256": "aa1fe03d08c00f1ac037a4b8197cea8ed843cb0a3b54eaef8ed43786282f37b5",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/build_site.py",
+      "git_sha256": "f741e45aab4fa35f26b84dd56c78b01585b6a20c112bf675df59be910e3b5699",
+      "live_sha256": "f741e45aab4fa35f26b84dd56c78b01585b6a20c112bf675df59be910e3b5699",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/cumulative_package.py",
+      "git_sha256": "d4834234d0e56c03734c25dfb2e1708ad256cd19b1ffd2e929f6c499788952e1",
+      "live_sha256": "d4834234d0e56c03734c25dfb2e1708ad256cd19b1ffd2e929f6c499788952e1",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/extract_ndse2_base.py",
+      "git_sha256": "a5178c0bdde784d69965186c9d88d8f9cc60483b44d6b1185af086f987149818",
+      "live_sha256": "a5178c0bdde784d69965186c9d88d8f9cc60483b44d6b1185af086f987149818",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/polimi_migration.py",
+      "git_sha256": "5b6db8bbe0130c99fa30a2de658b62c10275bd418c05d9d6195825e49e2e83d5",
+      "live_sha256": "5b6db8bbe0130c99fa30a2de658b62c10275bd418c05d9d6195825e49e2e83d5",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/practice_book_context.py",
+      "git_sha256": "c0f9923ead150545a6c7a67b10e898898a5ecd1ad2c3d64688e19cca7f058b72",
+      "live_sha256": "c0f9923ead150545a6c7a67b10e898898a5ecd1ad2c3d64688e19cca7f058b72",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/practice_links_ui.py",
+      "git_sha256": "f5d2aec0dc0def026a41935f40abaef9775bbbd819588fa805aadd8e26860650",
+      "live_sha256": "f5d2aec0dc0def026a41935f40abaef9775bbbd819588fa805aadd8e26860650",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/practice_links_update.py",
+      "git_sha256": "cc4f5ddcf113f1e148c3647cb37416c7250fc4a27c3ec7f5098d35e8e5e96094",
+      "live_sha256": "cc4f5ddcf113f1e148c3647cb37416c7250fc4a27c3ec7f5098d35e8e5e96094",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/practices_checks.py",
+      "git_sha256": "8f5b96040308206a9f9acb77db1938c485d529c7bf70bdeb51112728dc32be6c",
+      "live_sha256": "8f5b96040308206a9f9acb77db1938c485d529c7bf70bdeb51112728dc32be6c",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/practices_migration.py",
+      "git_sha256": "883ab47a687bb521ee2974adc7b18c8bb1eb23807d5b792f1b80cfafc6ead792",
+      "live_sha256": "883ab47a687bb521ee2974adc7b18c8bb1eb23807d5b792f1b80cfafc6ead792",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/source_discovery.py",
+      "git_sha256": "ffe3df0566512a79447bf5eacd002f5227c2c95f03dffb548897004c836dfb5d",
+      "live_sha256": "ffe3df0566512a79447bf5eacd002f5227c2c95f03dffb548897004c836dfb5d",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/sources.json",
+      "git_sha256": "4a199858e24379a32f2c39650a7eaed085432d592b6b417f1ed9e76f27bb7867",
+      "live_sha256": "4a199858e24379a32f2c39650a7eaed085432d592b6b417f1ed9e76f27bb7867",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation/update_publications.py",
+      "git_sha256": "67c1d3712ecc24a927d14fc703e3b4366d306969c04b266ada62de0fd799d29a",
+      "live_sha256": "67c1d3712ecc24a927d14fc703e3b4366d306969c04b266ada62de0fd799d29a",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/automation_release.json",
+      "git_sha256": "8e9e1ef2f05472ba1d2a1fa2ec053481d9245b3db4ca6a9acf352a5b772c8b6b",
+      "live_sha256": "8e9e1ef2f05472ba1d2a1fa2ec053481d9245b3db4ca6a9acf352a5b772c8b6b",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/baseline_provenance.json",
+      "git_sha256": "3c38573c12e5f164bbb08eb6995ae296de14faf52bec7a1bf54cf6894768a7bb",
+      "live_sha256": "3c38573c12e5f164bbb08eb6995ae296de14faf52bec7a1bf54cf6894768a7bb",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/book_chapter_review.json",
+      "git_sha256": "258b97c13b1b7657eb6b99877cfb27c602e62fef988063345e3e71a649f825f6",
+      "live_sha256": "258b97c13b1b7657eb6b99877cfb27c602e62fef988063345e3e71a649f825f6",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/book_publications.json",
+      "git_sha256": "5bc7fb7dba7429bb3de26f75afc04e4f67663336507ddbfff8f148b9ffd65fcd",
+      "live_sha256": "5bc7fb7dba7429bb3de26f75afc04e4f67663336507ddbfff8f148b9ffd65fcd",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/build_graph_v13.py",
+      "git_sha256": "2b9b6a6d793402dda34cb86c0b747bfed85ccf7b0a68402659ccb9826b3b3917",
+      "live_sha256": "2b9b6a6d793402dda34cb86c0b747bfed85ccf7b0a68402659ccb9826b3b3917",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/build_ndse2_pages.py",
+      "git_sha256": "aa1fe03d08c00f1ac037a4b8197cea8ed843cb0a3b54eaef8ed43786282f37b5",
+      "live_sha256": "aa1fe03d08c00f1ac037a4b8197cea8ed843cb0a3b54eaef8ed43786282f37b5",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/build_site.py",
+      "git_sha256": "f741e45aab4fa35f26b84dd56c78b01585b6a20c112bf675df59be910e3b5699",
+      "live_sha256": "f741e45aab4fa35f26b84dd56c78b01585b6a20c112bf675df59be910e3b5699",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/build_summary.json",
+      "git_sha256": "4c48a5d1e7e1cf5bf9c8937f90f54f1fcd53b637c11381fe9a76ed348e6301a5",
+      "live_sha256": "4c48a5d1e7e1cf5bf9c8937f90f54f1fcd53b637c11381fe9a76ed348e6301a5",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/check_book_navigation.py",
+      "git_sha256": "a15809c5063dd84dab81dcbfcfe7723e7c4d864de5540945f4882145a3133496",
+      "live_sha256": "a15809c5063dd84dab81dcbfcfe7723e7c4d864de5540945f4882145a3133496",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/check_book_release.py",
+      "git_sha256": "c86475f604caeebcfd641ef510cd130797a4d9dd9046b02f98a8ab3825d4821d",
+      "live_sha256": "c86475f604caeebcfd641ef510cd130797a4d9dd9046b02f98a8ab3825d4821d",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/check_graph_update.py",
+      "git_sha256": "d8f5d65f731696f53d4f2a39e39e6f9c2389780b4fad371e38f637124cd33e9c",
+      "live_sha256": "d8f5d65f731696f53d4f2a39e39e6f9c2389780b4fad371e38f637124cd33e9c",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/check_reproducibility.py",
+      "git_sha256": "86b7e93e55d85aaf704fe5b64a5dc875de18e26a94305641b5e4f0f19cd5f7d3",
+      "live_sha256": "86b7e93e55d85aaf704fe5b64a5dc875de18e26a94305641b5e4f0f19cd5f7d3",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/check_site.py",
+      "git_sha256": "bcf9a1864ee3bfb36f67c8cff22481ea05fb5019ac77caea4941ff4bcff176b8",
+      "live_sha256": "bcf9a1864ee3bfb36f67c8cff22481ea05fb5019ac77caea4941ff4bcff176b8",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/extract_ndse2.py",
+      "git_sha256": "be19ece930b706dbf01de51e4b7fe18da3fb5e376f745ffcf24f14beaf6a8deb",
+      "live_sha256": "be19ece930b706dbf01de51e4b7fe18da3fb5e376f745ffcf24f14beaf6a8deb",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/ndse2_book.json",
+      "git_sha256": "83d9ab3ece8d648bea7178d0b38d63fb8adaa4c68d6bdd6a57424705ef023823",
+      "live_sha256": "83d9ab3ece8d648bea7178d0b38d63fb8adaa4c68d6bdd6a57424705ef023823",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/original_catalogue_provenance.json",
+      "git_sha256": "2d35e0b983b6ac6c55202dad2c3a5ef2445d79b1aa42b4268c391bbcdef2ea1a",
+      "live_sha256": "2d35e0b983b6ac6c55202dad2c3a5ef2445d79b1aa42b4268c391bbcdef2ea1a",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/package_publications.py",
+      "git_sha256": "a0c88821a12c208223ffc65e94ed55723ec1e5de75cc34219aaa01dc4bd9ed51",
+      "live_sha256": "a0c88821a12c208223ffc65e94ed55723ec1e5de75cc34219aaa01dc4bd9ed51",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/package_release.py",
+      "git_sha256": "57c40110c724c6f1ee374d9ab38a3ee24ddcbc874b097814acd8545d458345d4",
+      "live_sha256": "57c40110c724c6f1ee374d9ab38a3ee24ddcbc874b097814acd8545d458345d4",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/page_inventory.json",
+      "git_sha256": "87e2412a7a55e6193e25c1a7dd30e071fe87e89b1def1c8d7c3eec227bb8900e",
+      "live_sha256": "87e2412a7a55e6193e25c1a7dd30e071fe87e89b1def1c8d7c3eec227bb8900e",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/polimi_review.json",
+      "git_sha256": "55dc74a5708097543f6a969dd1189f8821b2f25c285052de43b9a7f6e803570f",
+      "live_sha256": "55dc74a5708097543f6a969dd1189f8821b2f25c285052de43b9a7f6e803570f",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/practice_links_ui.py",
+      "git_sha256": "f5d2aec0dc0def026a41935f40abaef9775bbbd819588fa805aadd8e26860650",
+      "live_sha256": "f5d2aec0dc0def026a41935f40abaef9775bbbd819588fa805aadd8e26860650",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/practices_review.json",
+      "git_sha256": "021c71e7fe0ac24efd42e9a6f206f93948532e476042bdd35fc3956c6687fc67",
+      "live_sha256": "021c71e7fe0ac24efd42e9a6f206f93948532e476042bdd35fc3956c6687fc67",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/reproduce_publications.py",
+      "git_sha256": "22a928f6f2c7b186b57877283ac71afce9f432ae9ab406da29a3f8c46b8b2684",
+      "live_sha256": "22a928f6f2c7b186b57877283ac71afce9f432ae9ab406da29a3f8c46b8b2684",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/site_config.json",
+      "git_sha256": "ab5cb40627c74f49d50beb9867a3d46c100fdb298496f8608418b2fb5f12db3c",
+      "live_sha256": "ab5cb40627c74f49d50beb9867a3d46c100fdb298496f8608418b2fb5f12db3c",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/test_browser.py",
+      "git_sha256": "efe1e785101093f06eea6040c400654f2f2f47432ebb05e628ded6c3252e72d8",
+      "live_sha256": "efe1e785101093f06eea6040c400654f2f2f47432ebb05e628ded6c3252e72d8",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/test_publications_browser.js",
+      "git_sha256": "6a3ea13155386cc395775d550300a47bb15bd40180e50fc14102b734a8e0761c",
+      "live_sha256": "6a3ea13155386cc395775d550300a47bb15bd40180e50fc14102b734a8e0761c",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/test_update_browser.js",
+      "git_sha256": "e99300d8331f614160d48a9bd72baf206e0e2c07929b98217c62c28ce0585fa5",
+      "live_sha256": "e99300d8331f614160d48a9bd72baf206e0e2c07929b98217c62c28ce0585fa5",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/test_visuals.py",
+      "git_sha256": "98a70caa63bc993470bcf011ce4a9c3ff198ec4e5f1abde619bc93fa556b32f4",
+      "live_sha256": "98a70caa63bc993470bcf011ce4a9c3ff198ec4e5f1abde619bc93fa556b32f4",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/update_baseline_20261018.json",
+      "git_sha256": "8ec08a1d5432b60d2b177c41f37fa6c1015fefa8ecaced7f6ac9135cca416e6a",
+      "live_sha256": "8ec08a1d5432b60d2b177c41f37fa6c1015fefa8ecaced7f6ac9135cca416e6a",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/update_book_chapters.py",
+      "git_sha256": "105c7e410c3a3fc33b6e308ea34741cb0b65419b74649a9f20957d935c4bcea4",
+      "live_sha256": "105c7e410c3a3fc33b6e308ea34741cb0b65419b74649a9f20957d935c4bcea4",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/update_publications.py",
+      "git_sha256": "67c1d3712ecc24a927d14fc703e3b4366d306969c04b266ada62de0fd799d29a",
+      "live_sha256": "67c1d3712ecc24a927d14fc703e3b4366d306969c04b266ada62de0fd799d29a",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "source/write_release_report.py",
+      "git_sha256": "6a4b86c64d320d31f41ae59e7005ff8c620c5587e1342048de706067ae97e253",
+      "live_sha256": "6a4b86c64d320d31f41ae59e7005ff8c620c5587e1342048de706067ae97e253",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "swe_knowledge_graph.html",
+      "git_sha256": "6092b58a3728782bab5f6fc93da04afe9f6ad3cd1ac6edb82defd8aa911fdd97",
+      "live_sha256": "6092b58a3728782bab5f6fc93da04afe9f6ad3cd1ac6edb82defd8aa911fdd97",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/TEST_METHOD.md",
+      "git_sha256": "227fe02ecf16dae77874f0111e70d4aefb6e61a2e926e2ef6854c3dff6b2a17f",
+      "live_sha256": "227fe02ecf16dae77874f0111e70d4aefb6e61a2e926e2ef6854c3dff6b2a17f",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/about_desktop.png",
+      "git_sha256": "e2d3c3f3452934e170ee1f67afa0e903e138803057e1b483e1633b3d5f630ce3",
+      "live_sha256": "e2d3c3f3452934e170ee1f67afa0e903e138803057e1b483e1633b3d5f630ce3",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/atlas_desktop.png",
+      "git_sha256": "9792c7be1c6a22e0d41177ebb1c53959f8cd8eff51344b7e303661b5f0d19e9a",
+      "live_sha256": "9792c7be1c6a22e0d41177ebb1c53959f8cd8eff51344b7e303661b5f0d19e9a",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/atlas_mobile.png",
+      "git_sha256": "0ff69c4e939de3314266d25dac2adb9cc138da6767d4e9a0a22dc41ad0bc4697",
+      "live_sha256": "0ff69c4e939de3314266d25dac2adb9cc138da6767d4e9a0a22dc41ad0bc4697",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/automation_browser.json",
+      "git_sha256": "9dada13a866f6c401294ce64d439f4d98935fc606a388f20bb75c9871356c3ed",
+      "live_sha256": "9dada13a866f6c401294ce64d439f4d98935fc606a388f20bb75c9871356c3ed",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/automation_reproducibility.json",
+      "git_sha256": "9049160a23d211aacbbf490d1fa1f8c67471bcb6c7b0eb058422256f85be18ae",
+      "live_sha256": "9049160a23d211aacbbf490d1fa1f8c67471bcb6c7b0eb058422256f85be18ae",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/automation_structure.json",
+      "git_sha256": "e8318a5cf4113d8a0563196376e018ddeab2458e1e47253d9486d8b56736ffcc",
+      "live_sha256": "e8318a5cf4113d8a0563196376e018ddeab2458e1e47253d9486d8b56736ffcc",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/book_release.json",
+      "git_sha256": "3d3e79d8caaef36ecc32d2da661e4ab7598e91e5a2af97e0ad46aed35e195424",
+      "live_sha256": "3d3e79d8caaef36ecc32d2da661e4ab7598e91e5a2af97e0ad46aed35e195424",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/browser_checks.json",
+      "git_sha256": "b5ce5a9b4384efad6c880b32f751e2b90d8dba59ff598ca1d8090eadb0f57aad",
+      "live_sha256": "b5ce5a9b4384efad6c880b32f751e2b90d8dba59ff598ca1d8090eadb0f57aad",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/catalogue_mobile.png",
+      "git_sha256": "6522d1f0d0dcf8969dda39afb07b2ef2db5a23309c0cfd56929b5a0847f25b8d",
+      "live_sha256": "6522d1f0d0dcf8969dda39afb07b2ef2db5a23309c0cfd56929b5a0847f25b8d",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/graph_update_checks.json",
+      "git_sha256": "05a45da6a6da5d717b1e0199c3d2fb34a15a94f4da99bbc2ccd9750cb31c940a",
+      "live_sha256": "05a45da6a6da5d717b1e0199c3d2fb34a15a94f4da99bbc2ccd9750cb31c940a",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/home_desktop.png",
+      "git_sha256": "f2e28998836b129de553468932b538e5e637ac2fc34d4c97fcbe4156ff5917ac",
+      "live_sha256": "f2e28998836b129de553468932b538e5e637ac2fc34d4c97fcbe4156ff5917ac",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/home_mobile.png",
+      "git_sha256": "cac5ac7c7313ad6608e2359c34b839383a0ac9b0742dbf95da16facd69268504",
+      "live_sha256": "cac5ac7c7313ad6608e2359c34b839383a0ac9b0742dbf95da16facd69268504",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/home_tablet.png",
+      "git_sha256": "02b6f1ab6a607c86e046f1eb0de3bcccd087c848f36a7f87848a5df504497838",
+      "live_sha256": "02b6f1ab6a607c86e046f1eb0de3bcccd087c848f36a7f87848a5df504497838",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/polimi_record.png",
+      "git_sha256": "08982bc9a23ba81b413d08893e782f40adb7b2c1ebbf7294ee3ddca6189b01e0",
+      "live_sha256": "08982bc9a23ba81b413d08893e782f40adb7b2c1ebbf7294ee3ddca6189b01e0",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/portrait_desktop.png",
+      "git_sha256": "864af5a47a090db9d76d4181b3abdb264f8534689338d47ac7d280ddb5633348",
+      "live_sha256": "864af5a47a090db9d76d4181b3abdb264f8534689338d47ac7d280ddb5633348",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/portrait_mobile.png",
+      "git_sha256": "780b91bcf56d2d9d98cdb83adc0c0f02511c4ebc0ff2e8736148ad170a760a9e",
+      "live_sha256": "780b91bcf56d2d9d98cdb83adc0c0f02511c4ebc0ff2e8736148ad170a760a9e",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/portrait_tablet.png",
+      "git_sha256": "36dc43ab939ec1f2cc9211afeeb7ae5cad770c833dad8044f37a4a4c2833b20a",
+      "live_sha256": "36dc43ab939ec1f2cc9211afeeb7ae5cad770c833dad8044f37a4a4c2833b20a",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/practices_content.json",
+      "git_sha256": "1b941d809d46d9da84a1bf618b6af8bdfbad2065b4d544ac214a1abfb7bc4ba6",
+      "live_sha256": "1b941d809d46d9da84a1bf618b6af8bdfbad2065b4d544ac214a1abfb7bc4ba6",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/publications_browser.json",
+      "git_sha256": "35af81790c993ad48425291884363cf324f3463fd1226ce1db88df6914458f9b",
+      "live_sha256": "35af81790c993ad48425291884363cf324f3463fd1226ce1db88df6914458f9b",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/publications_live_baseline.json",
+      "git_sha256": "85b41027fdeb9d7805695d42fd2f5149543864fd2229c0a03d59fa805c341de5",
+      "live_sha256": "85b41027fdeb9d7805695d42fd2f5149543864fd2229c0a03d59fa805c341de5",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/publications_reproducibility.json",
+      "git_sha256": "c4675ca9e3e6ce4b7b1686687ff92ac181e797bd8db4da7982679a8c048c0bff",
+      "live_sha256": "c4675ca9e3e6ce4b7b1686687ff92ac181e797bd8db4da7982679a8c048c0bff",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/publications_structure.json",
+      "git_sha256": "daea62135abdd36ae41f7e98f675d83184ecaf8d65d03a82a805ce6f0bf9e5e1",
+      "live_sha256": "daea62135abdd36ae41f7e98f675d83184ecaf8d65d03a82a805ce6f0bf9e5e1",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/relationship_switch_checks.json",
+      "git_sha256": "89f08208a2f15ea3c6ade2c590e54b53593c14591bf9378eef267a1197981bf4",
+      "live_sha256": "89f08208a2f15ea3c6ade2c590e54b53593c14591bf9378eef267a1197981bf4",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/release_summary.json",
+      "git_sha256": "cc487afacd6489540f01ccb4b19e91a54553b291373fc8e5058f954f47fa2026",
+      "live_sha256": "cc487afacd6489540f01ccb4b19e91a54553b291373fc8e5058f954f47fa2026",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/report.html",
+      "git_sha256": "99a9f000c8cfda687237dad6ec8b5198b3dbb3daa58adaa631514b8dea5d6f03",
+      "live_sha256": "99a9f000c8cfda687237dad6ec8b5198b3dbb3daa58adaa631514b8dea5d6f03",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/reproducibility.json",
+      "git_sha256": "a308edaa7801d6d952e491e6b0e2e2ebfaae70b58eeb0a10b338ebfa3e4db365",
+      "live_sha256": "a308edaa7801d6d952e491e6b0e2e2ebfaae70b58eeb0a10b338ebfa3e4db365",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/structure_checks.json",
+      "git_sha256": "fa6a6f8039672c987e0dd365d7dece41f05c19008fd5429ad4b4fa15a5a77d8b",
+      "live_sha256": "fa6a6f8039672c987e0dd365d7dece41f05c19008fd5429ad4b4fa15a5a77d8b",
+      "matches": true,
+      "status": 200
+    },
+    {
+      "path": "verification/visual_checks.json",
+      "git_sha256": "c0f9494575ed07db4613d7169cd7e69c294fa8d4856b273b610d74e11b1c6b9d",
+      "live_sha256": "c0f9494575ed07db4613d7169cd7e69c294fa8d4856b273b610d74e11b1c6b9d",
+      "matches": true,
+      "status": 200
+    }
+  ],
+  "matching": 264,
+  "total": 264,
+  "reviewed_on": "2026-12-01",
+  "scope": "Tracked v13.6 repository files compared byte-for-byte with public GitHub Pages; no claim about unpublished files.",
+  "practice_binding_revalidation": {
+    "baseline_commit": "02ec3faa823ddc4091ac50384a6f1984c938c8b2",
+    "affected_sources": [
+      "B104",
+      "B105",
+      "B106",
+      "B107",
+      "B108",
+      "B109",
+      "O012",
+      "P110"
+    ],
+    "edge_count": 31,
+    "historical_occurrence_edge_count": 20,
+    "all_basis_valid": true,
+    "all_practice_hashes_match": true,
+    "edges": [
+      {
+        "source": "B104",
+        "target": "PAT:027",
+        "edge_id": "practice_32d866a732dfa238c478a37e",
+        "relation": "INFORMS_PRACTICE",
+        "stored_source_sha256": "757895e92764573b3ef42297e955da1505b3c1e2f637a5075583095006c276da",
+        "current_source_sha256": "fb966fa5f0aa5bc37af9e9ad50e58e5a5a559ffca302852a56c38ec88f698c41",
+        "practice_hash_matches": true,
+        "basis": {
+          "field": "summary",
+          "excerpt": "Il loop affidabile emerge dall’interazione fra contesto, harness, evidenza e autorità."
+        },
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B105",
+        "target": "PAT:032",
+        "edge_id": "practice_15d45b395068fa29af74414b",
+        "relation": "INFORMS_PRACTICE",
+        "stored_source_sha256": "dccf792611b6e118f729b718418f5d606bd75f15cbecc776fcc7a18947efc6ac",
+        "current_source_sha256": "4eeb69b44ecd17b175c6145a92b6229e3728ab7efd2d72bb6636b360dbbb4578",
+        "practice_hash_matches": true,
+        "basis": {
+          "field": "summary",
+          "excerpt": "L’organizzazione deve assegnare responsabilità, capacità di verifica e infrastruttura di conoscenza al lavoro dei loop."
+        },
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B105",
+        "target": "PAT:057",
+        "edge_id": "practice_2e0a9bdbe7233c348bbdd08d",
+        "relation": "INFORMS_PRACTICE",
+        "stored_source_sha256": "dccf792611b6e118f729b718418f5d606bd75f15cbecc776fcc7a18947efc6ac",
+        "current_source_sha256": "4eeb69b44ecd17b175c6145a92b6229e3728ab7efd2d72bb6636b360dbbb4578",
+        "practice_hash_matches": true,
+        "basis": {
+          "field": "summary",
+          "excerpt": "L’organizzazione deve assegnare responsabilità, capacità di verifica e infrastruttura di conoscenza al lavoro dei loop."
+        },
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B106",
+        "target": "PAT:033",
+        "edge_id": "practice_5a78c7e6bddcb6d222a2cf6d",
+        "relation": "INFORMS_PRACTICE",
+        "stored_source_sha256": "21c1115dc801325cd19a0d7fec3b73ad6546a3f4a92232154b8de0cac38f922f",
+        "current_source_sha256": "9649c2852822188fa462eff84b63a3bc5ea069b0484b242c8e68a7754a37622e",
+        "practice_hash_matches": true,
+        "basis": {
+          "field": "summary",
+          "excerpt": "L’unità economica diventa l’esito verificato, non il token economico o la velocità del singolo contributore."
+        },
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B106",
+        "target": "PAT:060",
+        "edge_id": "practice_a952989d798ffb02cc47d338",
+        "relation": "INFORMS_PRACTICE",
+        "stored_source_sha256": "21c1115dc801325cd19a0d7fec3b73ad6546a3f4a92232154b8de0cac38f922f",
+        "current_source_sha256": "9649c2852822188fa462eff84b63a3bc5ea069b0484b242c8e68a7754a37622e",
+        "practice_hash_matches": true,
+        "basis": {
+          "field": "summary",
+          "excerpt": "L’unità economica diventa l’esito verificato, non il token economico o la velocità del singolo contributore."
+        },
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B107",
+        "target": "PAT:020",
+        "edge_id": "practice_d04e3df3731e52e1ff5282d8",
+        "relation": "INFORMS_PRACTICE",
+        "stored_source_sha256": "2f28b1a34ebf30ed12c640cda174e6e93581340ce4f3c4c8843569a8716e68cf",
+        "current_source_sha256": "783dc22a8d058fe3cc6ffc6b41ada1a73608b2dd5de31d7dd2d306822bedd8fe",
+        "practice_hash_matches": true,
+        "basis": {
+          "field": "summary",
+          "excerpt": "Ralph conserva il progresso fuori dalla sessione e tratta la ripetizione come una politica limitata e verificabile."
+        },
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B107",
+        "target": "PAT:023",
+        "edge_id": "practice_04e40865d3e7e355a9ccfc10",
+        "relation": "DOCUMENTS_PRACTICE",
+        "stored_source_sha256": "2f28b1a34ebf30ed12c640cda174e6e93581340ce4f3c4c8843569a8716e68cf",
+        "current_source_sha256": "783dc22a8d058fe3cc6ffc6b41ada1a73608b2dd5de31d7dd2d306822bedd8fe",
+        "practice_hash_matches": true,
+        "basis": {
+          "occurrence_ids": [
+            "OCC:LOOP:R1"
+          ]
+        },
+        "occurrences": [
+          {
+            "id": "OCC:LOOP:R1",
+            "kind_ok": true,
+            "source_route_edge_id": "x10238",
+            "practice_route_edge_id": "x10240",
+            "occurrence_attributes": {
+              "label": "The External Bash Loop",
+              "kind": "practice_occurrence",
+              "collection": "OCC",
+              "volume_id": "V05-H",
+              "family": "F03",
+              "alias": "I",
+              "source_file": "NDLE/new_chapters/chapter04_ralph_loop.tex",
+              "source_line": 397,
+              "source_end_line": 397,
+              "source_sha256": "aa58f0631ba2700b7664babd919b1e842cf17557b9d86fd374bab6fac5fc0636",
+              "original_attribution_passages": "[]",
+              "status": "HISTORICAL_SOURCE_OCCURRENCE",
+              "limitation": "Attribution retained as written in the supplied source, not independently verified inventorship.",
+              "practice_id": "PAT:023",
+              "family_name": "Delegation, Execution and Stopping",
+              "language": "en",
+              "original_atlas_volume_id": "V05"
+            },
+            "source_path_matches": true,
+            "source_file_hash_matches": true,
+            "historical_volume_matches": true,
+            "line_range_valid": true
+          }
+        ],
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B107",
+        "target": "PAT:024",
+        "edge_id": "practice_a6cbe822b7abf345d1db66c7",
+        "relation": "DOCUMENTS_PRACTICE",
+        "stored_source_sha256": "2f28b1a34ebf30ed12c640cda174e6e93581340ce4f3c4c8843569a8716e68cf",
+        "current_source_sha256": "783dc22a8d058fe3cc6ffc6b41ada1a73608b2dd5de31d7dd2d306822bedd8fe",
+        "practice_hash_matches": true,
+        "basis": {
+          "occurrence_ids": [
+            "OCC:LOOP:R2"
+          ]
+        },
+        "occurrences": [
+          {
+            "id": "OCC:LOOP:R2",
+            "kind_ok": true,
+            "source_route_edge_id": "x10241",
+            "practice_route_edge_id": "x10243",
+            "occurrence_attributes": {
+              "label": "The Stop-Hook Loop",
+              "kind": "practice_occurrence",
+              "collection": "OCC",
+              "volume_id": "V05-H",
+              "family": "F03",
+              "alias": "II",
+              "source_file": "NDLE/new_chapters/chapter04_ralph_loop.tex",
+              "source_line": 545,
+              "source_end_line": 545,
+              "source_sha256": "aa58f0631ba2700b7664babd919b1e842cf17557b9d86fd374bab6fac5fc0636",
+              "original_attribution_passages": "[]",
+              "status": "HISTORICAL_SOURCE_OCCURRENCE",
+              "limitation": "Attribution retained as written in the supplied source, not independently verified inventorship.",
+              "practice_id": "PAT:024",
+              "family_name": "Delegation, Execution and Stopping",
+              "language": "en",
+              "original_atlas_volume_id": "V05"
+            },
+            "source_path_matches": true,
+            "source_file_hash_matches": true,
+            "historical_volume_matches": true,
+            "line_range_valid": true
+          }
+        ],
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B107",
+        "target": "PAT:025",
+        "edge_id": "practice_416900f2bb1b4dfb981dd6a6",
+        "relation": "DOCUMENTS_PRACTICE",
+        "stored_source_sha256": "2f28b1a34ebf30ed12c640cda174e6e93581340ce4f3c4c8843569a8716e68cf",
+        "current_source_sha256": "783dc22a8d058fe3cc6ffc6b41ada1a73608b2dd5de31d7dd2d306822bedd8fe",
+        "practice_hash_matches": true,
+        "basis": {
+          "occurrence_ids": [
+            "OCC:LOOP:R3"
+          ]
+        },
+        "occurrences": [
+          {
+            "id": "OCC:LOOP:R3",
+            "kind_ok": true,
+            "source_route_edge_id": "x10244",
+            "practice_route_edge_id": "x10246",
+            "occurrence_attributes": {
+              "label": "The Editor-Native Manual Loop",
+              "kind": "practice_occurrence",
+              "collection": "OCC",
+              "volume_id": "V05-H",
+              "family": "F03",
+              "alias": "III",
+              "source_file": "NDLE/new_chapters/chapter04_ralph_loop.tex",
+              "source_line": 566,
+              "source_end_line": 566,
+              "source_sha256": "aa58f0631ba2700b7664babd919b1e842cf17557b9d86fd374bab6fac5fc0636",
+              "original_attribution_passages": "[]",
+              "status": "HISTORICAL_SOURCE_OCCURRENCE",
+              "limitation": "Attribution retained as written in the supplied source, not independently verified inventorship.",
+              "practice_id": "PAT:025",
+              "family_name": "Delegation, Execution and Stopping",
+              "language": "en",
+              "original_atlas_volume_id": "V05"
+            },
+            "source_path_matches": true,
+            "source_file_hash_matches": true,
+            "historical_volume_matches": true,
+            "line_range_valid": true
+          }
+        ],
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B108",
+        "target": "PAT:030",
+        "edge_id": "practice_849afb1f424d836d4b0372aa",
+        "relation": "INFORMS_PRACTICE",
+        "stored_source_sha256": "be4c1b938467d28193e708e47861c1a27a2cf4e90e6db2f30fd22550c052da6f",
+        "current_source_sha256": "8d7bae15e89a1126f8ac02a839a66aff57d335af7dbbb05929b49ebcadb483da",
+        "practice_hash_matches": true,
+        "basis": {
+          "field": "summary",
+          "excerpt": "Un loop locale completo include runtime controllato, intenti durevoli, verifica e telemetria economica."
+        },
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B109",
+        "target": "PAT:025",
+        "edge_id": "practice_4a7cf3bd5b74d7ebcc97e742",
+        "relation": "INFORMS_PRACTICE",
+        "stored_source_sha256": "683ed4ffdbf21b0e9531145ed08f09463998411cdbaafd6d68ba20b29278f63e",
+        "current_source_sha256": "cac5c274b8818eacb064c2f279a07934721c7be2111abf0b60fca18cc151d9b9",
+        "practice_hash_matches": true,
+        "basis": {
+          "field": "summary",
+          "excerpt": "Si sceglie il meccanismo minimo che affronta un fallimento osservato e dispone di un segnale esterno verificabile."
+        },
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B109",
+        "target": "PAT:026",
+        "edge_id": "practice_a75a2ae3a869b333f5969eaf",
+        "relation": "DOCUMENTS_PRACTICE",
+        "stored_source_sha256": "683ed4ffdbf21b0e9531145ed08f09463998411cdbaafd6d68ba20b29278f63e",
+        "current_source_sha256": "cac5c274b8818eacb064c2f279a07934721c7be2111abf0b60fca18cc151d9b9",
+        "practice_hash_matches": true,
+        "basis": {
+          "occurrence_ids": [
+            "OCC:LOOP:T01"
+          ]
+        },
+        "occurrences": [
+          {
+            "id": "OCC:LOOP:T01",
+            "kind_ok": true,
+            "source_route_edge_id": "x10247",
+            "practice_route_edge_id": "x10249",
+            "occurrence_attributes": {
+              "label": "Run Until Done: Retry Against Reality",
+              "kind": "practice_occurrence",
+              "collection": "OCC",
+              "volume_id": "V05-H",
+              "family": "F03",
+              "alias": "Run Until Done: Retry Against Reality",
+              "source_file": "NDLE/new_chapters/chapter06_choosing_the_right_loop.tex",
+              "source_line": 200,
+              "source_end_line": 200,
+              "source_sha256": "a061daf1e97a16c322a46cf9724dd0d92531718b57a038decdf521c6103f68b9",
+              "original_attribution_passages": "[]",
+              "status": "HISTORICAL_SOURCE_OCCURRENCE",
+              "limitation": "Attribution retained as written in the supplied source, not independently verified inventorship.",
+              "practice_id": "PAT:026",
+              "family_name": "Delegation, Execution and Stopping",
+              "language": "en",
+              "original_atlas_volume_id": "V05"
+            },
+            "source_path_matches": true,
+            "source_file_hash_matches": true,
+            "historical_volume_matches": true,
+            "line_range_valid": true
+          }
+        ],
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B109",
+        "target": "PAT:027",
+        "edge_id": "practice_4ea333b952c9b4cfbb270886",
+        "relation": "DOCUMENTS_PRACTICE",
+        "stored_source_sha256": "683ed4ffdbf21b0e9531145ed08f09463998411cdbaafd6d68ba20b29278f63e",
+        "current_source_sha256": "cac5c274b8818eacb064c2f279a07934721c7be2111abf0b60fca18cc151d9b9",
+        "practice_hash_matches": true,
+        "basis": {
+          "occurrence_ids": [
+            "OCC:LOOP:T02"
+          ]
+        },
+        "occurrences": [
+          {
+            "id": "OCC:LOOP:T02",
+            "kind_ok": true,
+            "source_route_edge_id": "x10250",
+            "practice_route_edge_id": "x10252",
+            "occurrence_attributes": {
+              "label": "Maker–Checker: Separate Production from Acceptance",
+              "kind": "practice_occurrence",
+              "collection": "OCC",
+              "volume_id": "V05-H",
+              "family": "F07",
+              "alias": "Maker--Checker: Separate Production from Acceptance",
+              "source_file": "NDLE/new_chapters/chapter06_choosing_the_right_loop.tex",
+              "source_line": 273,
+              "source_end_line": 273,
+              "source_sha256": "a061daf1e97a16c322a46cf9724dd0d92531718b57a038decdf521c6103f68b9",
+              "original_attribution_passages": "[]",
+              "status": "HISTORICAL_SOURCE_OCCURRENCE",
+              "limitation": "Attribution retained as written in the supplied source, not independently verified inventorship.",
+              "practice_id": "PAT:027",
+              "family_name": "Tests, Oracles and Acceptance Evidence",
+              "language": "en",
+              "original_atlas_volume_id": "V05"
+            },
+            "source_path_matches": true,
+            "source_file_hash_matches": true,
+            "historical_volume_matches": true,
+            "line_range_valid": true
+          }
+        ],
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B109",
+        "target": "PAT:028",
+        "edge_id": "practice_70ada0130a23779949777be3",
+        "relation": "DOCUMENTS_PRACTICE",
+        "stored_source_sha256": "683ed4ffdbf21b0e9531145ed08f09463998411cdbaafd6d68ba20b29278f63e",
+        "current_source_sha256": "cac5c274b8818eacb064c2f279a07934721c7be2111abf0b60fca18cc151d9b9",
+        "practice_hash_matches": true,
+        "basis": {
+          "occurrence_ids": [
+            "OCC:LOOP:T03"
+          ]
+        },
+        "occurrences": [
+          {
+            "id": "OCC:LOOP:T03",
+            "kind_ok": true,
+            "source_route_edge_id": "x10253",
+            "practice_route_edge_id": "x10255",
+            "occurrence_attributes": {
+              "label": "Skills and Context Engineering: Remove Intent Debt",
+              "kind": "practice_occurrence",
+              "collection": "OCC",
+              "volume_id": "V05-H",
+              "family": "F09",
+              "alias": "Skills and Context Engineering: Remove Intent Debt",
+              "source_file": "NDLE/new_chapters/chapter06_choosing_the_right_loop.tex",
+              "source_line": 363,
+              "source_end_line": 363,
+              "source_sha256": "a061daf1e97a16c322a46cf9724dd0d92531718b57a038decdf521c6103f68b9",
+              "original_attribution_passages": "[]",
+              "status": "HISTORICAL_SOURCE_OCCURRENCE",
+              "limitation": "Attribution retained as written in the supplied source, not independently verified inventorship.",
+              "practice_id": "PAT:028",
+              "family_name": "Context, Memory and Handoffs",
+              "language": "en",
+              "original_atlas_volume_id": "V05"
+            },
+            "source_path_matches": true,
+            "source_file_hash_matches": true,
+            "historical_volume_matches": true,
+            "line_range_valid": true
+          }
+        ],
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B109",
+        "target": "PAT:029",
+        "edge_id": "practice_cc58a8dad7a2089fdf37d106",
+        "relation": "DOCUMENTS_PRACTICE",
+        "stored_source_sha256": "683ed4ffdbf21b0e9531145ed08f09463998411cdbaafd6d68ba20b29278f63e",
+        "current_source_sha256": "cac5c274b8818eacb064c2f279a07934721c7be2111abf0b60fca18cc151d9b9",
+        "practice_hash_matches": true,
+        "basis": {
+          "occurrence_ids": [
+            "OCC:LOOP:T04"
+          ]
+        },
+        "occurrences": [
+          {
+            "id": "OCC:LOOP:T04",
+            "kind_ok": true,
+            "source_route_edge_id": "x10256",
+            "practice_route_edge_id": "x10258",
+            "occurrence_attributes": {
+              "label": "Memory and Retrieval: Read What the Model Could Not Know",
+              "kind": "practice_occurrence",
+              "collection": "OCC",
+              "volume_id": "V05-H",
+              "family": "F09",
+              "alias": "Memory and Retrieval: Read What the Model Could Not Know",
+              "source_file": "NDLE/new_chapters/chapter06_choosing_the_right_loop.tex",
+              "source_line": 395,
+              "source_end_line": 395,
+              "source_sha256": "a061daf1e97a16c322a46cf9724dd0d92531718b57a038decdf521c6103f68b9",
+              "original_attribution_passages": "[]",
+              "status": "HISTORICAL_SOURCE_OCCURRENCE",
+              "limitation": "Attribution retained as written in the supplied source, not independently verified inventorship.",
+              "practice_id": "PAT:029",
+              "family_name": "Context, Memory and Handoffs",
+              "language": "en",
+              "original_atlas_volume_id": "V05"
+            },
+            "source_path_matches": true,
+            "source_file_hash_matches": true,
+            "historical_volume_matches": true,
+            "line_range_valid": true
+          }
+        ],
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B109",
+        "target": "PAT:030",
+        "edge_id": "practice_ac23bae551d1c250dea0770d",
+        "relation": "DOCUMENTS_PRACTICE",
+        "stored_source_sha256": "683ed4ffdbf21b0e9531145ed08f09463998411cdbaafd6d68ba20b29278f63e",
+        "current_source_sha256": "cac5c274b8818eacb064c2f279a07934721c7be2111abf0b60fca18cc151d9b9",
+        "practice_hash_matches": true,
+        "basis": {
+          "occurrence_ids": [
+            "OCC:LOOP:T05"
+          ]
+        },
+        "occurrences": [
+          {
+            "id": "OCC:LOOP:T05",
+            "kind_ok": true,
+            "source_route_edge_id": "x10259",
+            "practice_route_edge_id": "x10261",
+            "occurrence_attributes": {
+              "label": "Connectors and Tools: Move Exact Work Outside the Weights",
+              "kind": "practice_occurrence",
+              "collection": "OCC",
+              "volume_id": "V05-H",
+              "family": "F06",
+              "alias": "Connectors and Tools: Move Exact Work Outside the Weights",
+              "source_file": "NDLE/new_chapters/chapter06_choosing_the_right_loop.tex",
+              "source_line": 454,
+              "source_end_line": 454,
+              "source_sha256": "a061daf1e97a16c322a46cf9724dd0d92531718b57a038decdf521c6103f68b9",
+              "original_attribution_passages": "[]",
+              "status": "HISTORICAL_SOURCE_OCCURRENCE",
+              "limitation": "Attribution retained as written in the supplied source, not independently verified inventorship.",
+              "practice_id": "PAT:030",
+              "family_name": "Security of the Toolchain and Its Effects",
+              "language": "en",
+              "original_atlas_volume_id": "V05"
+            },
+            "source_path_matches": true,
+            "source_file_hash_matches": true,
+            "historical_volume_matches": true,
+            "line_range_valid": true
+          }
+        ],
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B109",
+        "target": "PAT:031",
+        "edge_id": "practice_9d665d3ee6f1c12156b81c25",
+        "relation": "DOCUMENTS_PRACTICE",
+        "stored_source_sha256": "683ed4ffdbf21b0e9531145ed08f09463998411cdbaafd6d68ba20b29278f63e",
+        "current_source_sha256": "cac5c274b8818eacb064c2f279a07934721c7be2111abf0b60fca18cc151d9b9",
+        "practice_hash_matches": true,
+        "basis": {
+          "occurrence_ids": [
+            "OCC:LOOP:T06"
+          ]
+        },
+        "occurrences": [
+          {
+            "id": "OCC:LOOP:T06",
+            "kind_ok": true,
+            "source_route_edge_id": "x10262",
+            "practice_route_edge_id": "x10264",
+            "occurrence_attributes": {
+              "label": "Worktrees: Isolate the Write Domains",
+              "kind": "practice_occurrence",
+              "collection": "OCC",
+              "volume_id": "V05-H",
+              "family": "F11",
+              "alias": "Worktrees: Isolate the Write Domains",
+              "source_file": "NDLE/new_chapters/chapter06_choosing_the_right_loop.tex",
+              "source_line": 511,
+              "source_end_line": 511,
+              "source_sha256": "a061daf1e97a16c322a46cf9724dd0d92531718b57a038decdf521c6103f68b9",
+              "original_attribution_passages": "[]",
+              "status": "HISTORICAL_SOURCE_OCCURRENCE",
+              "limitation": "Attribution retained as written in the supplied source, not independently verified inventorship.",
+              "practice_id": "PAT:031",
+              "family_name": "Coordination, Governance and Adoption",
+              "language": "en",
+              "original_atlas_volume_id": "V05"
+            },
+            "source_path_matches": true,
+            "source_file_hash_matches": true,
+            "historical_volume_matches": true,
+            "line_range_valid": true
+          }
+        ],
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B109",
+        "target": "PAT:032",
+        "edge_id": "practice_e63992d5566d9c7d4e51fcb4",
+        "relation": "DOCUMENTS_PRACTICE",
+        "stored_source_sha256": "683ed4ffdbf21b0e9531145ed08f09463998411cdbaafd6d68ba20b29278f63e",
+        "current_source_sha256": "cac5c274b8818eacb064c2f279a07934721c7be2111abf0b60fca18cc151d9b9",
+        "practice_hash_matches": true,
+        "basis": {
+          "occurrence_ids": [
+            "OCC:LOOP:T07"
+          ]
+        },
+        "occurrences": [
+          {
+            "id": "OCC:LOOP:T07",
+            "kind_ok": true,
+            "source_route_edge_id": "x10266",
+            "practice_route_edge_id": "x10268",
+            "occurrence_attributes": {
+              "label": "Multi-Loop Coordination: One Owner per Target",
+              "kind": "practice_occurrence",
+              "collection": "OCC",
+              "volume_id": "V05-H",
+              "family": "F11",
+              "alias": "Multi-Loop Coordination: One Owner per Target",
+              "source_file": "NDLE/new_chapters/chapter06_choosing_the_right_loop.tex",
+              "source_line": 559,
+              "source_end_line": 559,
+              "source_sha256": "a061daf1e97a16c322a46cf9724dd0d92531718b57a038decdf521c6103f68b9",
+              "original_attribution_passages": "[]",
+              "status": "HISTORICAL_SOURCE_OCCURRENCE",
+              "limitation": "Attribution retained as written in the supplied source, not independently verified inventorship.",
+              "practice_id": "PAT:032",
+              "family_name": "Coordination, Governance and Adoption",
+              "language": "en",
+              "original_atlas_volume_id": "V05"
+            },
+            "source_path_matches": true,
+            "source_file_hash_matches": true,
+            "historical_volume_matches": true,
+            "line_range_valid": true
+          }
+        ],
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B109",
+        "target": "PAT:033",
+        "edge_id": "practice_320b7c2dfc9e1066eadd52f9",
+        "relation": "DOCUMENTS_PRACTICE",
+        "stored_source_sha256": "683ed4ffdbf21b0e9531145ed08f09463998411cdbaafd6d68ba20b29278f63e",
+        "current_source_sha256": "cac5c274b8818eacb064c2f279a07934721c7be2111abf0b60fca18cc151d9b9",
+        "practice_hash_matches": true,
+        "basis": {
+          "occurrence_ids": [
+            "OCC:LOOP:T08"
+          ]
+        },
+        "occurrences": [
+          {
+            "id": "OCC:LOOP:T08",
+            "kind_ok": true,
+            "source_route_edge_id": "x10269",
+            "practice_route_edge_id": "x10271",
+            "occurrence_attributes": {
+              "label": "Budget and Observability: Price the Next Attempt",
+              "kind": "practice_occurrence",
+              "collection": "OCC",
+              "volume_id": "V05-H",
+              "family": "F12",
+              "alias": "Budget and Observability: Price the Next Attempt",
+              "source_file": "NDLE/new_chapters/chapter06_choosing_the_right_loop.tex",
+              "source_line": 632,
+              "source_end_line": 632,
+              "source_sha256": "a061daf1e97a16c322a46cf9724dd0d92531718b57a038decdf521c6103f68b9",
+              "original_attribution_passages": "[]",
+              "status": "HISTORICAL_SOURCE_OCCURRENCE",
+              "limitation": "Attribution retained as written in the supplied source, not independently verified inventorship.",
+              "practice_id": "PAT:033",
+              "family_name": "Economics, Infrastructure and Work",
+              "language": "en",
+              "original_atlas_volume_id": "V05"
+            },
+            "source_path_matches": true,
+            "source_file_hash_matches": true,
+            "historical_volume_matches": true,
+            "line_range_valid": true
+          }
+        ],
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B109",
+        "target": "PAT:034",
+        "edge_id": "practice_3c68de840d45fc3cdccafac0",
+        "relation": "DOCUMENTS_PRACTICE",
+        "stored_source_sha256": "683ed4ffdbf21b0e9531145ed08f09463998411cdbaafd6d68ba20b29278f63e",
+        "current_source_sha256": "cac5c274b8818eacb064c2f279a07934721c7be2111abf0b60fca18cc151d9b9",
+        "practice_hash_matches": true,
+        "basis": {
+          "occurrence_ids": [
+            "OCC:LOOP:T09"
+          ]
+        },
+        "occurrences": [
+          {
+            "id": "OCC:LOOP:T09",
+            "kind_ok": true,
+            "source_route_edge_id": "x10272",
+            "practice_route_edge_id": "x10274",
+            "occurrence_attributes": {
+              "label": "Safety and Guardrails: Verification Is Not Authorization",
+              "kind": "practice_occurrence",
+              "collection": "OCC",
+              "volume_id": "V05-H",
+              "family": "F06",
+              "alias": "Safety and Guardrails: Verification Is Not Authorization",
+              "source_file": "NDLE/new_chapters/chapter06_choosing_the_right_loop.tex",
+              "source_line": 692,
+              "source_end_line": 692,
+              "source_sha256": "a061daf1e97a16c322a46cf9724dd0d92531718b57a038decdf521c6103f68b9",
+              "original_attribution_passages": "[]",
+              "status": "HISTORICAL_SOURCE_OCCURRENCE",
+              "limitation": "Attribution retained as written in the supplied source, not independently verified inventorship.",
+              "practice_id": "PAT:034",
+              "family_name": "Security of the Toolchain and Its Effects",
+              "language": "en",
+              "original_atlas_volume_id": "V05"
+            },
+            "source_path_matches": true,
+            "source_file_hash_matches": true,
+            "historical_volume_matches": true,
+            "line_range_valid": true
+          }
+        ],
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B109",
+        "target": "PAT:035",
+        "edge_id": "practice_d9fa1c6f1ba7b423fb7d0880",
+        "relation": "DOCUMENTS_PRACTICE",
+        "stored_source_sha256": "683ed4ffdbf21b0e9531145ed08f09463998411cdbaafd6d68ba20b29278f63e",
+        "current_source_sha256": "cac5c274b8818eacb064c2f279a07934721c7be2111abf0b60fca18cc151d9b9",
+        "practice_hash_matches": true,
+        "basis": {
+          "occurrence_ids": [
+            "OCC:LOOP:T10"
+          ]
+        },
+        "occurrences": [
+          {
+            "id": "OCC:LOOP:T10",
+            "kind_ok": true,
+            "source_route_edge_id": "x10275",
+            "practice_route_edge_id": "x10277",
+            "occurrence_attributes": {
+              "label": "Daily Triage: rank the rare urgent item",
+              "kind": "practice_occurrence",
+              "collection": "OCC",
+              "volume_id": "V05-H",
+              "family": "F11",
+              "alias": "Daily Triage: rank the rare urgent item",
+              "source_file": "NDLE/new_chapters/chapter06_choosing_the_right_loop.tex",
+              "source_line": 809,
+              "source_end_line": 809,
+              "source_sha256": "a061daf1e97a16c322a46cf9724dd0d92531718b57a038decdf521c6103f68b9",
+              "original_attribution_passages": "[]",
+              "status": "HISTORICAL_SOURCE_OCCURRENCE",
+              "limitation": "Attribution retained as written in the supplied source, not independently verified inventorship.",
+              "practice_id": "PAT:035",
+              "family_name": "Coordination, Governance and Adoption",
+              "language": "en",
+              "original_atlas_volume_id": "V05"
+            },
+            "source_path_matches": true,
+            "source_file_hash_matches": true,
+            "historical_volume_matches": true,
+            "line_range_valid": true
+          }
+        ],
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B109",
+        "target": "PAT:036",
+        "edge_id": "practice_70fafe663b1593f5e5a31788",
+        "relation": "DOCUMENTS_PRACTICE",
+        "stored_source_sha256": "683ed4ffdbf21b0e9531145ed08f09463998411cdbaafd6d68ba20b29278f63e",
+        "current_source_sha256": "cac5c274b8818eacb064c2f279a07934721c7be2111abf0b60fca18cc151d9b9",
+        "practice_hash_matches": true,
+        "basis": {
+          "occurrence_ids": [
+            "OCC:LOOP:T11"
+          ]
+        },
+        "occurrences": [
+          {
+            "id": "OCC:LOOP:T11",
+            "kind_ok": true,
+            "source_route_edge_id": "x10278",
+            "practice_route_edge_id": "x10280",
+            "occurrence_attributes": {
+              "label": "CI Sweeper: classify before fixing",
+              "kind": "practice_occurrence",
+              "collection": "OCC",
+              "volume_id": "V05-H",
+              "family": "F05",
+              "alias": "CI Sweeper: classify before fixing",
+              "source_file": "NDLE/new_chapters/chapter06_choosing_the_right_loop.tex",
+              "source_line": 842,
+              "source_end_line": 842,
+              "source_sha256": "a061daf1e97a16c322a46cf9724dd0d92531718b57a038decdf521c6103f68b9",
+              "original_attribution_passages": "[]",
+              "status": "HISTORICAL_SOURCE_OCCURRENCE",
+              "limitation": "Attribution retained as written in the supplied source, not independently verified inventorship.",
+              "practice_id": "PAT:036",
+              "family_name": "Architecture, Evolution and Maintenance",
+              "language": "en",
+              "original_atlas_volume_id": "V05"
+            },
+            "source_path_matches": true,
+            "source_file_hash_matches": true,
+            "historical_volume_matches": true,
+            "line_range_valid": true
+          }
+        ],
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B109",
+        "target": "PAT:037",
+        "edge_id": "practice_e4a3e60f9b5ca93a2f17892a",
+        "relation": "DOCUMENTS_PRACTICE",
+        "stored_source_sha256": "683ed4ffdbf21b0e9531145ed08f09463998411cdbaafd6d68ba20b29278f63e",
+        "current_source_sha256": "cac5c274b8818eacb064c2f279a07934721c7be2111abf0b60fca18cc151d9b9",
+        "practice_hash_matches": true,
+        "basis": {
+          "occurrence_ids": [
+            "OCC:LOOP:T12"
+          ]
+        },
+        "occurrences": [
+          {
+            "id": "OCC:LOOP:T12",
+            "kind_ok": true,
+            "source_route_edge_id": "x10281",
+            "practice_route_edge_id": "x10283",
+            "occurrence_attributes": {
+              "label": "Dependency Sweeper: route by risk",
+              "kind": "practice_occurrence",
+              "collection": "OCC",
+              "volume_id": "V05-H",
+              "family": "F06",
+              "alias": "Dependency Sweeper: route by risk",
+              "source_file": "NDLE/new_chapters/chapter06_choosing_the_right_loop.tex",
+              "source_line": 870,
+              "source_end_line": 870,
+              "source_sha256": "a061daf1e97a16c322a46cf9724dd0d92531718b57a038decdf521c6103f68b9",
+              "original_attribution_passages": "[]",
+              "status": "HISTORICAL_SOURCE_OCCURRENCE",
+              "limitation": "Attribution retained as written in the supplied source, not independently verified inventorship.",
+              "practice_id": "PAT:037",
+              "family_name": "Security of the Toolchain and Its Effects",
+              "language": "en",
+              "original_atlas_volume_id": "V05"
+            },
+            "source_path_matches": true,
+            "source_file_hash_matches": true,
+            "historical_volume_matches": true,
+            "line_range_valid": true
+          }
+        ],
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B109",
+        "target": "PAT:038",
+        "edge_id": "practice_eddba8e41e18eee66011fabe",
+        "relation": "DOCUMENTS_PRACTICE",
+        "stored_source_sha256": "683ed4ffdbf21b0e9531145ed08f09463998411cdbaafd6d68ba20b29278f63e",
+        "current_source_sha256": "cac5c274b8818eacb064c2f279a07934721c7be2111abf0b60fca18cc151d9b9",
+        "practice_hash_matches": true,
+        "basis": {
+          "occurrence_ids": [
+            "OCC:LOOP:T13"
+          ]
+        },
+        "occurrences": [
+          {
+            "id": "OCC:LOOP:T13",
+            "kind_ok": true,
+            "source_route_edge_id": "x10284",
+            "practice_route_edge_id": "x10286",
+            "occurrence_attributes": {
+              "label": "Duplicate detection",
+              "kind": "practice_occurrence",
+              "collection": "OCC",
+              "volume_id": "V05-H",
+              "family": "F09",
+              "alias": "Duplicate detection",
+              "source_file": "NDLE/new_chapters/chapter06_choosing_the_right_loop.tex",
+              "source_line": 124,
+              "source_end_line": 124,
+              "source_sha256": "a061daf1e97a16c322a46cf9724dd0d92531718b57a038decdf521c6103f68b9",
+              "original_attribution_passages": "[]",
+              "status": "HISTORICAL_SOURCE_OCCURRENCE",
+              "limitation": "Attribution retained as written in the supplied source, not independently verified inventorship.",
+              "practice_id": "PAT:038",
+              "family_name": "Context, Memory and Handoffs",
+              "language": "en",
+              "original_atlas_volume_id": "V05"
+            },
+            "source_path_matches": true,
+            "source_file_hash_matches": true,
+            "historical_volume_matches": true,
+            "line_range_valid": true
+          }
+        ],
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B109",
+        "target": "PAT:039",
+        "edge_id": "practice_812e40ee390984034a187dd3",
+        "relation": "DOCUMENTS_PRACTICE",
+        "stored_source_sha256": "683ed4ffdbf21b0e9531145ed08f09463998411cdbaafd6d68ba20b29278f63e",
+        "current_source_sha256": "cac5c274b8818eacb064c2f279a07934721c7be2111abf0b60fca18cc151d9b9",
+        "practice_hash_matches": true,
+        "basis": {
+          "occurrence_ids": [
+            "OCC:LOOP:T14"
+          ]
+        },
+        "occurrences": [
+          {
+            "id": "OCC:LOOP:T14",
+            "kind_ok": true,
+            "source_route_edge_id": "x10287",
+            "practice_route_edge_id": "x10289",
+            "occurrence_attributes": {
+              "label": "PR babysitter",
+              "kind": "practice_occurrence",
+              "collection": "OCC",
+              "volume_id": "V05-H",
+              "family": "F08",
+              "alias": "PR babysitter",
+              "source_file": "NDLE/new_chapters/chapter06_choosing_the_right_loop.tex",
+              "source_line": 126,
+              "source_end_line": 126,
+              "source_sha256": "a061daf1e97a16c322a46cf9724dd0d92531718b57a038decdf521c6103f68b9",
+              "original_attribution_passages": "[]",
+              "status": "HISTORICAL_SOURCE_OCCURRENCE",
+              "limitation": "Attribution retained as written in the supplied source, not independently verified inventorship.",
+              "practice_id": "PAT:039",
+              "family_name": "Critique, Review and Trust",
+              "language": "en",
+              "original_atlas_volume_id": "V05"
+            },
+            "source_path_matches": true,
+            "source_file_hash_matches": true,
+            "historical_volume_matches": true,
+            "line_range_valid": true
+          }
+        ],
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B109",
+        "target": "PAT:040",
+        "edge_id": "practice_a13b5a9fd80421015d55e7cf",
+        "relation": "DOCUMENTS_PRACTICE",
+        "stored_source_sha256": "683ed4ffdbf21b0e9531145ed08f09463998411cdbaafd6d68ba20b29278f63e",
+        "current_source_sha256": "cac5c274b8818eacb064c2f279a07934721c7be2111abf0b60fca18cc151d9b9",
+        "practice_hash_matches": true,
+        "basis": {
+          "occurrence_ids": [
+            "OCC:LOOP:T15"
+          ]
+        },
+        "occurrences": [
+          {
+            "id": "OCC:LOOP:T15",
+            "kind_ok": true,
+            "source_route_edge_id": "x10290",
+            "practice_route_edge_id": "x10292",
+            "occurrence_attributes": {
+              "label": "Post-merge cleanup",
+              "kind": "practice_occurrence",
+              "collection": "OCC",
+              "volume_id": "V05-H",
+              "family": "F05",
+              "alias": "Post-merge cleanup",
+              "source_file": "NDLE/new_chapters/chapter06_choosing_the_right_loop.tex",
+              "source_line": 128,
+              "source_end_line": 128,
+              "source_sha256": "a061daf1e97a16c322a46cf9724dd0d92531718b57a038decdf521c6103f68b9",
+              "original_attribution_passages": "[]",
+              "status": "HISTORICAL_SOURCE_OCCURRENCE",
+              "limitation": "Attribution retained as written in the supplied source, not independently verified inventorship.",
+              "practice_id": "PAT:040",
+              "family_name": "Architecture, Evolution and Maintenance",
+              "language": "en",
+              "original_atlas_volume_id": "V05"
+            },
+            "source_path_matches": true,
+            "source_file_hash_matches": true,
+            "historical_volume_matches": true,
+            "line_range_valid": true
+          }
+        ],
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B109",
+        "target": "PAT:041",
+        "edge_id": "practice_6011597b986b28c4313f9ec6",
+        "relation": "DOCUMENTS_PRACTICE",
+        "stored_source_sha256": "683ed4ffdbf21b0e9531145ed08f09463998411cdbaafd6d68ba20b29278f63e",
+        "current_source_sha256": "cac5c274b8818eacb064c2f279a07934721c7be2111abf0b60fca18cc151d9b9",
+        "practice_hash_matches": true,
+        "basis": {
+          "occurrence_ids": [
+            "OCC:LOOP:T16"
+          ]
+        },
+        "occurrences": [
+          {
+            "id": "OCC:LOOP:T16",
+            "kind_ok": true,
+            "source_route_edge_id": "x10293",
+            "practice_route_edge_id": "x10295",
+            "occurrence_attributes": {
+              "label": "Changelog drafter",
+              "kind": "practice_occurrence",
+              "collection": "OCC",
+              "volume_id": "V05-H",
+              "family": "F09",
+              "alias": "Changelog drafter",
+              "source_file": "NDLE/new_chapters/chapter06_choosing_the_right_loop.tex",
+              "source_line": 129,
+              "source_end_line": 129,
+              "source_sha256": "a061daf1e97a16c322a46cf9724dd0d92531718b57a038decdf521c6103f68b9",
+              "original_attribution_passages": "[]",
+              "status": "HISTORICAL_SOURCE_OCCURRENCE",
+              "limitation": "Attribution retained as written in the supplied source, not independently verified inventorship.",
+              "practice_id": "PAT:041",
+              "family_name": "Context, Memory and Handoffs",
+              "language": "en",
+              "original_atlas_volume_id": "V05"
+            },
+            "source_path_matches": true,
+            "source_file_hash_matches": true,
+            "historical_volume_matches": true,
+            "line_range_valid": true
+          }
+        ],
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "B109",
+        "target": "PAT:042",
+        "edge_id": "practice_e0a5a830f4f40a8d8b656358",
+        "relation": "DOCUMENTS_PRACTICE",
+        "stored_source_sha256": "683ed4ffdbf21b0e9531145ed08f09463998411cdbaafd6d68ba20b29278f63e",
+        "current_source_sha256": "cac5c274b8818eacb064c2f279a07934721c7be2111abf0b60fca18cc151d9b9",
+        "practice_hash_matches": true,
+        "basis": {
+          "occurrence_ids": [
+            "OCC:LOOP:T17"
+          ]
+        },
+        "occurrences": [
+          {
+            "id": "OCC:LOOP:T17",
+            "kind_ok": true,
+            "source_route_edge_id": "x10296",
+            "practice_route_edge_id": "x10298",
+            "occurrence_attributes": {
+              "label": "Capstone orchestra",
+              "kind": "practice_occurrence",
+              "collection": "OCC",
+              "volume_id": "V05-H",
+              "family": "F12",
+              "alias": "Capstone orchestra",
+              "source_file": "NDLE/new_chapters/chapter06_choosing_the_right_loop.tex",
+              "source_line": 130,
+              "source_end_line": 130,
+              "source_sha256": "a061daf1e97a16c322a46cf9724dd0d92531718b57a038decdf521c6103f68b9",
+              "original_attribution_passages": "[]",
+              "status": "HISTORICAL_SOURCE_OCCURRENCE",
+              "limitation": "Attribution retained as written in the supplied source, not independently verified inventorship.",
+              "practice_id": "PAT:042",
+              "family_name": "Economics, Infrastructure and Work",
+              "language": "en",
+              "original_atlas_volume_id": "V05"
+            },
+            "source_path_matches": true,
+            "source_file_hash_matches": true,
+            "historical_volume_matches": true,
+            "line_range_valid": true
+          }
+        ],
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "O012",
+        "target": "PAT:031",
+        "edge_id": "practice_92b36177f14f27a7389500af",
+        "relation": "INFORMS_PRACTICE",
+        "stored_source_sha256": "ee1941cb401f27aa724b547b8645540f97772eb8324dd3a101c69ad71d7c1774",
+        "current_source_sha256": "a436f75618ea0873f880f4d0d6deda6834d5bbcb68b0064814e1265dabc85206",
+        "practice_hash_matches": true,
+        "basis": {
+          "field": "summary",
+          "excerpt": "Osmani identifies five interoperable loop-building primitives—scheduling, worktrees, skills, connectors and subagents—plus durable external memory."
+        },
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "O012",
+        "target": "PAT:042",
+        "edge_id": "practice_0e6e832a34685d785b08c96c",
+        "relation": "INFORMS_PRACTICE",
+        "stored_source_sha256": "ee1941cb401f27aa724b547b8645540f97772eb8324dd3a101c69ad71d7c1774",
+        "current_source_sha256": "a436f75618ea0873f880f4d0d6deda6834d5bbcb68b0064814e1265dabc85206",
+        "practice_hash_matches": true,
+        "basis": {
+          "field": "summary",
+          "excerpt": "Osmani identifies five interoperable loop-building primitives—scheduling, worktrees, skills, connectors and subagents—plus durable external memory."
+        },
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      },
+      {
+        "source": "P110",
+        "target": "PAT:023",
+        "edge_id": "practice_61f079b82de5f9591f2f6f1a",
+        "relation": "INFORMS_PRACTICE",
+        "stored_source_sha256": "34e9f196616cd6c072e49a1f3202b4004b9172ea4de1aba27392e62d04ab018f",
+        "current_source_sha256": "318947bfaba8ca9c2673054657e8ae64b9bb9e9036068d6d11bd204e74842824",
+        "practice_hash_matches": true,
+        "basis": {
+          "field": "summary",
+          "excerpt": "Orosz traces Ralph-style loops, scheduled triggers and goal-oriented harness features."
+        },
+        "basis_valid": true,
+        "stored_hash_matches_v13_5": true
+      }
+    ],
+    "source_changes_since_v13_5": {
+      "B104": {
+        "fields": [
+          "attributes",
+          "volumes",
+          "book"
+        ],
+        "attribute_fields": [
+          "volume_id",
+          "original_atlas_volume_id"
+        ],
+        "hash_changed": true
+      },
+      "B105": {
+        "fields": [
+          "attributes",
+          "volumes",
+          "book"
+        ],
+        "attribute_fields": [
+          "volume_id",
+          "original_atlas_volume_id"
+        ],
+        "hash_changed": true
+      },
+      "B106": {
+        "fields": [
+          "attributes",
+          "volumes",
+          "book"
+        ],
+        "attribute_fields": [
+          "volume_id",
+          "original_atlas_volume_id"
+        ],
+        "hash_changed": true
+      },
+      "B107": {
+        "fields": [
+          "attributes",
+          "volumes",
+          "book"
+        ],
+        "attribute_fields": [
+          "volume_id",
+          "original_atlas_volume_id"
+        ],
+        "hash_changed": true
+      },
+      "B108": {
+        "fields": [
+          "attributes",
+          "volumes",
+          "book"
+        ],
+        "attribute_fields": [
+          "volume_id",
+          "original_atlas_volume_id"
+        ],
+        "hash_changed": true
+      },
+      "B109": {
+        "fields": [
+          "attributes",
+          "volumes",
+          "book"
+        ],
+        "attribute_fields": [
+          "volume_id",
+          "original_atlas_volume_id"
+        ],
+        "hash_changed": true
+      },
+      "O012": {
+        "fields": [
+          "volumes"
+        ],
+        "attribute_fields": [],
+        "hash_changed": true
+      },
+      "P110": {
+        "fields": [
+          "volumes"
+        ],
+        "attribute_fields": [],
+        "hash_changed": true
+      }
+    },
+    "all_old_hashes_match_v13_5": true,
+    "all_occurrence_file_locators_match": true
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "static": {
+    "local_links_and_assets": 28254,
+    "local_fragments": 18524,
+    "graph_node_links": 720,
+    "public_html_files": 97
+  },
+  "source_revision": {
+    "passed_checks": 1430,
+    "reviewed_edge_rationales": 529,
+    "added_records_checked": 30,
+    "catalogue_exports_checked": 8,
+    "unchanged_book_nodes": 161
+  },
+  "book_navigation": {
+    "browser": "151.0.7922.34",
+    "passed_checks": 274,
+    "chapter_checks": 36,
+    "topic_to_corpus_record_routes": 4,
+    "book_routes": 4,
+    "historical_routes": 2,
+    "mobile_volume_pages": 2,
+    "graph_round_trips": 2,
+    "book_chapter_of_visible_edges": 18,
+    "book_chapter_topic_visible_edges": 63,
+    "preset_new_topics": 5
+  },
+  "source_navigation": {
+    "browser": "151.0.7922.34",
+    "passed_checks": 245,
+    "source_record_presence_checks": 60,
+    "bidirectional_reading_routes": 40,
+    "new_record_search_filters": 2,
+    "new_record_graph_routes": 2
+  },
+  "passed": true,
+  "failures": []
+}

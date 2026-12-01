@@ -1,5 +1,5 @@
 [
-  "UPDATE_v13_6_20261123.html",
+  "UPDATE_v13_7_1_20261201.html",
   "about.html",
   "attribution.html",
   "catalogues/books.html",
@@ -40,6 +40,7 @@
   "catalogues/topics.html",
   "catalogues/topics/agent-context-and-persistent-memory.html",
   "catalogues/topics/agent-failure-and-escalation.html",
+  "catalogues/topics/agent-instructions-and-conformance.html",
   "catalogues/topics/ai-as-reviewer.html",
   "catalogues/topics/architecture-and-modularity.html",
   "catalogues/topics/automation-bias-and-trust.html",
@@ -60,6 +61,7 @@
   "catalogues/topics/human-agent-collaboration.html",
   "catalogues/topics/human-cognitive-load.html",
   "catalogues/topics/independent-verification-and-oracles.html",
+  "catalogues/topics/inference-serving-and-runtime-efficiency.html",
   "catalogues/topics/long-running-agent-execution.html",
   "catalogues/topics/onboarding-and-developer-fluency.html",
   "catalogues/topics/operational-diagnosis-and-recovery.html",

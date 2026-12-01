@@ -1,17 +1,16 @@
 {
-  "release": "13.6",
-  "reviewed_on": "2026-11-07",
-  "source_count": 583,
-  "reviewed_source_count": 583,
-  "mapped_source_count": 500,
-  "excluded_source_count": 83,
+  "release": "13.7.1",
+  "reviewed_on": "2026-12-01",
+  "source_count": 621,
+  "reviewed_source_count": 621,
+  "mapped_source_count": 540,
+  "excluded_source_count": 81,
   "unreviewed_source_ids": [],
-  "eligible_source_count": 500,
+  "eligible_source_count": 540,
   "practice_count": 84,
   "linked_practice_count": 84,
-  "practices_with_external_sources": 69,
+  "practices_with_external_sources": 71,
   "practices_without_external_sources": [
-    "PAT:002",
     "PAT:004",
     "PAT:011",
     "PAT:013",
@@ -22,27 +21,26 @@
     "PAT:038",
     "PAT:041",
     "PAT:066",
-    "PAT:069",
     "PAT:071",
     "PAT:073",
     "PAT:081"
   ],
-  "link_count": 692,
-  "primary_link_count": 500,
+  "link_count": 775,
+  "primary_link_count": 540,
   "relation_counts": {
-    "INFORMS_PRACTICE": 379,
-    "CAUTIONS_PRACTICE": 157,
-    "DOCUMENTS_PRACTICE": 87,
-    "ILLUSTRATES_PRACTICE": 52,
-    "EVALUATES_PRACTICE": 17
+    "INFORMS_PRACTICE": 445,
+    "CAUTIONS_PRACTICE": 175,
+    "DOCUMENTS_PRACTICE": 67,
+    "ILLUSTRATES_PRACTICE": 64,
+    "EVALUATES_PRACTICE": 24
   },
   "collections": [
     {
       "collection": "W",
       "label": "Polimi",
-      "total": 229,
-      "mapped": 203,
-      "excluded": 26,
+      "total": 255,
+      "mapped": 227,
+      "excluded": 28,
       "unreviewed": 0
     },
     {
@@ -56,8 +54,8 @@
     {
       "collection": "P",
       "label": "Pragmatic Engineer",
-      "total": 127,
-      "mapped": 92,
+      "total": 131,
+      "mapped": 96,
       "excluded": 35,
       "unreviewed": 0
     },
@@ -72,9 +70,9 @@
     {
       "collection": "B",
       "label": "Earlier books",
-      "total": 111,
-      "mapped": 89,
-      "excluded": 22,
+      "total": 101,
+      "mapped": 83,
+      "excluded": 18,
       "unreviewed": 0
     },
     {
@@ -82,6 +80,14 @@
       "label": "NDSE2 chapters",
       "total": 13,
       "mapped": 13,
+      "excluded": 0,
+      "unreviewed": 0
+    },
+    {
+      "collection": "R",
+      "label": "Packt and ESA chapters",
+      "total": 18,
+      "mapped": 18,
       "excluded": 0,
       "unreviewed": 0
     }
@@ -247,42 +253,6 @@
       "basis": {
         "field": "summary",
         "excerpt": "L’apparato di fonti rende esplicita la genealogia del metodo autonomo."
-      }
-    },
-    {
-      "source": "B102",
-      "category": "non_operational_context",
-      "reason": "These opening pages qualify purpose, responsibility and the nature of the synthesis. They supply reading conditions, not a specific engineering control or trust-calibration procedure.",
-      "basis": {
-        "field": "summary",
-        "excerpt": "Le pagine iniziali qualificano finalità, responsabilità e natura della sintesi sui loop."
-      }
-    },
-    {
-      "source": "B103",
-      "category": "non_operational_context",
-      "reason": "The summary orients the volume around governed loops but does not identify a concrete mechanism or composition decision in the retained annotation. The full chapter records retain their classifications.",
-      "basis": {
-        "field": "summary",
-        "excerpt": "Il sommario introduce il loop come sistema governato, dal modello concettuale all’esecuzione locale."
-      }
-    },
-    {
-      "source": "B110",
-      "category": "navigation_only",
-      "reason": "The bibliography is an index of 85 cited works and their source genealogy. Its caution against counting derivatives as replications remains visible, but an index is not itself an operational evidence-pack method.",
-      "basis": {
-        "field": "summary",
-        "excerpt": "Le 85 voci bibliografiche raccolgono fonti practitioner, ricerca, strumenti e casi richiamati nel volume."
-      }
-    },
-    {
-      "source": "B111",
-      "category": "non_operational_context",
-      "reason": "The glossary supplies terminology for loop concepts, not a procedure for reconciling conflicting obligations across artifacts. No consistency gate is inferred from the existence of definitions.",
-      "basis": {
-        "field": "summary",
-        "excerpt": "Il glossario stabilizza il significato di loop limitato, stato durevole, backpressure ed evidenza."
       }
     },
     {
@@ -833,6 +803,24 @@
         "excerpt": "A theoretical model studies how competence, coordination and reproducible AI expertise affect the composition and size of firms."
       },
       "category": "non_operational_context"
+    },
+    {
+      "source": "W242",
+      "reason": "Macroeconomic/administrative labor-market context; no bounded engineering practice is evaluated or sufficiently operationalized. Connected through topics, chapter reading and source comparisons.",
+      "category": "non_operational_context",
+      "basis": {
+        "field": "summary",
+        "excerpt": "French administrative hiring and contract-ending records show weaker flows in occupations more exposed to generative AI, especially among younger workers. A matched firm survey also associates intensive reported AI use with reduced young-worker hiring, without a clear divergence in total employment. The paper describes labor-market patterns rather than an identified AI displacement effect."
+      }
+    },
+    {
+      "source": "W244",
+      "reason": "Cross-country sector productivity context; not an evaluation of a developer workflow, cost-control intervention or engineering practice. Connected through topics, chapter reading and source comparisons.",
+      "category": "non_operational_context",
+      "basis": {
+        "field": "summary",
+        "excerpt": "A Dallas Fed analysis compares productivity growth in AI-exposed sectors across countries with different levels of AI use. Stronger exposure–productivity associations appear where usage is higher. The author explicitly identifies the result as correlation: it supplies macroeconomic context and does not estimate the effect of giving a software team coding agents."
+      }
     }
   ],
   "semantics": "Reviewed editorial classifications of retained Atlas source annotations. Historical origins, background reasoning, reported cases, component evaluations and cautions have distinct meanings. No link alone establishes effectiveness, author endorsement, or a new manuscript citation."

@@ -1,20 +1,20 @@
 {
-  "site_version": "13.6",
-  "build_date": "2026-11-23",
-  "graph_version": "13.6",
-  "graph_snapshot": "2026-11-23",
+  "site_version": "13.7.1",
+  "build_date": "2026-12-01",
+  "graph_version": "13.7.1",
+  "graph_snapshot": "2026-12-01",
   "canonical_atlas": "https://popoloni.github.io/swe_knowledge_graph.html",
   "title": "Knowledge Atlas for AI and Software Engineering",
   "author": "Enrico Papalini",
   "bio": "Enrico Papalini is a software engineering leader and author based in Milan, Italy. With more than 25 years in software engineering and 15 in people management, his work focuses on AI-assisted development, intelligent automation and dependable financial-market systems. His career includes leadership roles at Euronext Securities, London Stock Exchange Group and Borsa Italiana. He writes the Non-Deterministic series and created this independent knowledge atlas.",
-  "bio_note": "Adapted from the author biography in Non-Deterministic Loop Engineering. This is an independent author project; the views expressed do not represent Euronext or any other institution.",
+  "bio_note": "Adapted from the author-supplied biography. This is an independent author project; the views expressed do not represent Euronext or any other institution.",
   "collections": [
     {
       "code": "W",
       "slug": "polimi",
       "title": "SE@PoliMi bibliography",
       "short": "Polimi",
-      "description": "229 research records discovered through Software Engineering @ PoliMi: the original 193-work snapshot plus 36 reviewed additions in this release. Original research authors, publication status, inspection scope and evidence limitations remain explicit. Summaries are independent atlas annotations.",
+      "description": "255 research records discovered through Software Engineering @ PoliMi: the original 193-work snapshot, 36 November additions and 26 December additions. Eight existing records were updated in December. Original research authors, publication status, inspection scope and evidence limitations remain explicit. Summaries are independent Atlas annotations.",
       "source_url": "https://www.sepolimi.com/p/se-ai-annotated-bibliography"
     },
     {
@@ -30,7 +30,7 @@
       "slug": "pragmatic-engineer",
       "title": "The Pragmatic Engineer",
       "short": "Pragmatic Engineer",
-      "description": "127 written Pragmatic Engineer records. Blog and Deepdives are deduplicated; The Pulse title-prefix and podcast exclusions remain in force.",
+      "description": "131 written Pragmatic Engineer records, including four reviewed additions through 1 December 2026. Blog and Deepdives are deduplicated; Pulse, podcast and promotion exclusions remain explicit. Three new records are based on public previews, with their inspected boundaries recorded.",
       "source_url": "https://newsletter.pragmaticengineer.com/"
     },
     {
@@ -46,7 +46,7 @@
       "slug": "books",
       "title": "Earlier Non-Deterministic books",
       "short": "Earlier books",
-      "description": "111 chapter and file records from four earlier volumes and the historical self-published loop edition. These cards retain their original English and Italian catalogue wording and trace the source files used by the Atlas.",
+      "description": "101 chapter and informative-file records from four earlier author volumes. The current loop book is represented by its six published Packt chapters in collection R.",
       "source_url": ""
     },
     {
@@ -62,7 +62,7 @@
       "slug": "reviewed-chapters",
       "title": "Packt and ESA chapters",
       "short": "Packt and ESA chapters",
-      "description": "Six chapters from Loop Engineering for AI Agents and twelve from Engineering Software with Agentic AI. Each record identifies the edition, the chapter and its topics.",
+      "description": "Six published Packt chapters and twelve published ESA chapters, with reviewed topics, cross-book reading and practice classifications. ESA provenance is checked against final production revision 5.6.2.",
       "source_url": ""
     },
     {
@@ -79,7 +79,7 @@
   "graph_json": "data/graph/knowledge_graph_current.json",
   "graph_graphml": "data/graph/knowledge_graph_current.graphml",
   "payload_json": "data/graph/atlas_payload_current.json",
-  "release_notes": "UPDATE_v13_6_20261123.html",
+  "release_notes": "UPDATE_v13_7_1_20261201.html",
   "practice_content_schema": 1,
   "book_series": {
     "title": "Non-Deterministic series",
@@ -96,91 +96,72 @@
     ]
   },
   "book_publications_json": "source/book_publications.json",
-  "publications_audit_json": "source/book_chapter_review.json",
+  "publications_audit_json": "source/edition_correction_review.json",
   "polimi_update": {
-    "kind": "atlas_polimi_update/1",
-    "date": "2026-11-06",
-    "baseline_count": 193,
-    "current_count": 229,
+    "kind": "atlas_december_update/1",
+    "date": "2026-12-01",
+    "baseline_count": 229,
+    "current_count": 255,
     "added_ids": [
-      "W194",
-      "W195",
-      "W196",
-      "W197",
-      "W198",
-      "W199",
-      "W200",
-      "W201",
-      "W202",
-      "W203",
-      "W204",
-      "W205",
-      "W206",
-      "W207",
-      "W208",
-      "W209",
-      "W210",
-      "W211",
-      "W212",
-      "W213",
-      "W214",
-      "W215",
-      "W216",
-      "W217",
-      "W218",
-      "W219",
-      "W220",
-      "W221",
-      "W222",
-      "W223",
-      "W224",
-      "W225",
-      "W226",
-      "W227",
-      "W228",
-      "W229"
+      "W230",
+      "W231",
+      "W232",
+      "W233",
+      "W234",
+      "W235",
+      "W236",
+      "W237",
+      "W238",
+      "W239",
+      "W240",
+      "W241",
+      "W242",
+      "W243",
+      "W244",
+      "W245",
+      "W246",
+      "W247",
+      "W248",
+      "W249",
+      "W250",
+      "W251",
+      "W252",
+      "W253",
+      "W254",
+      "W255"
     ],
     "revised_ids": [
-      "W011",
-      "W024",
-      "W031",
-      "W032",
-      "W055",
-      "W056",
-      "W069",
-      "W071",
-      "W093",
-      "W104",
-      "W107",
-      "W124",
-      "W147",
-      "W193"
+      "W152",
+      "W016",
+      "W196",
+      "W151",
+      "W105",
+      "W118",
+      "W049",
+      "W012"
     ],
     "coverage": {
       "status": "complete_with_disclosed_limits",
-      "through": "2026-11-06",
+      "through": "2026-12-01",
       "sources": [
         {
           "collection": "W",
           "urls": [
-            "https://www.sepolimi.com/p/se-and-ai-monthly-bulletin-november",
-            "https://www.sepolimi.com/p/se-ai-annotated-bibliography"
+            "https://www.sepolimi.com/p/se-and-ai-monthly-bulletin-december"
           ],
-          "method": "Reconcile the November bulletin against the pinned 193-record W collection; check primary sources and identity aliases; inspect current publication/version metadata.",
+          "method": "Reconcile all 26 additions, five publications, three arXiv revisions and one correction against the pinned 229-record baseline; inspect primary text or publication metadata as recorded per entry.",
           "status": "complete"
         }
       ],
       "limitations": [
-        "The discovery set is the bulletin published 4 November 2026, covering changes through 1 November. Primary-source metadata was checked on 6 November; this is not a claim of exhaustive worldwide research coverage through that date.",
-        "Nineteen new records were checked at primary-abstract level. The remaining 17 have primary text, selected manuscript sections or a primary report page checked. Scope is recorded on each entry; no experimental or statistical results were independently replicated.",
-        "Accepted manuscripts, working papers, research reports and opinion remain distinct from published peer-reviewed articles. The CACM opinion has no new empirical evaluation.",
-        "Alanazi et al. report internally inconsistent task-time statistics. This unresolved reporting issue is disclosed; the atlas does not repair the values or repeat a significant time-saving conclusion.",
-        "Historical graph assertions and source-audit fields are retained. Current correction and classification fields identify revised interpretations; new chapter links are reading suggestions rather than additions to the published manuscript."
+        "Discovery is the December bulletin, published 1 December and covering knowledge-base changes from 2 to 28 November. It is not a worldwide literature census.",
+        "New W records have selected primary text inspected; five existing records receive bibliographic publication-status checks and three receive targeted version checks. No empirical replication was performed.",
+        "Accepted manuscripts, preprints, peer-reviewed publications, working papers and institutional reports remain distinct."
       ]
     },
-    "release_notes": "UPDATE_v13_3_20261106.html"
+    "release_notes": "UPDATE_v13_7_20261201.html"
   },
-  "research_audit": "data/updates/source_review_v13_4_20261106.json",
+  "research_audit": "source/december_review.json",
   "book_json": "source/ndse2_book.json",
   "book_occurrences_json": "data/updates/ndse2_citation_occurrences.json",
   "practitioner_update": {
@@ -314,28 +295,151 @@
     "context_review_kind": "atlas_practitioner_update/1",
     "release_notes": "UPDATE_v13_4_20261106.html"
   },
-  "practice_links_audit": "data/updates/practice_links_review_v13_5_20261107.json",
+  "practice_links_audit": "source/edition_correction_review.json",
   "practice_links_update": {
-    "kind": "atlas_practice_links_update/1",
-    "date": "2026-11-07",
-    "release": "13.5",
-    "release_notes": "UPDATE_v13_5_20261107.html",
-    "review_path": "data/updates/practice_links_review_v13_5_20261107.json",
-    "source_count": 583,
-    "reviewed_source_count": 583,
-    "mapped_source_count": 500,
-    "excluded_source_count": 83,
-    "eligible_source_count": 500,
+    "kind": "atlas_edition_correction/1",
+    "date": "2026-12-01",
+    "release": "13.7.1",
+    "release_notes": "UPDATE_v13_7_1_20261201.html",
+    "review_path": "source/edition_correction_review.json",
+    "source_count": 621,
+    "reviewed_source_count": 621,
+    "mapped_source_count": 540,
+    "excluded_source_count": 81,
+    "eligible_source_count": 540,
     "eligible_coverage_percent": 100,
     "practice_count": 84,
-    "link_count": 692,
-    "relation_counts": {
-      "CAUTIONS_PRACTICE": 157,
-      "DOCUMENTS_PRACTICE": 87,
-      "EVALUATES_PRACTICE": 17,
-      "ILLUSTRATES_PRACTICE": 52,
-      "INFORMS_PRACTICE": 379
+    "link_count": 775,
+    "source_counts": {
+      "W": 255,
+      "O": 62,
+      "P": 131,
+      "F": 41,
+      "B": 101,
+      "N": 13,
+      "R": 18
     },
+    "mapped_source_counts": {
+      "W": 227,
+      "O": 62,
+      "P": 96,
+      "F": 41,
+      "B": 83,
+      "N": 13,
+      "R": 18
+    },
+    "excluded_source_counts": {
+      "W": 28,
+      "O": 0,
+      "P": 35,
+      "F": 0,
+      "B": 18,
+      "N": 0,
+      "R": 0
+    },
+    "link_counts_by_source_collection": {
+      "B": 155,
+      "F": 56,
+      "N": 26,
+      "O": 76,
+      "P": 124,
+      "R": 42,
+      "W": 296
+    },
+    "relation_counts": {
+      "CAUTIONS_PRACTICE": 175,
+      "DOCUMENTS_PRACTICE": 67,
+      "EVALUATES_PRACTICE": 24,
+      "ILLUSTRATES_PRACTICE": 64,
+      "INFORMS_PRACTICE": 445
+    },
+    "primary_count": 540,
+    "unclassified_sources": [
+      "B001",
+      "B002",
+      "B011",
+      "B012",
+      "B019",
+      "B021",
+      "B032",
+      "B033",
+      "B036",
+      "B037",
+      "B047",
+      "B048",
+      "B053",
+      "B069",
+      "B082",
+      "B083",
+      "B084",
+      "B101",
+      "P001",
+      "P003",
+      "P007",
+      "P009",
+      "P010",
+      "P012",
+      "P016",
+      "P019",
+      "P022",
+      "P023",
+      "P024",
+      "P025",
+      "P026",
+      "P030",
+      "P033",
+      "P036",
+      "P045",
+      "P055",
+      "P059",
+      "P060",
+      "P064",
+      "P068",
+      "P071",
+      "P072",
+      "P088",
+      "P093",
+      "P096",
+      "P099",
+      "P102",
+      "P103",
+      "P104",
+      "P108",
+      "P109",
+      "P114",
+      "P123",
+      "W123",
+      "W124",
+      "W125",
+      "W126",
+      "W128",
+      "W129",
+      "W130",
+      "W131",
+      "W132",
+      "W133",
+      "W134",
+      "W135",
+      "W136",
+      "W137",
+      "W138",
+      "W139",
+      "W140",
+      "W141",
+      "W142",
+      "W143",
+      "W144",
+      "W216",
+      "W217",
+      "W218",
+      "W219",
+      "W220",
+      "W242",
+      "W244"
+    ],
+    "unreviewed_sources": [],
+    "uncovered_practices": [],
+    "all_mapped_sources_have_exactly_one_primary": true,
     "exclusions": [
       {
         "source": "B001",
@@ -497,42 +601,6 @@
         "basis": {
           "field": "summary",
           "excerpt": "L’apparato di fonti rende esplicita la genealogia del metodo autonomo."
-        }
-      },
-      {
-        "source": "B102",
-        "category": "non_operational_context",
-        "reason": "These opening pages qualify purpose, responsibility and the nature of the synthesis. They supply reading conditions, not a specific engineering control or trust-calibration procedure.",
-        "basis": {
-          "field": "summary",
-          "excerpt": "Le pagine iniziali qualificano finalità, responsabilità e natura della sintesi sui loop."
-        }
-      },
-      {
-        "source": "B103",
-        "category": "non_operational_context",
-        "reason": "The summary orients the volume around governed loops but does not identify a concrete mechanism or composition decision in the retained annotation. The full chapter records retain their classifications.",
-        "basis": {
-          "field": "summary",
-          "excerpt": "Il sommario introduce il loop come sistema governato, dal modello concettuale all’esecuzione locale."
-        }
-      },
-      {
-        "source": "B110",
-        "category": "navigation_only",
-        "reason": "The bibliography is an index of 85 cited works and their source genealogy. Its caution against counting derivatives as replications remains visible, but an index is not itself an operational evidence-pack method.",
-        "basis": {
-          "field": "summary",
-          "excerpt": "Le 85 voci bibliografiche raccolgono fonti practitioner, ricerca, strumenti e casi richiamati nel volume."
-        }
-      },
-      {
-        "source": "B111",
-        "category": "non_operational_context",
-        "reason": "The glossary supplies terminology for loop concepts, not a procedure for reconciling conflicting obligations across artifacts. No consistency gate is inferred from the existence of definitions.",
-        "basis": {
-          "field": "summary",
-          "excerpt": "Il glossario stabilizza il significato di loop limitato, stato durevole, backpressure ed evidenza."
         }
       },
       {
@@ -1083,9 +1151,164 @@
           "excerpt": "A theoretical model studies how competence, coordination and reproducible AI expertise affect the composition and size of firms."
         },
         "category": "non_operational_context"
+      },
+      {
+        "source": "W242",
+        "reason": "Macroeconomic/administrative labor-market context; no bounded engineering practice is evaluated or sufficiently operationalized. Connected through topics, chapter reading and source comparisons.",
+        "category": "non_operational_context",
+        "basis": {
+          "field": "summary",
+          "excerpt": "French administrative hiring and contract-ending records show weaker flows in occupations more exposed to generative AI, especially among younger workers. A matched firm survey also associates intensive reported AI use with reduced young-worker hiring, without a clear divergence in total employment. The paper describes labor-market patterns rather than an identified AI displacement effect."
+        }
+      },
+      {
+        "source": "W244",
+        "reason": "Cross-country sector productivity context; not an evaluation of a developer workflow, cost-control intervention or engineering practice. Connected through topics, chapter reading and source comparisons.",
+        "category": "non_operational_context",
+        "basis": {
+          "field": "summary",
+          "excerpt": "A Dallas Fed analysis compares productivity growth in AI-exposed sectors across countries with different levels of AI use. Stronger exposure–productivity associations appear where usage is higher. The author explicitly identifies the result as correlation: it supplies macroeconomic context and does not estimate the effect of giving a software team coding agents."
+        }
       }
     ],
     "semantics": "Editorial classification, not evidence of effectiveness or a literal book citation."
   },
-  "book_revision_json": "source/book_chapter_review.json"
+  "book_revision_json": "source/book_chapter_review.json",
+  "december_review_json": "source/december_review.json",
+  "pragmatic_december_update": {
+    "url": "https://newsletter.pragmaticengineer.com/",
+    "previous_review_date": "2026-11-06",
+    "review_date": "2026-12-01",
+    "added": 4,
+    "excluded": 14,
+    "discovery_sources": [
+      "https://newsletter.pragmaticengineer.com/feed",
+      "https://newsletter.pragmaticengineer.com/archive",
+      "https://newsletter.pragmaticengineer.com/s/deepdives",
+      "https://newsletter.pragmaticengineer.com/sitemap.xml",
+      "https://blog.pragmaticengineer.com/rss/",
+      "https://blog.pragmaticengineer.com/sitemap-posts.xml"
+    ],
+    "new_articles": 4,
+    "metadata_activity_on_existing_records": 4,
+    "substantive_revisions_verified": 0,
+    "excluded_candidates": 14,
+    "new_eligible_blog_articles": 0,
+    "full_public_additions": 1,
+    "preview_only_additions": 3,
+    "cutoff_rule": "Publication time through actual retrieval on 2026-12-01; include the Dec 1 Ramp article posted at 16:17:11 UTC.",
+    "feed_items": 20,
+    "sitemaps": [
+      {
+        "source": "https://newsletter.pragmaticengineer.com/sitemap.xml",
+        "urls": 595,
+        "recent_lastmod_candidates": 17,
+        "candidates": [
+          {
+            "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+            "lastmod": "2026-12-01"
+          },
+          {
+            "url": "https://newsletter.pragmaticengineer.com/p/how-anthropic-builds-software-in",
+            "lastmod": "2026-11-25"
+          },
+          {
+            "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
+            "lastmod": "2026-11-24"
+          },
+          {
+            "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture",
+            "lastmod": "2026-11-19"
+          },
+          {
+            "url": "https://newsletter.pragmaticengineer.com/p/software-factories-and-code-reviews",
+            "lastmod": "2026-11-18"
+          },
+          {
+            "url": "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers",
+            "lastmod": "2026-11-17"
+          },
+          {
+            "url": "https://newsletter.pragmaticengineer.com/p/software-engineering-after-code-becomes",
+            "lastmod": "2026-11-16"
+          },
+          {
+            "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-what-can-we-learn-from-114",
+            "lastmod": "2026-11-12"
+          },
+          {
+            "url": "https://newsletter.pragmaticengineer.com/p/software-correctness",
+            "lastmod": "2026-11-11"
+          },
+          {
+            "url": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-kills-the-coding",
+            "lastmod": "2026-11-13"
+          },
+          {
+            "url": "https://newsletter.pragmaticengineer.com/p/whats-the-roi-of-software-engineers",
+            "lastmod": "2026-11-15"
+          },
+          {
+            "url": "https://newsletter.pragmaticengineer.com/p/frictionless-why-great-developer",
+            "lastmod": "2026-11-20"
+          },
+          {
+            "url": "https://newsletter.pragmaticengineer.com/p/how-tech-companies-measure-the-impact-of-ai",
+            "lastmod": "2026-11-20"
+          },
+          {
+            "url": "https://newsletter.pragmaticengineer.com/p/forward-deployed-engineers",
+            "lastmod": "2026-11-23"
+          },
+          {
+            "url": "https://newsletter.pragmaticengineer.com/p/measuring-the-impact-of-ai-on-software",
+            "lastmod": "2026-11-20"
+          },
+          {
+            "url": "https://newsletter.pragmaticengineer.com/p/developer-productivity-with-dr-nicole",
+            "lastmod": "2026-11-20"
+          },
+          {
+            "url": "https://newsletter.pragmaticengineer.com/p/three-cloud-providers-three-outages",
+            "lastmod": "2026-11-17"
+          }
+        ],
+        "sha256": "a75c3918c27a0fab6a034ef266b3a0162ace91fb0669ab348b2397793f120e25"
+      },
+      {
+        "source": "https://blog.pragmaticengineer.com/sitemap-posts.xml",
+        "urls": 246,
+        "recent_lastmod_candidates": 4,
+        "candidates": [
+          {
+            "url": "https://blog.pragmaticengineer.com/the-pulse-what-can-we-learn-from-the-railway-hack/",
+            "lastmod": "2026-11-19T18:53:58.000Z"
+          },
+          {
+            "url": "https://blog.pragmaticengineer.com/preparing-for-the-systems-design-and-coding-interviews/",
+            "lastmod": "2026-11-18T15:57:55.000Z"
+          },
+          {
+            "url": "https://blog.pragmaticengineer.com/coaches-and-mentors-for-engineering-managers/",
+            "lastmod": "2026-11-18T14:23:17.000Z"
+          },
+          {
+            "url": "https://blog.pragmaticengineer.com/the-pulse-details-of-incident-ios-ai-spend/",
+            "lastmod": "2026-11-12T19:00:11.000Z"
+          }
+        ],
+        "sha256": "15c3b3005d662d28a81c4a481a217a3b4d2d26c8183b0e846658ebdf1ea6f80e"
+      }
+    ],
+    "coverage_limits": [
+      "Three new Deepdives have subscriber-only remainders. Only publicly supplied page/RSS content was read.",
+      "The official RSS exposes longer previews than the search renderer; preview cutoffs are recorded per article.",
+      "Deepdives static index did not expose a complete article inventory; feed, archive and sitemap were reconciled instead.",
+      "Historical body snapshots are unavailable; timestamps alone do not establish changed findings or exhaustive silent-edit detection.",
+      "Three Pulse pages returned HTTP 403. Official RSS title/date sufficed for format exclusion; their content was not assessed.",
+      "The Ramp page was retrievable directly but not through the search renderer at review time.",
+      "Linked essays, benchmark charts, vendor performance claims and original datasets were not independently reproduced."
+    ]
+  },
+  "edition_correction_json": "source/edition_correction_review.json"
 }

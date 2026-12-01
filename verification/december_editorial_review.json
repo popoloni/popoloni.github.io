@@ -1,0 +1,197 @@
+{
+  "schema": "atlas_editorial_peer_review/1",
+  "reviewed_on": "2026-12-01",
+  "artifact_reviewed": "data/updates/polimi_december_review_v13_7.json",
+  "artifact_sha256_at_review": "14bd3439ecfa29587328fc49ff9552dba46dafd5c9009380eb7f593dde727ad0",
+  "recorded_utc": "2026-12-01T16:57:20.246348+00:00",
+  "scope": "Independent editorial audit of eight high-risk Polimi annotations and their practice/comparison/dependency mappings; global check of all EVALUATES flags.",
+  "disposition": "No material editorial blocker remains in the eight inspected records. All four actionable findings were corrected by the source-review owner and rechecked.",
+  "cases": [
+    {
+      "disposition": "PASS",
+      "sections": [
+        "Architecture design rules 1–5",
+        "AI coder case",
+        "Informal-to-formal gap discussion"
+      ],
+      "finding": "The source explicitly separates generation from certificate-based acceptance and acknowledges that correct formal reasoning can certify an intent-misaligned specification. The annotation preserves this boundary; it does not convert an architectural design and selected cases into a universal safety guarantee.",
+      "practice_assessment": "ILLUSTRATES links to maker–checker and gated progression are appropriate. The source does not establish operational effectiveness of either complete Atlas practice.",
+      "id": "W234",
+      "title": "Synergizing LLMs and Formal Methods for Neural-Symbolic Reasoning",
+      "source_url": "https://doi.org/10.1145/3812808",
+      "cached_primary_sha256": "8d3c575e0cf4ee690eca2fbc07092b98b4f4624f9cb5048ed5289a9a9d7a0e66",
+      "cached_primary_sha256_note": "Checksum of privately inspected primary text; full source content is not redistributed."
+    },
+    {
+      "disposition": "PASS_AFTER_EDITORIAL_CORRECTION",
+      "sections": [
+        "Table I",
+        "Section VII.A (RQ1)",
+        "Section VII.C (RQ3)",
+        "First-page acceptance note"
+      ],
+      "finding": "Table I reports lower raw means in the constraint-complete condition. The task-adjusted G3/G1 contrast has raw p=0.029 and Holm-adjusted p=0.205. The corrected summary states the non-surviving adjusted contrast directly. The broader omnibus result and other outcome tests should not be confused with that pairwise contrast.",
+      "practice_assessment": "EVALUATES_PAT043 is explicitly a bounded specification component, not a result about specification tooling generally. The requirement-change mapping does not assert that specifications monotonically reduce regression.",
+      "status_note": "The cached PDF and arXiv page independently support author-reported ICSE acceptance. The final review preserves the venue-year discrepancy reported by the owning researcher and does not invent a final proceedings DOI. The linked artifact README was not independently re-fetched in this pass.",
+      "id": "W249",
+      "title": "How Specification Explicitness Shapes Failure in LLM-Generated Code",
+      "source_url": "https://arxiv.org/abs/2611.20195v1",
+      "cached_primary_sha256": "e734d78c7ccf2641797dfd00c5f31c82b89fdf263ef1eee46c2a17ff5a9f4212",
+      "cached_primary_sha256_note": "Checksum of privately inspected primary text; full source content is not redistributed."
+    },
+    {
+      "disposition": "PASS_AFTER_WORDING_REFINEMENT",
+      "sections": [
+        "Sections 3.1–3.4",
+        "Section 4.2 (conflict categories and ablation)",
+        "Appendix B (prompt paraphrasing)"
+      ],
+      "finding": "The backing model stays fixed while prompts, tools and execution logic change. Cross-task performance loss is explained partly by incompatible artifact gates; it is not parameter-level forgetting. The annotation correctly distinguishes these. Calling all requirements deliberately conflicting is less precise than describing the actual benchmark-specific submission requirements.",
+      "practice_assessment": "EVALUATES_PAT015 is limited to retaining earlier task-set performance. It does not evaluate a production regression-safety workflow end to end.",
+      "id": "W250",
+      "title": "Can Coding Agents Sustain Continual Evolution without Forgetting?",
+      "source_url": "https://arxiv.org/abs/2611.03219v1",
+      "cached_primary_sha256": "9699ecc5d8599fb123b9c6862b9ad6724561c61b367cbe92080a150d1acd9a04",
+      "cached_primary_sha256_note": "Checksum of privately inspected primary text; full source content is not redistributed."
+    },
+    {
+      "disposition": "PASS",
+      "sections": [
+        "Abstract",
+        "Sections 3.8–3.10 (manual validation)",
+        "Sections 4.1 and 4.3",
+        "Sections 5.1–5.3",
+        "Section 6"
+      ],
+      "finding": "The annotation distinguishes raw unresolved paths from manually confirmed errors, and pre-existing rule violations from newly introduced ones. The source has only fourteen confirmed new breaks; the exploratory comparison cannot establish either a group difference or equivalence. No causal agent-versus-human claim is added.",
+      "practice_assessment": "The narrow drift/conformance-check component is supported by repository-history checks and their manual audit. Advice to separate desired from current architecture is an editorial application, not measured prevention effectiveness.",
+      "id": "W251",
+      "title": "Does the Agent's Map Match the Territory? Architectural Claims in AI Agent Context Files and Their Fit with the Code",
+      "source_url": "https://arxiv.org/abs/2611.29916v1",
+      "cached_primary_sha256": "6ff8444a7dd742de8b99585d2163c0b24a68c8aced66b865256c8c67c9cbe842",
+      "cached_primary_sha256_note": "Checksum of privately inspected primary text; full source content is not redistributed."
+    },
+    {
+      "disposition": "PASS_AFTER_EDITORIAL_CORRECTION",
+      "sections": [
+        "Section III (retrospective and Notary)",
+        "Section IV and Table I",
+        "Sections V–VI (signal limits and proposed next design)"
+      ],
+      "finding": "The total is 880 pull-request runs, including paired held-out executions, rather than 880 independent pull requests. The corrected annotation says no measurable improvement, preserving the distinction between a bounded null result and proof of no effect. Outcome-based admission is a proposed next design, not an intervention shown successful in this experiment.",
+      "practice_assessment": "EVALUATES_PAT007 remains a governed lesson-to-rule component with null held-out improvement. CAUTIONS_PAT082 correctly separates provenance validity from outcome effectiveness.",
+      "id": "W252",
+      "title": "Admitted Is Not Effective: Lessons from a Notary-Gated Retrospective Loop in an Agentic Pipeline",
+      "source_url": "https://arxiv.org/abs/2611.29727v1",
+      "cached_primary_sha256": "d35e4a544007c7d48870aa4fd0fb0a52059a0d0263cd3d36602d6d8feb8f5f66",
+      "cached_primary_sha256_note": "Checksum of privately inspected primary text; full source content is not redistributed."
+    },
+    {
+      "disposition": "PASS_AFTER_PROVENANCE_CORRECTION",
+      "sections": [
+        "Section 3.1 (sampling and extraction)",
+        "Section 4.2 (cross-format comparison)",
+        "Section 4.3 (maintenance)",
+        "Section 6.4 and discussion (generation evaluation)"
+      ],
+      "finding": "Category coverage and intent preservation are distinct endpoints; downstream coding performance was not measured. Divergent guidance is not synonymous with contradiction: the reviewed pairs included no explicitly contradictory pair, and different scopes can justify different guidance. AIDev supplies both the repository sampling frame and PR histories, while instruction contents are newly extracted.",
+      "practice_assessment": "The current INFORMS/CAUTIONS links do not claim the derived template improves agent outcomes. The added W253→W192 dependency captures source reuse without equating newly extracted instruction observations with the original dataset.",
+      "id": "W253",
+      "title": "Toward an Evidence-Based Template for Agent Instruction Files: An Empirical Study of Adoption, Consistency, and Maintenance",
+      "source_url": "https://arxiv.org/abs/2611.02383v2",
+      "cached_primary_sha256": "c7f4dedfd5ee5d776ae01fe83e40e26753b2cd22b5e253aa81e95a27e5e3e694",
+      "cached_primary_sha256_note": "Checksum of privately inspected primary text; full source content is not redistributed."
+    },
+    {
+      "disposition": "PASS",
+      "sections": [
+        "Sections 3.4–3.5 (measurement and applicability)",
+        "Section 4.2.2 (manual script audit)",
+        "Section 4.3.3 (threshold sensitivity)",
+        "Section 6"
+      ],
+      "finding": "Artifact-level compliance is measured only for observable, operationalized instructions and applicable commits. The manual script audit finds meaningful measurement errors, and there is no instruction-free counterfactual. The annotation correctly retains these limits instead of inferring that context files caused adherence or ranking agents causally.",
+      "practice_assessment": "CAUTIONS links are suitable. The bimodal observation remains after stricter exposure thresholds; the annotation avoids unstable category/agent pairwise rankings. The existing AIDev dependency is warranted.",
+      "optional_precision": "If expanding the limitation, mention sparse applicable-commit exposure. This is supplementary; the current main claim is supported by the reported sensitivity analysis.",
+      "id": "W254",
+      "title": "Do They Do as They Are Told? Investigating Coding Agents' Adherence to Explicit Instructions in Context Files",
+      "source_url": "https://arxiv.org/abs/2611.13709v1",
+      "cached_primary_sha256": "0b61b2eb376d9a02237989dcb33834848ddcfdbf7c4743883daad01aff50681f",
+      "cached_primary_sha256_note": "Checksum of privately inspected primary text; full source content is not redistributed."
+    },
+    {
+      "disposition": "PASS",
+      "sections": [
+        "Section 3 (benchmark construction)",
+        "Sections 4.1–4.4 (metrics and interventions)",
+        "Limitations and Future Work"
+      ],
+      "finding": "The evaluation comprises 212 paired-change tasks and eleven model/harness configurations. Foresight requires both original-task success and prevention of a later observed defect. The annotation correctly describes partial prompting/self-review gains and possible losses on the original task, without generalizing the benchmark to overall production quality.",
+      "practice_assessment": "EVALUATES_PAT069 refers only to the initial proactive edge-case prompt; self-review is not treated as independent acceptance. PAT015 and PAT027 links are appropriate editorial implications with explicit limits.",
+      "id": "W255",
+      "title": "Do Coding Agents Catch Their Own Bugs? (They Don't.)",
+      "source_url": "https://arxiv.org/abs/2611.01181v1",
+      "cached_primary_sha256": "fe80e8b4e764146ef4bee478dc595b251c3a14bf061442ef5e70cdf13bc2a576",
+      "cached_primary_sha256_note": "Checksum of privately inspected primary text; full source content is not redistributed."
+    }
+  ],
+  "findings": [
+    {
+      "id": "PEER-01",
+      "source": "W249",
+      "severity": "editorial_precision",
+      "status": "fixed_and_rechecked",
+      "issue": "Raw descriptive means could be read as a multiplicity-robust treatment result if the summary was shown without its limitation.",
+      "resolution": "The current summary explicitly states that the adjusted group contrast does not survive Holm correction.",
+      "evidence_locator": "Table I and Section VII.A"
+    },
+    {
+      "id": "PEER-02",
+      "source": "W252",
+      "severity": "unit_and_null_result_precision",
+      "status": "fixed_and_rechecked",
+      "issue": "The original summary said 880 pull requests and did not improve, obscuring repeated runs and the detection limit.",
+      "resolution": "The current summary uses 880 pull-request runs and did not measurably improve.",
+      "evidence_locator": "Section IV, Table I and validity discussion"
+    },
+    {
+      "id": "PEER-03",
+      "source": "W253",
+      "severity": "provenance_relation",
+      "status": "fixed_and_rechecked",
+      "issue": "The initial graph omitted AIDev dependence for the sampling frame and maintenance histories.",
+      "resolution": "The current graph adds a scoped dependency to W192 and the annotation distinguishes newly extracted instruction contents.",
+      "evidence_locator": "Sections 3.1 and 4.3"
+    },
+    {
+      "id": "PEER-04",
+      "source": "W250",
+      "severity": "minor_wording",
+      "status": "fixed_and_rechecked",
+      "issue": "Deliberately conflicting task requirements overstates how incompatibility was created in the main experiment.",
+      "suggested_replacement_limitation": "One backing model and small samples from three benchmarks; incompatible submission requirements across task types limit transfer to ordinary within-project maintenance.",
+      "evidence_locator": "Sections 3.1 and 4.2; Appendix B",
+      "resolution": "The current limitation describes incompatible submission requirements across task types instead of suggesting that the main task requirements were invented to conflict."
+    }
+  ],
+  "relationship_checks": {
+    "EVALUATES_total_in_handoff": 7,
+    "all_EVALUATES_component_only": true,
+    "all_EVALUATES_disclaim_complete_practice_effectiveness": true,
+    "full_primary_reinspection_of_EVALUATES_sources_outside_eight_case_scope": false,
+    "practice_edges_in_handoff": 50,
+    "no_survey_or_benchmark_promoted_to_general_practice_effectiveness_in_inspected_edges": true,
+    "book_links_are_editorial_and_not_new_literal_citations": true,
+    "comparison_target_full_text_reinspected": false,
+    "comparison_targets_basis": "Retained Atlas annotations only, as declared by the handoff; no independent replication is inferred."
+  },
+  "limitations": [
+    "Selected primary sections were re-read from already retrieved public source caches. No duplicate full download was necessary.",
+    "No experiment, benchmark, artifact code, dataset attribution detector or statistical model was rerun.",
+    "The audit checks fidelity of annotations and mapping semantics; it is not an external peer review of the papers themselves.",
+    "Only the eight named sources received this independent substantive reinspection. The all-EVALUATES pass checks edge flags and rationales for the remaining sources.",
+    "W249 author-reported acceptance is visible in cached primary text; the ICSE 2027 artifact-README side of the venue discrepancy was reported by the source-review owner and not independently downloaded here."
+  ],
+  "repository_edits": false,
+  "review_process": "Independent secondary editorial pass, AI-assisted; source review owner applied corrections before this check."
+}

@@ -18,7 +18,24 @@ python -m http.server 8000
 
 Open `http://localhost:8000/`. External source links still follow the publisher’s access conditions.
 
-## Repeat an Atlas update
+## Rebuild Atlas v13.7.1
+
+[AGGIORNARE_v13_7_1.md](AGGIORNARE_v13_7_1.md) explains how to apply the complete package or the cumulative delta from **v13.6**. Both include the December source update and this edition correction.
+
+Run the reviewed migrations from the complete package root against a clean copy of the pinned v13.6 baseline:
+
+```sh
+python -B source/automation/update_december.py --baseline /path/to/clean-v13.6 --destination .
+python -B source/automation/update_edition_1371.py --destination .
+python -B source/build_site.py
+python -B source/check_1371_navigation.py --baseline /path/to/clean-v13.6 --report verification/edition_1371_navigation.json
+```
+
+The December migration materializes the reviewed research and practitioner additions. The edition correction then removes the superseded loop edition, redirects retired reading routes to the reviewed Packt destinations and verifies ESA's published-book record. Historical citations are not relabelled as literal Packt citations. Python Playwright and Chromium are required for browser checks; `--browser /path/to/chromium` selects an explicit executable.
+
+Review [the current verification record](verification/edition_1371_release.json) and [the edition decisions](source/edition_correction_review.json) before publication. Frozen reports for earlier releases describe those releases only.
+
+## Routine future Atlas updates
 
 Start from the **exact complete ZIP currently published**, or an archive of an explicit published repository commit whose content has been checked against the live site. Record the repository, full commit SHA, archive hash and comparison evidence before starting. The updater freezes the ZIP hash and file inventory, then works on an isolated copy. A previous delta or an unverified moving-branch snapshot is not an update baseline.
 
@@ -73,5 +90,5 @@ python source/build_site.py
 
 This command rebuilds the static catalogues from the current configured template `source/atlas_current.html`, `source/site_config.json` and `source/ndse2_book.json`. It does not discover articles, alter the graph, run verification or create a new approved package. The reusable `build` command above also performs this rendering step after applying the reviewed graph update.
 
-Current graph downloads are `data/graph/knowledge_graph_current.json` and `data/graph/knowledge_graph_current.graphml`. Earlier exports remain historical artifacts. Release notes are `UPDATE_v13_6_20261123.html` and the source audit is `data/updates/source_review_v13_4_20261106.json`. Use the existing GitHub Pages publishing workflow after reviewing the resulting full or delta package.
+Current graph downloads are `data/graph/knowledge_graph_current.json` and `data/graph/knowledge_graph_current.graphml`. Earlier exports remain historical artifacts. Release notes are `UPDATE_v13_7_1_20261201.html` and the source audit is `source/december_review.json`. Use the existing GitHub Pages publishing workflow after reviewing the resulting full or delta package.
 

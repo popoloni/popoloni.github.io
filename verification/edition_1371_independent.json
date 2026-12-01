@@ -1,0 +1,576 @@
+{
+  "schema_version": 1,
+  "kind": "independent_edition_migration_verification",
+  "release": "13.7.1",
+  "reviewed_on": "2026-12-01",
+  "status": "passed",
+  "passed": true,
+  "reviewer": "edition_1371_audit independent subagent",
+  "scope": "Read-only comparison of the normalized canonical graph, correction review, migration source, retirement ledger and book registry against immutable v13.7 intermediate and published v13.6 baseline. Static HTML/UI and packaged ZIP validation are outside this report and are checked by another task.",
+  "inputs": {
+    "base_13_6_commit": "02ec3faa823ddc4091ac50384a6f1984c938c8b2",
+    "base_payload_file_sha256": "b399b8e773b779c44d193882fb9c52510442cd3dcccdde7b6e1c5d4da8687bcf",
+    "intermediate_payload_file_sha256": "877f6b6718267226827ba5ca4f9016be146ba1e57f1edd23b2217eebcb9bf06d",
+    "current_payload_file_sha256": "97d5eae94505acaad6b6261039711cdc4ca0c344a75308853e2ecd7dd035361e",
+    "migration_source_sha256": "1da7115e7e537f800e9bb142b3fa4fb3f477451ac1543af39edd0eca9b28e298",
+    "review_file_sha256": "6f26cf4145b4228db3c7f1451b85690eea9125a6c2f431934dfa21d462bc75d1",
+    "ledger_file_sha256": "624550d5d1fb2cbb1d19dea693f57d847c24e84d5dfd04a3fe77607e113735bd"
+  },
+  "summary": {
+    "checks": 19,
+    "passed": 19,
+    "failed": [],
+    "informational_findings": 1,
+    "nodes": 2030,
+    "edges": 15463,
+    "retired_nodes": 32,
+    "retired_edges": 411,
+    "added_edges": 74,
+    "archived_literal_edges": 8,
+    "R_practice_classifications": 42,
+    "operational_guides_preserved": 20,
+    "december_edges_preserved": 529
+  },
+  "checks": [
+    {
+      "id": "node_removal_closure",
+      "passed": true,
+      "details": {
+        "removed_count": 32,
+        "removed_ids": [
+          "B102",
+          "B103",
+          "B104",
+          "B105",
+          "B106",
+          "B107",
+          "B108",
+          "B109",
+          "B110",
+          "B111",
+          "OCC:LOOP:R1",
+          "OCC:LOOP:R2",
+          "OCC:LOOP:R3",
+          "OCC:LOOP:T01",
+          "OCC:LOOP:T02",
+          "OCC:LOOP:T03",
+          "OCC:LOOP:T04",
+          "OCC:LOOP:T05",
+          "OCC:LOOP:T06",
+          "OCC:LOOP:T07",
+          "OCC:LOOP:T08",
+          "OCC:LOOP:T09",
+          "OCC:LOOP:T10",
+          "OCC:LOOP:T11",
+          "OCC:LOOP:T12",
+          "OCC:LOOP:T13",
+          "OCC:LOOP:T14",
+          "OCC:LOOP:T15",
+          "OCC:LOOP:T16",
+          "OCC:LOOP:T17",
+          "PUB:V11:V05",
+          "V05-H"
+        ],
+        "added_nodes": []
+      }
+    },
+    {
+      "id": "edge_removal_closure",
+      "passed": true,
+      "details": {
+        "removed_count": 411,
+        "unexpected_removed_ids": [],
+        "missed_incident_ids": []
+      }
+    },
+    {
+      "id": "new_relationships",
+      "passed": true,
+      "details": {
+        "added_count": 74,
+        "relation_counts": {
+          "BOOK_CHAPTER_COMPANION_READING": 4,
+          "INFORMS_PRACTICE": 42,
+          "BOOK_CHAPTER_PRACTICE": 24,
+          "BOOK_RELATED_READING": 4
+        },
+        "new_ids": [
+          "edition1371_09a07ef76708_0000",
+          "edition1371_09a07ef76708_0001",
+          "edition1371_09a07ef76708_0002",
+          "edition1371_09a07ef76708_0003",
+          "edition1371_09a07ef76708_0004",
+          "edition1371_09a07ef76708_0005",
+          "edition1371_09a07ef76708_0006",
+          "edition1371_09a07ef76708_0007",
+          "edition1371_09a07ef76708_0008",
+          "edition1371_09a07ef76708_0009",
+          "edition1371_09a07ef76708_0010",
+          "edition1371_09a07ef76708_0011",
+          "edition1371_09a07ef76708_0012",
+          "edition1371_09a07ef76708_0013",
+          "edition1371_09a07ef76708_0014",
+          "edition1371_09a07ef76708_0015",
+          "edition1371_09a07ef76708_0016",
+          "edition1371_09a07ef76708_0017",
+          "edition1371_09a07ef76708_0018",
+          "edition1371_09a07ef76708_0019",
+          "edition1371_09a07ef76708_0020",
+          "edition1371_09a07ef76708_0021",
+          "edition1371_09a07ef76708_0022",
+          "edition1371_09a07ef76708_0023",
+          "edition1371_09a07ef76708_0024",
+          "edition1371_09a07ef76708_0025",
+          "edition1371_09a07ef76708_0026",
+          "edition1371_09a07ef76708_0027",
+          "edition1371_09a07ef76708_0028",
+          "edition1371_09a07ef76708_0029",
+          "edition1371_09a07ef76708_0030",
+          "edition1371_09a07ef76708_0031",
+          "edition1371_09a07ef76708_0032",
+          "edition1371_09a07ef76708_0033",
+          "edition1371_09a07ef76708_0034",
+          "edition1371_09a07ef76708_0035",
+          "edition1371_09a07ef76708_0036",
+          "edition1371_09a07ef76708_0037",
+          "edition1371_09a07ef76708_0038",
+          "edition1371_09a07ef76708_0039",
+          "edition1371_09a07ef76708_0040",
+          "edition1371_09a07ef76708_0041",
+          "edition1371_09a07ef76708_0042",
+          "edition1371_09a07ef76708_0043",
+          "edition1371_09a07ef76708_0044",
+          "edition1371_09a07ef76708_0045",
+          "edition1371_09a07ef76708_0046",
+          "edition1371_09a07ef76708_0047",
+          "edition1371_09a07ef76708_0048",
+          "edition1371_09a07ef76708_0049",
+          "edition1371_09a07ef76708_0050",
+          "edition1371_09a07ef76708_0051",
+          "edition1371_09a07ef76708_0052",
+          "edition1371_09a07ef76708_0053",
+          "edition1371_09a07ef76708_0054",
+          "edition1371_09a07ef76708_0055",
+          "edition1371_09a07ef76708_0056",
+          "edition1371_09a07ef76708_0057",
+          "edition1371_09a07ef76708_0058",
+          "edition1371_09a07ef76708_0059",
+          "edition1371_09a07ef76708_0060",
+          "edition1371_09a07ef76708_0061",
+          "edition1371_09a07ef76708_0062",
+          "edition1371_09a07ef76708_0063",
+          "edition1371_09a07ef76708_0064",
+          "edition1371_09a07ef76708_0065",
+          "edition1371_09a07ef76708_0066",
+          "edition1371_09a07ef76708_0067",
+          "edition1371_09a07ef76708_0068",
+          "edition1371_09a07ef76708_0069",
+          "edition1371_09a07ef76708_0070",
+          "edition1371_09a07ef76708_0071",
+          "edition1371_09a07ef76708_0072",
+          "edition1371_09a07ef76708_0073"
+        ]
+      }
+    },
+    {
+      "id": "cumulative_delta_arithmetic",
+      "passed": true,
+      "details": {
+        "base_13_6": {
+          "nodes": 2030,
+          "edges": 15271
+        },
+        "intermediate_13_7": {
+          "nodes": 2062,
+          "edges": 15800
+        },
+        "current_13_7_1": {
+          "nodes": 2030,
+          "edges": 15463
+        }
+      }
+    },
+    {
+      "id": "retirement_ledger_fidelity",
+      "passed": true,
+      "details": {
+        "retired_nodes": 32,
+        "retired_edges": 411,
+        "mismatches": [],
+        "scope": "Withdrawn records and original values, excluded from current graph, catalogues and search. Original manuscript snapshots are not revised by this ledger."
+      }
+    },
+    {
+      "id": "literal_citations_not_relabelled",
+      "passed": true,
+      "details": {
+        "archived_literal_ids": [
+          "u20261018_01189",
+          "u20261018_01195",
+          "u20261018_01201",
+          "u20261018_01207",
+          "u20261018_01213",
+          "u20261018_01218",
+          "x10976",
+          "x11580"
+        ],
+        "new_actual_ids": [],
+        "surviving_actual_count": 2104,
+        "existing_packt_actual_count": 18,
+        "interpretation": "All surviving literal edges retain IDs, endpoints and complete attributes. ESA-to-Packt literal relations predate this correction; none derives from an old NDLE citation."
+      }
+    },
+    {
+      "id": "twenty_operational_guides_preserved",
+      "passed": true,
+      "details": {
+        "practices": 20,
+        "operational_fields_compared": [
+          "purpose",
+          "when_to_use",
+          "when_not_to_use",
+          "prerequisites",
+          "steps",
+          "example",
+          "verification",
+          "outputs",
+          "risks",
+          "related_practices"
+        ],
+        "additional_fields": [
+          "label",
+          "summary",
+          "limitation"
+        ],
+        "baselines": [
+          "13.6",
+          "13.7"
+        ],
+        "unexpected_changes": []
+      }
+    },
+    {
+      "id": "reviewed_practice_routes_present",
+      "passed": true,
+      "details": {
+        "independently_reviewed_pairs": 28,
+        "missing_pairs": [],
+        "resulting_packt_pairs": 30,
+        "new_edges_without_editorial_scope": []
+      }
+    },
+    {
+      "id": "R_classification",
+      "passed": true,
+      "details": {
+        "R_nodes": 18,
+        "links": 42,
+        "primary_by_chapter": {
+          "ESA:C01": 1,
+          "ESA:C02": 1,
+          "ESA:C03": 1,
+          "ESA:C04": 1,
+          "ESA:C05": 1,
+          "ESA:C06": 1,
+          "ESA:C07": 1,
+          "ESA:C08": 1,
+          "ESA:C09": 1,
+          "ESA:C10": 1,
+          "ESA:C11": 1,
+          "ESA:C12": 1,
+          "PACKT:C01": 1,
+          "PACKT:C02": 1,
+          "PACKT:C03": 1,
+          "PACKT:C04": 1,
+          "PACKT:C05": 1,
+          "PACKT:C06": 1
+        }
+      }
+    },
+    {
+      "id": "practice_coverage_and_current_bindings",
+      "passed": true,
+      "details": {
+        "sources": 621,
+        "mapped": 540,
+        "excluded": 81,
+        "practice_links": 775,
+        "practices": 84,
+        "uncovered_practices": [],
+        "invalid_bindings": []
+      }
+    },
+    {
+      "id": "december_relationships_preserved",
+      "passed": true,
+      "details": {
+        "original_december_added_count": 529,
+        "retained_count": 529,
+        "lost_ids": [],
+        "unchanged_semantics": true,
+        "metadata_rebindings": [
+          {
+            "id": "dec2026_380af223cd21_00490",
+            "fields": [
+              "edition_revalidation_path",
+              "edition_revalidation_scope",
+              "last_revalidated_on",
+              "practice_record_sha256"
+            ]
+          },
+          {
+            "id": "dec2026_380af223cd21_00356",
+            "fields": [
+              "edition_revalidation_path",
+              "edition_revalidation_scope",
+              "last_revalidated_on",
+              "practice_record_sha256"
+            ]
+          },
+          {
+            "id": "dec2026_380af223cd21_00182",
+            "fields": [
+              "edition_revalidation_path",
+              "edition_revalidation_scope",
+              "last_revalidated_on",
+              "practice_record_sha256"
+            ]
+          },
+          {
+            "id": "dec2026_380af223cd21_00413",
+            "fields": [
+              "edition_revalidation_path",
+              "edition_revalidation_scope",
+              "last_revalidated_on",
+              "practice_record_sha256"
+            ]
+          },
+          {
+            "id": "dec2026_380af223cd21_00103",
+            "fields": [
+              "edition_revalidation_path",
+              "edition_revalidation_scope",
+              "last_revalidated_on",
+              "practice_record_sha256"
+            ]
+          },
+          {
+            "id": "dec2026_380af223cd21_00235",
+            "fields": [
+              "edition_revalidation_path",
+              "edition_revalidation_scope",
+              "last_revalidated_on",
+              "practice_record_sha256"
+            ]
+          },
+          {
+            "id": "dec2026_380af223cd21_00449",
+            "fields": [
+              "edition_revalidation_path",
+              "edition_revalidation_scope",
+              "last_revalidated_on",
+              "practice_record_sha256"
+            ]
+          },
+          {
+            "id": "dec2026_380af223cd21_00251",
+            "fields": [
+              "edition_revalidation_path",
+              "edition_revalidation_scope",
+              "last_revalidated_on",
+              "practice_record_sha256"
+            ]
+          },
+          {
+            "id": "dec2026_380af223cd21_00296",
+            "fields": [
+              "edition_revalidation_path",
+              "edition_revalidation_scope",
+              "last_revalidated_on",
+              "practice_record_sha256"
+            ]
+          },
+          {
+            "id": "dec2026_380af223cd21_00339",
+            "fields": [
+              "edition_revalidation_path",
+              "edition_revalidation_scope",
+              "last_revalidated_on",
+              "practice_record_sha256"
+            ]
+          },
+          {
+            "id": "dec2026_380af223cd21_00062",
+            "fields": [
+              "edition_revalidation_path",
+              "edition_revalidation_scope",
+              "last_revalidated_on",
+              "practice_record_sha256"
+            ]
+          },
+          {
+            "id": "dec2026_380af223cd21_00323",
+            "fields": [
+              "edition_revalidation_path",
+              "edition_revalidation_scope",
+              "last_revalidated_on",
+              "practice_record_sha256"
+            ]
+          },
+          {
+            "id": "dec2026_380af223cd21_00219",
+            "fields": [
+              "edition_revalidation_path",
+              "edition_revalidation_scope",
+              "last_revalidated_on",
+              "practice_record_sha256"
+            ]
+          }
+        ],
+        "unexpected_semantic_changes": []
+      }
+    },
+    {
+      "id": "no_new_orphans",
+      "passed": true,
+      "details": {
+        "new_orphan_ids": []
+      }
+    },
+    {
+      "id": "historical_passage_honest_display",
+      "passed": true,
+      "details": {
+        "id": "V10:TEXTREF:0230",
+        "source_ids": [
+          "V01",
+          "V02",
+          "V03",
+          "V04"
+        ],
+        "retained_source_sha256": "22b38e75070777c30a123c52df25ddea11f65be347435d19dd7e4b66b9f7d61b",
+        "original_paragraph_archived_exactly": true,
+        "active_paragraph_absent": true,
+        "source_targets": [
+          "V01",
+          "V02",
+          "V03",
+          "V04"
+        ],
+        "scope_note": "Retained live catalogue endpoints only; original citation list remains in the migration ledger.",
+        "interpretation": "The original hash describes the archived source snapshot, not an invented replacement quote; the editorial note explicitly distinguishes current reading routes."
+      }
+    },
+    {
+      "id": "retired_entities_not_live_indexed",
+      "passed": true,
+      "details": {
+        "active_node_hits": [],
+        "active_edge_hits": [],
+        "live_volume_ids": [
+          "V01",
+          "V02",
+          "V03",
+          "V04",
+          "V05",
+          "V06",
+          "V07"
+        ],
+        "historical_metadata_hits": [
+          {
+            "path": "/meta/atlas_metadata_history/4/practice_links/coverage/unclassified_sources/18",
+            "value": "B102"
+          },
+          {
+            "path": "/meta/atlas_metadata_history/4/practice_links/coverage/unclassified_sources/19",
+            "value": "B103"
+          },
+          {
+            "path": "/meta/atlas_metadata_history/4/practice_links/coverage/unclassified_sources/20",
+            "value": "B110"
+          },
+          {
+            "path": "/meta/atlas_metadata_history/4/practice_links/coverage/unclassified_sources/21",
+            "value": "B111"
+          }
+        ]
+      }
+    },
+    {
+      "id": "current_book_registry",
+      "passed": true,
+      "details": {
+        "book_count": 7,
+        "archived_book_count": 0,
+        "packt_node": "PUB:PACKT",
+        "esa_node": "PUB:ESA",
+        "esa_asin": "B0HSPH86CG",
+        "esa_production_revision": "5.6.2"
+      }
+    },
+    {
+      "id": "aliases_resolve_to_current_entities",
+      "passed": true,
+      "details": {
+        "alias_count": 32,
+        "all_targets_live": true
+      }
+    },
+    {
+      "id": "only_reviewed_node_edits",
+      "passed": true,
+      "details": {
+        "changed_node_count": 58,
+        "unexpected_changes": [],
+        "unapplied_patches": []
+      }
+    },
+    {
+      "id": "historical_reading_notes_reconnected",
+      "passed": true,
+      "details": {
+        "resolved_prior_finding": "The old symptom13.3.12 note now has two explicitly editorial current reading routes.",
+        "new_pairs": [
+          [
+            "NDSE2:S13.06",
+            "PUB:PACKT"
+          ],
+          [
+            "READING:V11.1:13.3.11",
+            "PACKT:C02"
+          ],
+          [
+            "READING:V11.1:13.3.12",
+            "PACKT:C03"
+          ],
+          [
+            "READING:V11.1:13.3.12",
+            "PACKT:C06"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "migration_replay",
+      "passed": true,
+      "details": {
+        "replay_equals_canonical_except_serialized_graph_hash": true,
+        "replay_nodes": 2030,
+        "replay_edges": 15463,
+        "source_review_digest": "09a07ef7670890246a5030e1991e2ffc18141388e9e3a3906c1be72752cf4b5b",
+        "replay_digest": "8c43b64cafa639b472b188361d754c4b1576b2ff7b2d2fdffed7889ff7ee5e05",
+        "canonical_without_graphsha_digest": "8c43b64cafa639b472b188361d754c4b1576b2ff7b2d2fdffed7889ff7ee5e05"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "historical_metadata_retired_ids",
+      "severity": "informational",
+      "blocking": false,
+      "accepted_as_historical": true,
+      "location": "meta.atlas_metadata_history[4].practice_links.coverage.unclassified_sources",
+      "observation": "Four retired B-record IDs remain inside an explicitly historical metadata snapshot. No live node, edge, current coverage or volume selector contains them. This is intentionally preserved audit history, not a current entity route."
+    }
+  ]
+}

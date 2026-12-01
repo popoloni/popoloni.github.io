@@ -10,7 +10,7 @@ import json
 from pathlib import Path
 from urllib.parse import quote
 
-SOURCE_COLLECTIONS=('W','O','P','F','B','N')
+SOURCE_COLLECTIONS=('W','O','P','F','B','N','R')
 RELATIONS={
     'INFORMS_PRACTICE':('Informs practice','Relevant reasoning, methods or reading context for selecting or adapting the practice.'),
     'ILLUSTRATES_PRACTICE':('Illustrates practice','A reported application or case illustrates a mechanism; it does not validate the complete practice.'),
@@ -177,12 +177,16 @@ class PracticeLinksUI:
         if not self.enabled:return ''
         c=self.coverage()
         out='<section class="practice-coverage" aria-labelledby="practice-coverage-heading"><h2 id="practice-coverage-heading">Practices connected to the corpus</h2><div class="practice-coverage-stats">'
-        for number,label in [(str(c['reviewed_source_count'])+'/'+str(c['source_count']),'source records reviewed'),(str(c['mapped_source_count']),'source records mapped'),(str(c['linked_practice_count'])+'/'+str(c['practice_count']),'practices with sources'),(str(c['link_count']),'reviewed associations')]:
+        for number,label in [(str(c['reviewed_source_count'])+'/'+str(c['source_count']),'records with a review decision'),(str(c['mapped_source_count']),'source records mapped'),(str(c['linked_practice_count'])+'/'+str(c['practice_count']),'practices with sources'),(str(c['link_count']),'reviewed associations')]:
             out+='<div><strong>'+number+'</strong><span>'+esc(label)+'</span></div>'
         out+='</div><p>The classification distinguishes reasoning, cases, component evaluations, cautions and historical book origins.</p>'
         if 'R' in self.collections:
             target='catalogues/'+self.collections['R']['slug']+'.html'
-            out+='<p>The counts below cover the W, O, P, F, B and N collections reviewed in v13.5. '+link(path,target,'The Packt and ESA chapter records')+' show their own chapter-to-practice links and explanations.</p>'
+            out+='<p>The counts below cover the current W, O, P, F, B, N and R collections. '+link(path,target,'The Packt and ESA chapter records')+' participate in the same classification, with reviewed chapter-to-practice explanations.</p>'
+        if self.config.get('edition_correction_json'):
+            out+='<p>The v13.7.1 edition correction removes the withdrawn loop edition and reviews the current Packt chapter routes. '+link(path,self.config['edition_correction_json'],'Read the edition and chapter review')+'.</p>'
+        if self.config.get('december_review_json'):
+            out+='<p>The v13.5 practice review classified 583 retained source annotations. The '+esc(self.config['build_date'])+' source update adds classifications for new W/P entries and rechecks the affected relationships. These totals combine the review stages; each source and association retains its own inspection scope and provenance. '+link(path,self.config['december_review_json'],'Read the current review decisions')+'.</p>'
         if c['excluded_source_count']:
             out+='<p>'+str(c['excluded_source_count'])+' retained records are explicitly outside the operational-practice scope. They remain accessible, with individual review reasons; no forced practice match is created.</p>'
         out+='<div class="practice-table-scroll"><table class="practice-coverage-table"><thead><tr><th>Collection</th><th>Records</th><th>Mapped</th><th>Outside practice scope</th></tr></thead><tbody>'

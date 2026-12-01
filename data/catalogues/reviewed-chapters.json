@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "atlas_current.html",
-    "snapshot": "2026-11-23",
-    "site_version": "13.6",
+    "snapshot": "2026-12-01",
+    "site_version": "13.7.1",
     "count": 18,
     "note": "Materialized view of the current audited graph; complete node fields retained. Source inspection and publication status are recorded per item. The builder performs no new empirical validation."
   },
@@ -292,7 +292,31 @@
         "source_locator": "English 7 × 10 print source, p. 2, chapter 1. EPUB: EPUB/text/ch006.xhtml#chapter-1",
         "part": "Define the change",
         "epub_locator": "EPUB/text/ch006.xhtml#chapter-1",
-        "collection": "R"
+        "collection": "R",
+        "production_revision": "5.6.2",
+        "production_revision_date": "2026-11-27",
+        "source_verification": {
+          "reviewed_on": "2026-12-01",
+          "files": [
+            {
+              "name": "ESA_EN_5_6_2.epub",
+              "sha256": "7fea4cd90d4432b22e24fa3fde87a1c4d2062e1b5d2f8f97a94535623c21ee24",
+              "bytes": 3980443
+            },
+            {
+              "name": "ESA_EN_5_6_2_7x10.pdf",
+              "sha256": "876d14f88891b5b4c390d0eb8c283e01fdfc8cd08e8575f07f01d08d9df0d4dc",
+              "bytes": 1435544
+            }
+          ],
+          "scope": "Final English print and EPUB titles, locators, chapter scope, missions and appendices checked; existing classification remains valid."
+        },
+        "edition_review": {
+          "release": "13.7.1",
+          "reviewed_on": "2026-12-01",
+          "review_path": "source/edition_correction_review.json",
+          "scope": "Verify published ESA identity and structure against final production revision 5.6.2; preserve first edition and chapter text."
+        }
       }
     },
     {
@@ -333,7 +357,31 @@
         "source_locator": "English 7 × 10 print source, p. 16, chapter 2. EPUB: EPUB/text/ch007.xhtml#chapter-2",
         "part": "Define the change",
         "epub_locator": "EPUB/text/ch007.xhtml#chapter-2",
-        "collection": "R"
+        "collection": "R",
+        "production_revision": "5.6.2",
+        "production_revision_date": "2026-11-27",
+        "source_verification": {
+          "reviewed_on": "2026-12-01",
+          "files": [
+            {
+              "name": "ESA_EN_5_6_2.epub",
+              "sha256": "7fea4cd90d4432b22e24fa3fde87a1c4d2062e1b5d2f8f97a94535623c21ee24",
+              "bytes": 3980443
+            },
+            {
+              "name": "ESA_EN_5_6_2_7x10.pdf",
+              "sha256": "876d14f88891b5b4c390d0eb8c283e01fdfc8cd08e8575f07f01d08d9df0d4dc",
+              "bytes": 1435544
+            }
+          ],
+          "scope": "Final English print and EPUB titles, locators, chapter scope, missions and appendices checked; existing classification remains valid."
+        },
+        "edition_review": {
+          "release": "13.7.1",
+          "reviewed_on": "2026-12-01",
+          "review_path": "source/edition_correction_review.json",
+          "scope": "Verify published ESA identity and structure against final production revision 5.6.2; preserve first edition and chapter text."
+        }
       }
     },
     {
@@ -373,7 +421,31 @@
         "source_locator": "English 7 × 10 print source, p. 29, chapter 3. EPUB: EPUB/text/ch008.xhtml#chapter-3",
         "part": "Define the change",
         "epub_locator": "EPUB/text/ch008.xhtml#chapter-3",
-        "collection": "R"
+        "collection": "R",
+        "production_revision": "5.6.2",
+        "production_revision_date": "2026-11-27",
+        "source_verification": {
+          "reviewed_on": "2026-12-01",
+          "files": [
+            {
+              "name": "ESA_EN_5_6_2.epub",
+              "sha256": "7fea4cd90d4432b22e24fa3fde87a1c4d2062e1b5d2f8f97a94535623c21ee24",
+              "bytes": 3980443
+            },
+            {
+              "name": "ESA_EN_5_6_2_7x10.pdf",
+              "sha256": "876d14f88891b5b4c390d0eb8c283e01fdfc8cd08e8575f07f01d08d9df0d4dc",
+              "bytes": 1435544
+            }
+          ],
+          "scope": "Final English print and EPUB titles, locators, chapter scope, missions and appendices checked; existing classification remains valid."
+        },
+        "edition_review": {
+          "release": "13.7.1",
+          "reviewed_on": "2026-12-01",
+          "review_path": "source/edition_correction_review.json",
+          "scope": "Verify published ESA identity and structure against final production revision 5.6.2; preserve first edition and chapter text."
+        }
       }
     },
     {
@@ -414,7 +486,31 @@
         "source_locator": "English 7 × 10 print source, p. 43, chapter 4. EPUB: EPUB/text/ch010.xhtml#chapter-4",
         "part": "Prepare the work",
         "epub_locator": "EPUB/text/ch010.xhtml#chapter-4",
-        "collection": "R"
+        "collection": "R",
+        "production_revision": "5.6.2",
+        "production_revision_date": "2026-11-27",
+        "source_verification": {
+          "reviewed_on": "2026-12-01",
+          "files": [
+            {
+              "name": "ESA_EN_5_6_2.epub",
+              "sha256": "7fea4cd90d4432b22e24fa3fde87a1c4d2062e1b5d2f8f97a94535623c21ee24",
+              "bytes": 3980443
+            },
+            {
+              "name": "ESA_EN_5_6_2_7x10.pdf",
+              "sha256": "876d14f88891b5b4c390d0eb8c283e01fdfc8cd08e8575f07f01d08d9df0d4dc",
+              "bytes": 1435544
+            }
+          ],
+          "scope": "Final English print and EPUB titles, locators, chapter scope, missions and appendices checked; existing classification remains valid."
+        },
+        "edition_review": {
+          "release": "13.7.1",
+          "reviewed_on": "2026-12-01",
+          "review_path": "source/edition_correction_review.json",
+          "scope": "Verify published ESA identity and structure against final production revision 5.6.2; preserve first edition and chapter text."
+        }
       }
     },
     {
@@ -455,7 +551,31 @@
         "source_locator": "English 7 × 10 print source, p. 59, chapter 5. EPUB: EPUB/text/ch011.xhtml#chapter-5",
         "part": "Prepare the work",
         "epub_locator": "EPUB/text/ch011.xhtml#chapter-5",
-        "collection": "R"
+        "collection": "R",
+        "production_revision": "5.6.2",
+        "production_revision_date": "2026-11-27",
+        "source_verification": {
+          "reviewed_on": "2026-12-01",
+          "files": [
+            {
+              "name": "ESA_EN_5_6_2.epub",
+              "sha256": "7fea4cd90d4432b22e24fa3fde87a1c4d2062e1b5d2f8f97a94535623c21ee24",
+              "bytes": 3980443
+            },
+            {
+              "name": "ESA_EN_5_6_2_7x10.pdf",
+              "sha256": "876d14f88891b5b4c390d0eb8c283e01fdfc8cd08e8575f07f01d08d9df0d4dc",
+              "bytes": 1435544
+            }
+          ],
+          "scope": "Final English print and EPUB titles, locators, chapter scope, missions and appendices checked; existing classification remains valid."
+        },
+        "edition_review": {
+          "release": "13.7.1",
+          "reviewed_on": "2026-12-01",
+          "review_path": "source/edition_correction_review.json",
+          "scope": "Verify published ESA identity and structure against final production revision 5.6.2; preserve first edition and chapter text."
+        }
       }
     },
     {
@@ -497,7 +617,31 @@
         "source_locator": "English 7 × 10 print source, p. 72, chapter 6. EPUB: EPUB/text/ch012.xhtml#chapter-6",
         "part": "Prepare the work",
         "epub_locator": "EPUB/text/ch012.xhtml#chapter-6",
-        "collection": "R"
+        "collection": "R",
+        "production_revision": "5.6.2",
+        "production_revision_date": "2026-11-27",
+        "source_verification": {
+          "reviewed_on": "2026-12-01",
+          "files": [
+            {
+              "name": "ESA_EN_5_6_2.epub",
+              "sha256": "7fea4cd90d4432b22e24fa3fde87a1c4d2062e1b5d2f8f97a94535623c21ee24",
+              "bytes": 3980443
+            },
+            {
+              "name": "ESA_EN_5_6_2_7x10.pdf",
+              "sha256": "876d14f88891b5b4c390d0eb8c283e01fdfc8cd08e8575f07f01d08d9df0d4dc",
+              "bytes": 1435544
+            }
+          ],
+          "scope": "Final English print and EPUB titles, locators, chapter scope, missions and appendices checked; existing classification remains valid."
+        },
+        "edition_review": {
+          "release": "13.7.1",
+          "reviewed_on": "2026-12-01",
+          "review_path": "source/edition_correction_review.json",
+          "scope": "Verify published ESA identity and structure against final production revision 5.6.2; preserve first edition and chapter text."
+        }
       }
     },
     {
@@ -539,7 +683,31 @@
         "source_locator": "English 7 × 10 print source, p. 88, chapter 7. EPUB: EPUB/text/ch014.xhtml#chapter-7",
         "part": "Deliver with evidence",
         "epub_locator": "EPUB/text/ch014.xhtml#chapter-7",
-        "collection": "R"
+        "collection": "R",
+        "production_revision": "5.6.2",
+        "production_revision_date": "2026-11-27",
+        "source_verification": {
+          "reviewed_on": "2026-12-01",
+          "files": [
+            {
+              "name": "ESA_EN_5_6_2.epub",
+              "sha256": "7fea4cd90d4432b22e24fa3fde87a1c4d2062e1b5d2f8f97a94535623c21ee24",
+              "bytes": 3980443
+            },
+            {
+              "name": "ESA_EN_5_6_2_7x10.pdf",
+              "sha256": "876d14f88891b5b4c390d0eb8c283e01fdfc8cd08e8575f07f01d08d9df0d4dc",
+              "bytes": 1435544
+            }
+          ],
+          "scope": "Final English print and EPUB titles, locators, chapter scope, missions and appendices checked; existing classification remains valid."
+        },
+        "edition_review": {
+          "release": "13.7.1",
+          "reviewed_on": "2026-12-01",
+          "review_path": "source/edition_correction_review.json",
+          "scope": "Verify published ESA identity and structure against final production revision 5.6.2; preserve first edition and chapter text."
+        }
       }
     },
     {
@@ -580,7 +748,31 @@
         "source_locator": "English 7 × 10 print source, p. 103, chapter 8. EPUB: EPUB/text/ch015.xhtml#chapter-8",
         "part": "Deliver with evidence",
         "epub_locator": "EPUB/text/ch015.xhtml#chapter-8",
-        "collection": "R"
+        "collection": "R",
+        "production_revision": "5.6.2",
+        "production_revision_date": "2026-11-27",
+        "source_verification": {
+          "reviewed_on": "2026-12-01",
+          "files": [
+            {
+              "name": "ESA_EN_5_6_2.epub",
+              "sha256": "7fea4cd90d4432b22e24fa3fde87a1c4d2062e1b5d2f8f97a94535623c21ee24",
+              "bytes": 3980443
+            },
+            {
+              "name": "ESA_EN_5_6_2_7x10.pdf",
+              "sha256": "876d14f88891b5b4c390d0eb8c283e01fdfc8cd08e8575f07f01d08d9df0d4dc",
+              "bytes": 1435544
+            }
+          ],
+          "scope": "Final English print and EPUB titles, locators, chapter scope, missions and appendices checked; existing classification remains valid."
+        },
+        "edition_review": {
+          "release": "13.7.1",
+          "reviewed_on": "2026-12-01",
+          "review_path": "source/edition_correction_review.json",
+          "scope": "Verify published ESA identity and structure against final production revision 5.6.2; preserve first edition and chapter text."
+        }
       }
     },
     {
@@ -622,7 +814,31 @@
         "source_locator": "English 7 × 10 print source, p. 120, chapter 9. EPUB: EPUB/text/ch016.xhtml#chapter-9",
         "part": "Deliver with evidence",
         "epub_locator": "EPUB/text/ch016.xhtml#chapter-9",
-        "collection": "R"
+        "collection": "R",
+        "production_revision": "5.6.2",
+        "production_revision_date": "2026-11-27",
+        "source_verification": {
+          "reviewed_on": "2026-12-01",
+          "files": [
+            {
+              "name": "ESA_EN_5_6_2.epub",
+              "sha256": "7fea4cd90d4432b22e24fa3fde87a1c4d2062e1b5d2f8f97a94535623c21ee24",
+              "bytes": 3980443
+            },
+            {
+              "name": "ESA_EN_5_6_2_7x10.pdf",
+              "sha256": "876d14f88891b5b4c390d0eb8c283e01fdfc8cd08e8575f07f01d08d9df0d4dc",
+              "bytes": 1435544
+            }
+          ],
+          "scope": "Final English print and EPUB titles, locators, chapter scope, missions and appendices checked; existing classification remains valid."
+        },
+        "edition_review": {
+          "release": "13.7.1",
+          "reviewed_on": "2026-12-01",
+          "review_path": "source/edition_correction_review.json",
+          "scope": "Verify published ESA identity and structure against final production revision 5.6.2; preserve first edition and chapter text."
+        }
       }
     },
     {
@@ -663,7 +879,31 @@
         "source_locator": "English 7 × 10 print source, p. 136, chapter 10. EPUB: EPUB/text/ch018.xhtml#chapter-10",
         "part": "Preserve and learn",
         "epub_locator": "EPUB/text/ch018.xhtml#chapter-10",
-        "collection": "R"
+        "collection": "R",
+        "production_revision": "5.6.2",
+        "production_revision_date": "2026-11-27",
+        "source_verification": {
+          "reviewed_on": "2026-12-01",
+          "files": [
+            {
+              "name": "ESA_EN_5_6_2.epub",
+              "sha256": "7fea4cd90d4432b22e24fa3fde87a1c4d2062e1b5d2f8f97a94535623c21ee24",
+              "bytes": 3980443
+            },
+            {
+              "name": "ESA_EN_5_6_2_7x10.pdf",
+              "sha256": "876d14f88891b5b4c390d0eb8c283e01fdfc8cd08e8575f07f01d08d9df0d4dc",
+              "bytes": 1435544
+            }
+          ],
+          "scope": "Final English print and EPUB titles, locators, chapter scope, missions and appendices checked; existing classification remains valid."
+        },
+        "edition_review": {
+          "release": "13.7.1",
+          "reviewed_on": "2026-12-01",
+          "review_path": "source/edition_correction_review.json",
+          "scope": "Verify published ESA identity and structure against final production revision 5.6.2; preserve first edition and chapter text."
+        }
       }
     },
     {
@@ -704,7 +944,31 @@
         "source_locator": "English 7 × 10 print source, p. 150, chapter 11. EPUB: EPUB/text/ch019.xhtml#chapter-11",
         "part": "Preserve and learn",
         "epub_locator": "EPUB/text/ch019.xhtml#chapter-11",
-        "collection": "R"
+        "collection": "R",
+        "production_revision": "5.6.2",
+        "production_revision_date": "2026-11-27",
+        "source_verification": {
+          "reviewed_on": "2026-12-01",
+          "files": [
+            {
+              "name": "ESA_EN_5_6_2.epub",
+              "sha256": "7fea4cd90d4432b22e24fa3fde87a1c4d2062e1b5d2f8f97a94535623c21ee24",
+              "bytes": 3980443
+            },
+            {
+              "name": "ESA_EN_5_6_2_7x10.pdf",
+              "sha256": "876d14f88891b5b4c390d0eb8c283e01fdfc8cd08e8575f07f01d08d9df0d4dc",
+              "bytes": 1435544
+            }
+          ],
+          "scope": "Final English print and EPUB titles, locators, chapter scope, missions and appendices checked; existing classification remains valid."
+        },
+        "edition_review": {
+          "release": "13.7.1",
+          "reviewed_on": "2026-12-01",
+          "review_path": "source/edition_correction_review.json",
+          "scope": "Verify published ESA identity and structure against final production revision 5.6.2; preserve first edition and chapter text."
+        }
       }
     },
     {
@@ -747,7 +1011,1295 @@
         "source_locator": "English 7 × 10 print source, p. 161, chapter 12. EPUB: EPUB/text/ch020.xhtml#chapter-12",
         "part": "Preserve and learn",
         "epub_locator": "EPUB/text/ch020.xhtml#chapter-12",
-        "collection": "R"
+        "collection": "R",
+        "production_revision": "5.6.2",
+        "production_revision_date": "2026-11-27",
+        "source_verification": {
+          "reviewed_on": "2026-12-01",
+          "files": [
+            {
+              "name": "ESA_EN_5_6_2.epub",
+              "sha256": "7fea4cd90d4432b22e24fa3fde87a1c4d2062e1b5d2f8f97a94535623c21ee24",
+              "bytes": 3980443
+            },
+            {
+              "name": "ESA_EN_5_6_2_7x10.pdf",
+              "sha256": "876d14f88891b5b4c390d0eb8c283e01fdfc8cd08e8575f07f01d08d9df0d4dc",
+              "bytes": 1435544
+            }
+          ],
+          "scope": "Final English print and EPUB titles, locators, chapter scope, missions and appendices checked; existing classification remains valid."
+        },
+        "edition_review": {
+          "release": "13.7.1",
+          "reviewed_on": "2026-12-01",
+          "review_path": "source/edition_correction_review.json",
+          "scope": "Verify published ESA identity and structure against final production revision 5.6.2; preserve first edition and chapter text."
+        }
+      }
+    }
+  ],
+  "editorial_relationships": [
+    {
+      "source": "W230",
+      "target": "PACKT:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.13396v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Separate the cost of attempts from the value of accepted results.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W230",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.13396v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Assess adoption using whole costs and observable outcomes.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W231",
+      "target": "ESA:C07",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.15310v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Keep implementation changes bounded and explainable.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W231",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.15310v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Include learning and maintenance in adoption assessment.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W232",
+      "target": "ESA:C09",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.09808v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Inspect the evidence behind a security change before acceptance.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W233",
+      "target": "ESA:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.32676v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Choose checks for the relevant failure category.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W234",
+      "target": "PACKT:C01",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://doi.org/10.1145/3812808",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare candidate-producing workers with independent acceptance.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W234",
+      "target": "ESA:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://doi.org/10.1145/3812808",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "State the property a verification result actually certifies.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W235",
+      "target": "ESA:C06",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.30894v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Design communication that supports meaningful human supervision.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W236",
+      "target": "PACKT:C02",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.18939v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Treat review capacity as an organizational constraint.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W236",
+      "target": "ESA:C09",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.18939v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Keep acceptance evidence and accountable ownership attached to changes.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W237",
+      "target": "PACKT:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.04466v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Inspect progress and intervene from recorded execution evidence.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W237",
+      "target": "ESA:C11",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.04466v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Diagnose the execution that actually occurred.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W238",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.14664v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Assess retained competence during adoption.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W239",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.24216v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Measure retained understanding alongside production speed.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W240",
+      "target": "ESA:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.21501v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Make specification ownership and acceptance decisions explicit.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W241",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.21240v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Review actual learning and outcomes instead of assuming a uniform rollout.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W243",
+      "target": "PACKT:C02",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.26668v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Design organizational roles around agent work.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W243",
+      "target": "ESA:C06",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.26668v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Make delegation and the acceptance owner explicit.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W245",
+      "target": "ESA:C11",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://doi.org/10.1145/3815122",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Distinguish competing explanations for observed system behavior.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W246",
+      "target": "PACKT:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.05457v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Keep deterministic validation outside model-driven generation.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W246",
+      "target": "ESA:C10",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.05457v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Verify compatibility while changing implementation structure.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W247",
+      "target": "PACKT:C02",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2610.31306v2",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Match organizational controls to the amount of delegated work.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W247",
+      "target": "ESA:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2610.31306v2",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Keep agent context and authority boundaries reviewable.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W248",
+      "target": "ESA:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2610.13647v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Review alternatives and inferred architectural decisions.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W248",
+      "target": "ESA:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2610.13647v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Maintain architecture context that people and agents can inspect.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W249",
+      "target": "ESA:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.20195v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Define behavioral acceptance before generation.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W249",
+      "target": "ESA:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.20195v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare confidence with independently observed behavior.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W250",
+      "target": "PACKT:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.03219v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Regression-test the loop’s own acceptance controls.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W250",
+      "target": "ESA:C10",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.03219v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Check that evolving controls preserve prior obligations.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W251",
+      "target": "ESA:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.29916v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Maintain current project maps and explicit rules.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W251",
+      "target": "ESA:C10",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.29916v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Recheck claims when code and dependencies change.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W252",
+      "target": "PACKT:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.29727v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Review what persistent context contributes across fresh runs.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W252",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.29727v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Retain lessons only when their effects remain observable.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W253",
+      "target": "ESA:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.02383v2",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Review persistent guidance as an operational artifact.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W254",
+      "target": "ESA:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.13709v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Separate written instruction from enforced behavior.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W254",
+      "target": "ESA:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.13709v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Validate the checker before trusting a compliance result.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W255",
+      "target": "ESA:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.01181v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "reading_direction": "source_to_chapter",
+        "published_source_citation": false,
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Preserve original obligations while adding adversarial checks.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "P128",
+      "target": "PACKT:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Inform the verification harness of a bounded local loop.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P128",
+      "target": "ESA:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Turn desired behavior into an inspectable acceptance condition.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P128",
+      "target": "ESA:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare test examples, properties and independently checked outcomes.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "PACKT:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Supply runtime-cost context for loop economics.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "PACKT:C06",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare candidate routes against observed constraints.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "ESA:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Locate provider and runtime boundaries.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "ESA:C11",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Distinguish measured client latency from server execution time.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Account for infrastructure in the cost of accepted work.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "PACKT:C02",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Connect individual loops to team responsibility.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "PACKT:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Question unadjusted productivity ratios.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "ESA:C09",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Keep accountable review and release visible.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Use reported experience to formulate, not conclude, an adoption evaluation.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "PACKT:C02",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Locate organizational responsibilities around multiple loops.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "PACKT:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare execution expense with complete workflow economics.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "PACKT:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare harness components and acceptance controls.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "ESA:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Question independence of multiple checking layers.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "ESA:C09",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Keep the release decision attributable.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "ESA:C11",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare post-deployment observations with repair proposals.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Evaluate the organization-specific adoption boundary.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W012",
+      "target": "PACKT:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "The revised production traces supply workload and inference-resource context for selecting a loop runtime and accounting for its operating cost.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W012",
+      "target": "PACKT:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "The revised production traces supply workload and inference-resource context for selecting a loop runtime and accounting for its operating cost.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W012",
+      "target": "ESA:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "The revised production traces supply workload and inference-resource context for selecting a loop runtime and accounting for its operating cost.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W012",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "The revised production traces supply workload and inference-resource context for selecting a loop runtime and accounting for its operating cost.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W016",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "The longitudinal developer reports support discussion of adoption and changing work experience, while self-report remains distinct from controlled productivity measurement.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W016",
+      "target": "PACKT:C02",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "The longitudinal developer reports support discussion of adoption and changing work experience, while self-report remains distinct from controlled productivity measurement.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W049",
+      "target": "ESA:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "The corrected package-hallucination analysis motivates checking dependency identity before accepting generated code or allowing a tool installation.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W049",
+      "target": "ESA:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "The corrected package-hallucination analysis motivates checking dependency identity before accepting generated code or allowing a tool installation.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W105",
+      "target": "ESA:C09",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "The study of reviewer habituation supplies a qualified reading on trust calibration during review and integration.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W118",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Immediate conceptual-learning results inform adoption and supervision choices; the task-level experiment does not measure long-run competence.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W118",
+      "target": "PACKT:C06",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Immediate conceptual-learning results inform adoption and supervision choices; the task-level experiment does not measure long-run competence.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W151",
+      "target": "PACKT:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Predetermined action blueprints provide a related approach to making workflow steps and transitions explicit before delegated execution.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W151",
+      "target": "ESA:C06",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Predetermined action blueprints provide a related approach to making workflow steps and transitions explicit before delegated execution.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W152",
+      "target": "PACKT:C02",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "The research roadmap organizes questions of agent collaboration, dependable process and evaluation that contextualize orchestration choices.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W152",
+      "target": "ESA:C06",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "The research roadmap organizes questions of agent collaboration, dependable process and evaluation that contextualize orchestration choices.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W196",
+      "target": "ESA:C07",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "The bounded feature-flag maintenance pipeline is an industrial example of isolating a change, checking it and submitting it for human acceptance.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W196",
+      "target": "PACKT:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "The bounded feature-flag maintenance pipeline is an industrial example of isolating a change, checking it and submitting it for human acceptance.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
       }
     }
   ],
@@ -809,13 +2361,6 @@
       "source_locator": "Packt print interior, p. 3, §§1.2–1.4, 1.6–1.8, 1.12–1.13"
     },
     {
-      "source": "PACKT:C01",
-      "target": "B104",
-      "relation": "HISTORICAL_CHAPTER_COUNTERPART",
-      "rationale": "The earlier edition treats the same chapter subject. Its citations and source files belong to that edition.",
-      "source_locator": "Packt print interior, p. 3, §§1.2–1.4, 1.6–1.8, 1.12–1.13"
-    },
-    {
       "source": "PACKT:C02",
       "target": "PUB:PACKT",
       "relation": "BOOK_CHAPTER_OF",
@@ -872,13 +2417,6 @@
       "source_locator": "Packt print interior, p. 37, §§2.4–2.10, 2.12–2.13"
     },
     {
-      "source": "PACKT:C02",
-      "target": "B105",
-      "relation": "HISTORICAL_CHAPTER_COUNTERPART",
-      "rationale": "The earlier edition treats the same chapter subject. Its citations and source files belong to that edition.",
-      "source_locator": "Packt print interior, p. 37, §§2.4–2.10, 2.12–2.13"
-    },
-    {
       "source": "PACKT:C03",
       "target": "PUB:PACKT",
       "relation": "BOOK_CHAPTER_OF",
@@ -928,13 +2466,6 @@
       "source_locator": "Packt print interior, p. 67, §§3.2–3.5, 3.8–3.10, 3.13"
     },
     {
-      "source": "PACKT:C03",
-      "target": "B106",
-      "relation": "HISTORICAL_CHAPTER_COUNTERPART",
-      "rationale": "The earlier edition treats the same chapter subject. Its citations and source files belong to that edition.",
-      "source_locator": "Packt print interior, p. 67, §§3.2–3.5, 3.8–3.10, 3.13"
-    },
-    {
       "source": "PACKT:C04",
       "target": "PUB:PACKT",
       "relation": "BOOK_CHAPTER_OF",
@@ -981,13 +2512,6 @@
       "target": "T:Verification & review",
       "relation": "BOOK_CHAPTER_STREAM",
       "rationale": "The chapter follows one work item through a fresh context, an external plan, a verifier and a checkpoint. It compares shell, stop-hook and editor-driven variants and describes when to escalate.",
-      "source_locator": "Packt print interior, p. 101, §§4.2–4.10, 4.15–4.17"
-    },
-    {
-      "source": "PACKT:C04",
-      "target": "B107",
-      "relation": "HISTORICAL_CHAPTER_COUNTERPART",
-      "rationale": "The earlier edition treats the same chapter subject. Its citations and source files belong to that edition.",
       "source_locator": "Packt print interior, p. 101, §§4.2–4.10, 4.15–4.17"
     },
     {
@@ -1061,13 +2585,6 @@
       "source_locator": "Packt print interior, p. 133, §§5.2–5.7, 5.11–5.18, 5.23"
     },
     {
-      "source": "PACKT:C05",
-      "target": "B108",
-      "relation": "HISTORICAL_CHAPTER_COUNTERPART",
-      "rationale": "The earlier edition treats the same chapter subject. Its citations and source files belong to that edition.",
-      "source_locator": "Packt print interior, p. 133, §§5.2–5.7, 5.11–5.18, 5.23"
-    },
-    {
       "source": "PACKT:C06",
       "target": "PUB:PACKT",
       "relation": "BOOK_CHAPTER_OF",
@@ -1121,13 +2638,6 @@
       "target": "T:Economics",
       "relation": "BOOK_CHAPTER_STREAM",
       "rationale": "The chapter matches an observed failure to the smallest suitable mechanism and tests the selection framework on a customer-support case involving retrieval, checks, budgets and escalation.",
-      "source_locator": "Packt print interior, p. 185, §§6.3–6.9, 6.11–6.15"
-    },
-    {
-      "source": "PACKT:C06",
-      "target": "B109",
-      "relation": "HISTORICAL_CHAPTER_COUNTERPART",
-      "rationale": "The earlier edition treats the same chapter subject. Its citations and source files belong to that edition.",
       "source_locator": "Packt print interior, p. 185, §§6.3–6.9, 6.11–6.15"
     },
     {
@@ -1687,8 +3197,8 @@
       "source": "PACKT:C01",
       "target": "PAT:027",
       "relation": "BOOK_CHAPTER_PRACTICE",
-      "rationale": "Separate proposal and acceptance when testing a completion contract.",
-      "source_locator": "Packt print interior, p. 3, §§1.2–1.4, 1.6–1.8, 1.12–1.13"
+      "rationale": "Chapter 1 separates the worker from the evaluator and describes a protected completion contract. This supports a reading route to the Atlas maker–checker guide, without attributing the guide’s examples to the book.",
+      "source_locator": "Packt print interior, p. 3, §§1.2–1.4, 1.6–1.8, 1.12–1.13; docs/reference/coverage.md, lines 49"
     },
     {
       "source": "PACKT:C02",
@@ -1708,8 +3218,8 @@
       "source": "PACKT:C02",
       "target": "PAT:032",
       "relation": "BOOK_CHAPTER_PRACTICE",
-      "rationale": "Assign ownership of shared targets before coordinating multiple workers.",
-      "source_locator": "Packt print interior, p. 37, §§2.4–2.10, 2.12–2.13"
+      "rationale": "The organizational chapter allocates decision rights, acceptance ownership and escalation responsibility. Those controls inform one-owner-per-target coordination as an editorial application of the chapter.",
+      "source_locator": "Packt print interior, p. 37, §§2.4–2.10, 2.12–2.13; docs/reference/coverage.md, lines 64"
     },
     {
       "source": "PACKT:C03",
@@ -1729,8 +3239,8 @@
       "source": "PACKT:C03",
       "target": "PAT:033",
       "relation": "BOOK_CHAPTER_PRACTICE",
-      "rationale": "Price the next attempt together with the work needed to verify it.",
-      "source_locator": "Packt print interior, p. 67, §§3.2–3.5, 3.8–3.10, 3.13"
+      "rationale": "The economic case prices another retry against acceptance and review effort. It informs whether the next attempt is worth funding, using hypothetical assumptions rather than observed production savings.",
+      "source_locator": "Packt print interior, p. 67, §§3.2–3.5, 3.8–3.10, 3.13; docs/chapters/chapter-3.md, lines 33"
     },
     {
       "source": "PACKT:C04",
@@ -1750,8 +3260,8 @@
       "source": "PACKT:C04",
       "target": "PAT:023",
       "relation": "BOOK_CHAPTER_PRACTICE",
-      "rationale": "Compare the external shell loop with the other Ralph variants.",
-      "source_locator": "Packt print interior, p. 101, §§4.2–4.10, 4.15–4.17"
+      "rationale": "The external-shell variant places repeated work under an inspectable controller; the chapter names this implementation pattern and the companion maps it to listings 008–009.",
+      "source_locator": "Packt print interior, p. 101, §§4.2–4.10, 4.15–4.17; docs/reference/coverage.md, lines 98"
     },
     {
       "source": "PACKT:C05",
@@ -2445,7 +3955,1457 @@
       "relation": "BOOK_CITES_CHAPTER",
       "rationale": "References the versioned example of an external CLI loop and its controlled local runtime.",
       "source_locator": "Working glossary, “Terminology across the books”, final paragraph; reference 92"
+    },
+    {
+      "source": "W230",
+      "target": "PACKT:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Separate the cost of attempts from the value of accepted results.",
+      "source_locator": ""
+    },
+    {
+      "source": "W230",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Assess adoption using whole costs and observable outcomes.",
+      "source_locator": ""
+    },
+    {
+      "source": "W231",
+      "target": "ESA:C07",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Keep implementation changes bounded and explainable.",
+      "source_locator": ""
+    },
+    {
+      "source": "W231",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Include learning and maintenance in adoption assessment.",
+      "source_locator": ""
+    },
+    {
+      "source": "W232",
+      "target": "ESA:C09",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Inspect the evidence behind a security change before acceptance.",
+      "source_locator": ""
+    },
+    {
+      "source": "W233",
+      "target": "ESA:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Choose checks for the relevant failure category.",
+      "source_locator": ""
+    },
+    {
+      "source": "W234",
+      "target": "PACKT:C01",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Compare candidate-producing workers with independent acceptance.",
+      "source_locator": ""
+    },
+    {
+      "source": "W234",
+      "target": "ESA:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "State the property a verification result actually certifies.",
+      "source_locator": ""
+    },
+    {
+      "source": "W235",
+      "target": "ESA:C06",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Design communication that supports meaningful human supervision.",
+      "source_locator": ""
+    },
+    {
+      "source": "W236",
+      "target": "PACKT:C02",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Treat review capacity as an organizational constraint.",
+      "source_locator": ""
+    },
+    {
+      "source": "W236",
+      "target": "ESA:C09",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Keep acceptance evidence and accountable ownership attached to changes.",
+      "source_locator": ""
+    },
+    {
+      "source": "W237",
+      "target": "PACKT:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Inspect progress and intervene from recorded execution evidence.",
+      "source_locator": ""
+    },
+    {
+      "source": "W237",
+      "target": "ESA:C11",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Diagnose the execution that actually occurred.",
+      "source_locator": ""
+    },
+    {
+      "source": "W238",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Assess retained competence during adoption.",
+      "source_locator": ""
+    },
+    {
+      "source": "W239",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Measure retained understanding alongside production speed.",
+      "source_locator": ""
+    },
+    {
+      "source": "W240",
+      "target": "ESA:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Make specification ownership and acceptance decisions explicit.",
+      "source_locator": ""
+    },
+    {
+      "source": "W241",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Review actual learning and outcomes instead of assuming a uniform rollout.",
+      "source_locator": ""
+    },
+    {
+      "source": "W243",
+      "target": "PACKT:C02",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Design organizational roles around agent work.",
+      "source_locator": ""
+    },
+    {
+      "source": "W243",
+      "target": "ESA:C06",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Make delegation and the acceptance owner explicit.",
+      "source_locator": ""
+    },
+    {
+      "source": "W245",
+      "target": "ESA:C11",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Distinguish competing explanations for observed system behavior.",
+      "source_locator": ""
+    },
+    {
+      "source": "W246",
+      "target": "PACKT:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Keep deterministic validation outside model-driven generation.",
+      "source_locator": ""
+    },
+    {
+      "source": "W246",
+      "target": "ESA:C10",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Verify compatibility while changing implementation structure.",
+      "source_locator": ""
+    },
+    {
+      "source": "W247",
+      "target": "PACKT:C02",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Match organizational controls to the amount of delegated work.",
+      "source_locator": ""
+    },
+    {
+      "source": "W247",
+      "target": "ESA:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Keep agent context and authority boundaries reviewable.",
+      "source_locator": ""
+    },
+    {
+      "source": "W248",
+      "target": "ESA:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Review alternatives and inferred architectural decisions.",
+      "source_locator": ""
+    },
+    {
+      "source": "W248",
+      "target": "ESA:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Maintain architecture context that people and agents can inspect.",
+      "source_locator": ""
+    },
+    {
+      "source": "W249",
+      "target": "ESA:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Define behavioral acceptance before generation.",
+      "source_locator": ""
+    },
+    {
+      "source": "W249",
+      "target": "ESA:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Compare confidence with independently observed behavior.",
+      "source_locator": ""
+    },
+    {
+      "source": "W250",
+      "target": "PACKT:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Regression-test the loop’s own acceptance controls.",
+      "source_locator": ""
+    },
+    {
+      "source": "W250",
+      "target": "ESA:C10",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Check that evolving controls preserve prior obligations.",
+      "source_locator": ""
+    },
+    {
+      "source": "W251",
+      "target": "ESA:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Maintain current project maps and explicit rules.",
+      "source_locator": ""
+    },
+    {
+      "source": "W251",
+      "target": "ESA:C10",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Recheck claims when code and dependencies change.",
+      "source_locator": ""
+    },
+    {
+      "source": "W252",
+      "target": "PACKT:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Review what persistent context contributes across fresh runs.",
+      "source_locator": ""
+    },
+    {
+      "source": "W252",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Retain lessons only when their effects remain observable.",
+      "source_locator": ""
+    },
+    {
+      "source": "W253",
+      "target": "ESA:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Review persistent guidance as an operational artifact.",
+      "source_locator": ""
+    },
+    {
+      "source": "W254",
+      "target": "ESA:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Separate written instruction from enforced behavior.",
+      "source_locator": ""
+    },
+    {
+      "source": "W254",
+      "target": "ESA:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Validate the checker before trusting a compliance result.",
+      "source_locator": ""
+    },
+    {
+      "source": "W255",
+      "target": "ESA:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Preserve original obligations while adding adversarial checks.",
+      "source_locator": ""
+    },
+    {
+      "source": "P128",
+      "target": "PACKT:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Inform the verification harness of a bounded local loop.",
+      "source_locator": ""
+    },
+    {
+      "source": "P128",
+      "target": "ESA:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Turn desired behavior into an inspectable acceptance condition.",
+      "source_locator": ""
+    },
+    {
+      "source": "P128",
+      "target": "ESA:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Compare test examples, properties and independently checked outcomes.",
+      "source_locator": ""
+    },
+    {
+      "source": "P129",
+      "target": "PACKT:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Supply runtime-cost context for loop economics.",
+      "source_locator": ""
+    },
+    {
+      "source": "P129",
+      "target": "PACKT:C06",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Compare candidate routes against observed constraints.",
+      "source_locator": ""
+    },
+    {
+      "source": "P129",
+      "target": "ESA:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Locate provider and runtime boundaries.",
+      "source_locator": ""
+    },
+    {
+      "source": "P129",
+      "target": "ESA:C11",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Distinguish measured client latency from server execution time.",
+      "source_locator": ""
+    },
+    {
+      "source": "P129",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Account for infrastructure in the cost of accepted work.",
+      "source_locator": ""
+    },
+    {
+      "source": "P130",
+      "target": "PACKT:C02",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Connect individual loops to team responsibility.",
+      "source_locator": ""
+    },
+    {
+      "source": "P130",
+      "target": "PACKT:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Question unadjusted productivity ratios.",
+      "source_locator": ""
+    },
+    {
+      "source": "P130",
+      "target": "ESA:C09",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Keep accountable review and release visible.",
+      "source_locator": ""
+    },
+    {
+      "source": "P130",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Use reported experience to formulate, not conclude, an adoption evaluation.",
+      "source_locator": ""
+    },
+    {
+      "source": "P131",
+      "target": "PACKT:C02",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Locate organizational responsibilities around multiple loops.",
+      "source_locator": ""
+    },
+    {
+      "source": "P131",
+      "target": "PACKT:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Compare execution expense with complete workflow economics.",
+      "source_locator": ""
+    },
+    {
+      "source": "P131",
+      "target": "PACKT:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Compare harness components and acceptance controls.",
+      "source_locator": ""
+    },
+    {
+      "source": "P131",
+      "target": "ESA:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Question independence of multiple checking layers.",
+      "source_locator": ""
+    },
+    {
+      "source": "P131",
+      "target": "ESA:C09",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Keep the release decision attributable.",
+      "source_locator": ""
+    },
+    {
+      "source": "P131",
+      "target": "ESA:C11",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Compare post-deployment observations with repair proposals.",
+      "source_locator": ""
+    },
+    {
+      "source": "P131",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Evaluate the organization-specific adoption boundary.",
+      "source_locator": ""
+    },
+    {
+      "source": "W012",
+      "target": "PACKT:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "The revised production traces supply workload and inference-resource context for selecting a loop runtime and accounting for its operating cost.",
+      "source_locator": ""
+    },
+    {
+      "source": "W012",
+      "target": "PACKT:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "The revised production traces supply workload and inference-resource context for selecting a loop runtime and accounting for its operating cost.",
+      "source_locator": ""
+    },
+    {
+      "source": "W012",
+      "target": "ESA:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "The revised production traces supply workload and inference-resource context for selecting a loop runtime and accounting for its operating cost.",
+      "source_locator": ""
+    },
+    {
+      "source": "W012",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "The revised production traces supply workload and inference-resource context for selecting a loop runtime and accounting for its operating cost.",
+      "source_locator": ""
+    },
+    {
+      "source": "W016",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "The longitudinal developer reports support discussion of adoption and changing work experience, while self-report remains distinct from controlled productivity measurement.",
+      "source_locator": ""
+    },
+    {
+      "source": "W016",
+      "target": "PACKT:C02",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "The longitudinal developer reports support discussion of adoption and changing work experience, while self-report remains distinct from controlled productivity measurement.",
+      "source_locator": ""
+    },
+    {
+      "source": "W049",
+      "target": "ESA:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "The corrected package-hallucination analysis motivates checking dependency identity before accepting generated code or allowing a tool installation.",
+      "source_locator": ""
+    },
+    {
+      "source": "W049",
+      "target": "ESA:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "The corrected package-hallucination analysis motivates checking dependency identity before accepting generated code or allowing a tool installation.",
+      "source_locator": ""
+    },
+    {
+      "source": "W105",
+      "target": "ESA:C09",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "The study of reviewer habituation supplies a qualified reading on trust calibration during review and integration.",
+      "source_locator": ""
+    },
+    {
+      "source": "W118",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Immediate conceptual-learning results inform adoption and supervision choices; the task-level experiment does not measure long-run competence.",
+      "source_locator": ""
+    },
+    {
+      "source": "W118",
+      "target": "PACKT:C06",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Immediate conceptual-learning results inform adoption and supervision choices; the task-level experiment does not measure long-run competence.",
+      "source_locator": ""
+    },
+    {
+      "source": "W151",
+      "target": "PACKT:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Predetermined action blueprints provide a related approach to making workflow steps and transitions explicit before delegated execution.",
+      "source_locator": ""
+    },
+    {
+      "source": "W151",
+      "target": "ESA:C06",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "Predetermined action blueprints provide a related approach to making workflow steps and transitions explicit before delegated execution.",
+      "source_locator": ""
+    },
+    {
+      "source": "W152",
+      "target": "PACKT:C02",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "The research roadmap organizes questions of agent collaboration, dependable process and evaluation that contextualize orchestration choices.",
+      "source_locator": ""
+    },
+    {
+      "source": "W152",
+      "target": "ESA:C06",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "The research roadmap organizes questions of agent collaboration, dependable process and evaluation that contextualize orchestration choices.",
+      "source_locator": ""
+    },
+    {
+      "source": "W196",
+      "target": "ESA:C07",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "The bounded feature-flag maintenance pipeline is an industrial example of isolating a change, checking it and submitting it for human acceptance.",
+      "source_locator": ""
+    },
+    {
+      "source": "W196",
+      "target": "PACKT:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "rationale": "The bounded feature-flag maintenance pipeline is an industrial example of isolating a change, checking it and submitting it for human acceptance.",
+      "source_locator": ""
+    },
+    {
+      "source": "PACKT:C04",
+      "target": "PAT:024",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "The stop-hook variant uses an exit callback to decide whether bounded work should continue. The chapter names this pattern; the companion identifies the hook as an external integration, not an installed runtime feature.",
+      "source_locator": "Packt print interior, p. 101, §§4.2–4.10, 4.15–4.17; docs/reference/coverage.md, lines 99"
+    },
+    {
+      "source": "PACKT:C04",
+      "target": "PAT:025",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "The editor-driven variant retains human control of progression and fresh-session discipline. The chapter names the variant and maps its prompt and launcher examples to listings 010–012.",
+      "source_locator": "Packt print interior, p. 101, §§4.2–4.10, 4.15–4.17; docs/reference/coverage.md, lines 100"
+    },
+    {
+      "source": "PACKT:C06",
+      "target": "PAT:026",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "Bounded retries use executable failure feedback and an independent result check; the chapter-6 mapping points to listing 042 and the scripted SQL case.",
+      "source_locator": "Packt print interior, p. 185, §§6.3–6.9, 6.11–6.15; docs/reference/chapter-6-details.md, lines 36"
+    },
+    {
+      "source": "PACKT:C06",
+      "target": "PAT:027",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "A separately authored checker tests candidate results, including held-out inputs and a known-bad control; this is the maker–checker mechanism mapped to listing 043.",
+      "source_locator": "Packt print interior, p. 185, §§6.3–6.9, 6.11–6.15; docs/reference/chapter-6-details.md, lines 37"
+    },
+    {
+      "source": "PACKT:C06",
+      "target": "PAT:028",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "The context/skills mechanism supplies an explicit schema and examples before execution, connecting task intent to inspectable inputs; the companion maps this to listing 044.",
+      "source_locator": "Packt print interior, p. 185, §§6.3–6.9, 6.11–6.15; docs/reference/chapter-6-details.md, lines 38"
+    },
+    {
+      "source": "PACKT:C06",
+      "target": "PAT:029",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "Retrieval-backed memory supplies historical facts with source, age and access boundaries; the companion maps the mechanism to listing 045 and a memory case.",
+      "source_locator": "Packt print interior, p. 185, §§6.3–6.9, 6.11–6.15; docs/reference/chapter-6-details.md, lines 39"
+    },
+    {
+      "source": "PACKT:C06",
+      "target": "PAT:030",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "Exact data operations move into a typed executor whose inputs and outputs can be checked; chapter 6 maps this to listing 046 and payment-reconciliation examples.",
+      "source_locator": "Packt print interior, p. 185, §§6.3–6.9, 6.11–6.15; docs/reference/chapter-6-details.md, lines 40"
+    },
+    {
+      "source": "PACKT:C06",
+      "target": "PAT:031",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "Isolated Git work separates concurrent write domains before integration; the chapter mapping points to listing 047 and worktree primitives.",
+      "source_locator": "Packt print interior, p. 185, §§6.3–6.9, 6.11–6.15; docs/reference/chapter-6-details.md, lines 41"
+    },
+    {
+      "source": "PACKT:C06",
+      "target": "PAT:032",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "Overlapping loops yield to one accountable owner for each target; listing 048 and the coordination case expose this ownership rule.",
+      "source_locator": "Packt print interior, p. 185, §§6.3–6.9, 6.11–6.15; docs/reference/chapter-6-details.md, lines 42"
+    },
+    {
+      "source": "PACKT:C06",
+      "target": "PAT:033",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "The next attempt is admitted against a recorded budget and history; the mapping identifies listing 049 and the staged-orchestration budget gate.",
+      "source_locator": "Packt print interior, p. 185, §§6.3–6.9, 6.11–6.15; docs/reference/chapter-6-details.md, lines 43"
+    },
+    {
+      "source": "PACKT:C06",
+      "target": "PAT:034",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "The action guardrail separates evidence of a passing check from permission to perform an operation; chapter 6 maps this to listings 050–051 and human handoff cases.",
+      "source_locator": "Packt print interior, p. 185, §§6.3–6.9, 6.11–6.15; docs/reference/chapter-6-details.md, lines 44"
+    },
+    {
+      "source": "PACKT:C06",
+      "target": "PAT:035",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "Daily triage ranks a bounded queue with owner and impact information so a human can review the urgent candidates; the chapter maps the mechanism to listing 052.",
+      "source_locator": "Packt print interior, p. 185, §§6.3–6.9, 6.11–6.15; docs/reference/chapter-6-details.md, lines 46"
+    },
+    {
+      "source": "PACKT:C06",
+      "target": "PAT:036",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "CI maintenance classifies failure before proposing a repair and keeps unknown causes visible; listing 053 and the casebook distinguish regression from a simulated flake.",
+      "source_locator": "Packt print interior, p. 185, §§6.3–6.9, 6.11–6.15; docs/reference/chapter-6-details.md, lines 48"
+    },
+    {
+      "source": "PACKT:C06",
+      "target": "PAT:037",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "Dependency maintenance routes updates through risk, provenance, reversibility and authority gates; the chapter maps the mechanism to listing 054.",
+      "source_locator": "Packt print interior, p. 185, §§6.3–6.9, 6.11–6.15; docs/reference/chapter-6-details.md, lines 50"
+    },
+    {
+      "source": "PACKT:C06",
+      "target": "PAT:038",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "Candidate duplicates are retrieved for semantic human confirmation; the chapter-6 mapping points to listing 055 and preserves a distinction between similarity and identity.",
+      "source_locator": "Packt print interior, p. 185, §§6.3–6.9, 6.11–6.15; docs/reference/chapter-6-details.md, lines 47"
+    },
+    {
+      "source": "PACKT:C06",
+      "target": "PAT:039",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "PR readiness is checked against evidence for the current candidate revision; listing 055 leaves the merge decision to a human.",
+      "source_locator": "Packt print interior, p. 185, §§6.3–6.9, 6.11–6.15; docs/reference/chapter-6-details.md, lines 49"
+    },
+    {
+      "source": "PACKT:C06",
+      "target": "PAT:040",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "Cleanup ranks proposed maintenance with ownership and obsolescence evidence; the listing and companion keep this as a review queue rather than automatic deletion.",
+      "source_locator": "Packt print interior, p. 185, §§6.3–6.9, 6.11–6.15; docs/reference/chapter-6-details.md, lines 51"
+    },
+    {
+      "source": "PACKT:C06",
+      "target": "PAT:041",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "Changelog drafting ties a proposed description to merged changes and a taxonomy, retaining human editing and publication decisions; the chapter maps this to listing 055.",
+      "source_locator": "Packt print interior, p. 185, §§6.3–6.9, 6.11–6.15; docs/reference/chapter-6-details.md, lines 52"
+    },
+    {
+      "source": "PACKT:C06",
+      "target": "PAT:042",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "A staged composition retries and falls back while retaining a real verifier and a budget; the mapping points to listing 056 and the orchestra case.",
+      "source_locator": "Packt print interior, p. 185, §§6.3–6.9, 6.11–6.15; docs/reference/chapter-6-details.md, lines 53"
+    },
+    {
+      "source": "PACKT:C02",
+      "target": "PAT:057",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "The transition roadmap and readiness discussion connect introduction of loop work to roles, review capacity and explicit operating controls. They inform a staged enablement program; the chapter does not establish a measured training effect.",
+      "source_locator": "Packt print interior, p. 37, §§2.4–2.10, 2.12–2.13; docs/reference/coverage.md, lines 70"
+    },
+    {
+      "source": "PACKT:C03",
+      "target": "PAT:060",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "The chapter costs accepted outcomes together with context, retries, capacity and local infrastructure. These are the components needed for full-cost management; the worked inputs remain hypothetical.",
+      "source_locator": "Packt print interior, p. 67, §§3.2–3.5, 3.8–3.10, 3.13; docs/chapters/chapter-3.md, lines 7,30"
+    },
+    {
+      "source": "PACKT:C04",
+      "target": "PAT:020",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "The Ralph controller reads persisted task state between fresh worker processes and checks completion independently. This is a concrete reading route for a file-backed state machine, without equating a status file with transaction-safe recovery.",
+      "source_locator": "Packt print interior, p. 101, §§4.2–4.10, 4.15–4.17; docs/chapters/chapter-4.md, lines 32"
+    },
+    {
+      "source": "PACKT:C05",
+      "target": "PAT:030",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "The local-loop chapter separates executor choice, controlled runtime services and ordered verification. It informs tool-grounded execution within an explicit trust boundary; it is not evidence that every external tool operation is safe or authorized.",
+      "source_locator": "Packt print interior, p. 133, §§5.2–5.7, 5.11–5.18, 5.23; docs/reference/coverage.md, lines 120"
+    },
+    {
+      "source": "PACKT:C06",
+      "target": "PAT:025",
+      "relation": "BOOK_CHAPTER_PRACTICE",
+      "rationale": "The minimum-sufficient-control selection framework supports retaining a human-guided editor session when an added controller resolves no observed failure. This connection is an editorial inference; chapter 4 is the explicit source for the named editor-native variant.",
+      "source_locator": "Packt print interior, p. 185, §§6.3–6.9, 6.11–6.15; docs/reference/chapter-6-details.md, lines 25"
+    },
+    {
+      "source": "PACKT:C01",
+      "target": "O012",
+      "relation": "BOOK_CHAPTER_COMPANION_READING",
+      "rationale": "Compare the independently authored account of loop engineering with the Packt completion-contract framing. The author companion lists an O’Reilly republication of this article; this is a reading route, not a claim of a literal citation in the print edition.",
+      "source_locator": "BIBLIOGRAPHY.md, line 8; Packt chapter 1, §§1.2–1.4"
+    },
+    {
+      "source": "PACKT:C01",
+      "target": "P110",
+      "relation": "BOOK_CHAPTER_COMPANION_READING",
+      "rationale": "Compare practitioner accounts and the meaning of loop engineering with the introductory Packt chapter. The companion lists this exact article; its access limits remain those recorded in the source card.",
+      "source_locator": "BIBLIOGRAPHY.md, line 7; Packt chapter 1, §§1.2–1.4"
+    },
+    {
+      "source": "PACKT:C03",
+      "target": "W135",
+      "relation": "BOOK_CHAPTER_COMPANION_READING",
+      "rationale": "Read the source’s employment and seniority findings alongside the chapter’s cost and organizational implications. This is an editorial thematic recommendation; no Packt citation of this paper has been established.",
+      "source_locator": "Atlas W135 source annotation; Packt chapter 3, §§3.8–3.10"
+    },
+    {
+      "source": "PACKT:C03",
+      "target": "W136",
+      "relation": "BOOK_CHAPTER_COMPANION_READING",
+      "rationale": "Compare labor-market outcomes with loop economics. The companion lists the earlier title and revision of NBER working paper 33777; the Atlas record follows its newer revision. The shared identifier is not evidence that the printed book cites that newer version.",
+      "source_locator": "BIBLIOGRAPHY.md, line 62, NBER 33777, earlier title/revision; Packt chapter 3"
+    },
+    {
+      "source": "READING:V11.1:13.3.11",
+      "target": "PACKT:C02",
+      "relation": "BOOK_RELATED_READING",
+      "rationale": "Current Packt reading on organizational ownership and coordination; editorial update to the navigation, not a quotation from the historical NDSE2 edition.",
+      "source_locator": "Packt chapter 2, §§2.4–2.10, 2.12–2.13"
+    },
+    {
+      "source": "READING:V11.1:13.3.12",
+      "target": "PACKT:C03",
+      "relation": "BOOK_RELATED_READING",
+      "rationale": "Current Packt reading on cost of accepted outcomes; editorial update to the navigation, not the historical bibliography entry.",
+      "source_locator": "Packt chapter 3, §§3.2–3.5, 3.8–3.10, 3.13"
+    },
+    {
+      "source": "READING:V11.1:13.3.12",
+      "target": "PACKT:C06",
+      "relation": "BOOK_RELATED_READING",
+      "rationale": "Current Packt reading on choosing a proportionate mechanism; editorial update to the navigation, not a literal original reference.",
+      "source_locator": "Packt chapter 6, §§6.3–6.9, 6.11–6.15"
     }
   ],
-  "practice_relationships": []
+  "practice_relationships": [
+    {
+      "source": "PACKT:C01",
+      "practice": "PAT:027",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": true,
+      "rationale": "Chapter 1 separates the worker from the evaluator and describes a protected completion contract. This supports a reading route to the Atlas maker–checker guide, without attributing the guide’s examples to the book.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter traces the transition from prompting to a persistent loop, with a worker that proposes changes and an independent evaluator that decides when to accept them."
+      },
+      "edge_id": "edition1371_09a07ef76708_0032",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C02",
+      "practice": "PAT:032",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": true,
+      "rationale": "The organizational chapter allocates decision rights, acceptance ownership and escalation responsibility. Those controls inform one-owner-per-target coordination as an editorial application of the chapter.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter assigns ownership, verification and escalation responsibilities to teams, compares three operating models and examines what changes when governance moves into the runtime."
+      },
+      "edge_id": "edition1371_09a07ef76708_0033",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C03",
+      "practice": "PAT:033",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": true,
+      "rationale": "The economic case prices another retry against acceptance and review effort. It informs whether the next attempt is worth funding, using hypothetical assumptions rather than observed production savings.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter costs an accepted outcome, including review and retries, and uses a regulated maintenance example to compare local speed with delivery throughput."
+      },
+      "edge_id": "edition1371_09a07ef76708_0034",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C04",
+      "practice": "PAT:023",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": true,
+      "rationale": "The external-shell variant places repeated work under an inspectable controller; the chapter names this implementation pattern and the companion maps it to listings 008–009.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter follows one work item through a fresh context, an external plan, a verifier and a checkpoint. It compares shell, stop-hook and editor-driven variants and describes when to escalate."
+      },
+      "edge_id": "edition1371_09a07ef76708_0035",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C05",
+      "practice": "PAT:034",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": true,
+      "rationale": "Distinguish a successful check from permission to take an action.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "A local reference implementation connects the model runtime, durable plan, protected verifier, retry and recovery policy, observability and human authority."
+      },
+      "edge_id": "edition1371_09a07ef76708_0036",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C06",
+      "practice": "PAT:084",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": true,
+      "rationale": "Define the signal that sends an unresolved decision to a human.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter matches an observed failure to the smallest suitable mechanism and tests the selection framework on a customer-support case involving retrieval, checks, budgets and escalation."
+      },
+      "edge_id": "edition1371_09a07ef76708_0037",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "ESA:C01",
+      "practice": "PAT:027",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": true,
+      "rationale": "A separate decision-maker checks whether the candidate meets the approved rule.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "Tie a Treasury repair to the approved business rule, the candidate under review and the evidence for accepting, rejecting or escalating it."
+      },
+      "edge_id": "edition1371_09a07ef76708_0038",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "ESA:C02",
+      "practice": "PAT:067",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": true,
+      "rationale": "Investigate an unresolved assumption before committing to a plan.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "Investigate a request for a reservation service. Separate assumptions and observable problems, compare interventions, and choose an outcome whose success can be measured."
+      },
+      "edge_id": "edition1371_09a07ef76708_0039",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "ESA:C03",
+      "practice": "PAT:043",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": true,
+      "rationale": "An approved behavioral specification supplies the starting point for the implementation.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "Use boundary examples, refusals and event sequences to distinguish interpretations of a reservation contract. Turn unresolved questions into decisions for the owner."
+      },
+      "edge_id": "edition1371_09a07ef76708_0040",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "ESA:C04",
+      "practice": "PAT:029",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": true,
+      "rationale": "Store a checked claim together with its provenance for a later session.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "Identify which instructions, permissions and tools a worker actually has. Promote verified claims into memory and revoke or revise them when their source changes."
+      },
+      "edge_id": "edition1371_09a07ef76708_0041",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "ESA:C05",
+      "practice": "PAT:063",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": true,
+      "rationale": "Prototype alternatives under the same contract before deciding which one to retain.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "Compare two designs under the same approved behavior, prototype their riskiest assumption and record the conditions for revisiting the design decision."
+      },
+      "edge_id": "edition1371_09a07ef76708_0042",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "ESA:C06",
+      "practice": "PAT:056",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": true,
+      "rationale": "Make dependencies and integration checks explicit before work is divided.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "Split work by dependencies and handoffs. Budget attempts, use observations to guide retries and test the integrated result across workers."
+      },
+      "edge_id": "edition1371_09a07ef76708_0043",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "ESA:C07",
+      "practice": "PAT:046",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": true,
+      "rationale": "Keep the repair small enough for its behavior to be traced and checked.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "Trace a failing value through a bounded change, distinguish fixture and product failures and preserve the candidate for independent review."
+      },
+      "edge_id": "edition1371_09a07ef76708_0044",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "ESA:C08",
+      "practice": "PAT:014",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": true,
+      "rationale": "Challenge an apparently passing check with a deterministic failure case.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "Derive expected results independently. Challenge apparently passing checks with properties and controlled faults, and test the actual consumer as well as its provider."
+      },
+      "edge_id": "edition1371_09a07ef76708_0045",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "ESA:C09",
+      "practice": "PAT:082",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": true,
+      "rationale": "Keep verification evidence attached to the identity of the packaged candidate.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "Bind review claims to the integrated candidate and extracted release artifact. Record who can accept, release or restore it, and recheck assumptions at the point of action."
+      },
+      "edge_id": "edition1371_09a07ef76708_0046",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "ESA:C10",
+      "practice": "PAT:015",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": true,
+      "rationale": "Keep a regression check for the meaning of previously recorded decisions.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "Separate replay from reassessment as policies change. Preserve transaction identity, history and compatibility across schema migrations and external effects."
+      },
+      "edge_id": "edition1371_09a07ef76708_0047",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "ESA:C11",
+      "practice": "PAT:048",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": true,
+      "rationale": "Require a causal explanation grounded in observations before retaining the repair.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "Distinguish candidate causes of an incident by observing the configuration, policy and ledger actually in use. Retain evidence while restoring service."
+      },
+      "edge_id": "edition1371_09a07ef76708_0048",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "ESA:C12",
+      "practice": "PAT:059",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": true,
+      "rationale": "Measure the accepted outcome and the effort required to obtain it.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "Evaluate a bounded adoption trial with reviewer effort, quality, cost per accepted outcome and evidence of what maintainers can retain and transfer."
+      },
+      "edge_id": "edition1371_09a07ef76708_0049",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C04",
+      "practice": "PAT:024",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "The stop-hook variant uses an exit callback to decide whether bounded work should continue. The chapter names this pattern; the companion identifies the hook as an external integration, not an installed runtime feature.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter follows one work item through a fresh context, an external plan, a verifier and a checkpoint. It compares shell, stop-hook and editor-driven variants and describes when to escalate."
+      },
+      "edge_id": "edition1371_09a07ef76708_0050",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C04",
+      "practice": "PAT:025",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "The editor-driven variant retains human control of progression and fresh-session discipline. The chapter names the variant and maps its prompt and launcher examples to listings 010–012.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter follows one work item through a fresh context, an external plan, a verifier and a checkpoint. It compares shell, stop-hook and editor-driven variants and describes when to escalate."
+      },
+      "edge_id": "edition1371_09a07ef76708_0051",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C06",
+      "practice": "PAT:026",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "Bounded retries use executable failure feedback and an independent result check; the chapter-6 mapping points to listing 042 and the scripted SQL case.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter matches an observed failure to the smallest suitable mechanism and tests the selection framework on a customer-support case involving retrieval, checks, budgets and escalation."
+      },
+      "edge_id": "edition1371_09a07ef76708_0052",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C06",
+      "practice": "PAT:027",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "A separately authored checker tests candidate results, including held-out inputs and a known-bad control; this is the maker–checker mechanism mapped to listing 043.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter matches an observed failure to the smallest suitable mechanism and tests the selection framework on a customer-support case involving retrieval, checks, budgets and escalation."
+      },
+      "edge_id": "edition1371_09a07ef76708_0053",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C06",
+      "practice": "PAT:028",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "The context/skills mechanism supplies an explicit schema and examples before execution, connecting task intent to inspectable inputs; the companion maps this to listing 044.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter matches an observed failure to the smallest suitable mechanism and tests the selection framework on a customer-support case involving retrieval, checks, budgets and escalation."
+      },
+      "edge_id": "edition1371_09a07ef76708_0054",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C06",
+      "practice": "PAT:029",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "Retrieval-backed memory supplies historical facts with source, age and access boundaries; the companion maps the mechanism to listing 045 and a memory case.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter matches an observed failure to the smallest suitable mechanism and tests the selection framework on a customer-support case involving retrieval, checks, budgets and escalation."
+      },
+      "edge_id": "edition1371_09a07ef76708_0055",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C06",
+      "practice": "PAT:030",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "Exact data operations move into a typed executor whose inputs and outputs can be checked; chapter 6 maps this to listing 046 and payment-reconciliation examples.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter matches an observed failure to the smallest suitable mechanism and tests the selection framework on a customer-support case involving retrieval, checks, budgets and escalation."
+      },
+      "edge_id": "edition1371_09a07ef76708_0056",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C06",
+      "practice": "PAT:031",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "Isolated Git work separates concurrent write domains before integration; the chapter mapping points to listing 047 and worktree primitives.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter matches an observed failure to the smallest suitable mechanism and tests the selection framework on a customer-support case involving retrieval, checks, budgets and escalation."
+      },
+      "edge_id": "edition1371_09a07ef76708_0057",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C06",
+      "practice": "PAT:032",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "Overlapping loops yield to one accountable owner for each target; listing 048 and the coordination case expose this ownership rule.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter matches an observed failure to the smallest suitable mechanism and tests the selection framework on a customer-support case involving retrieval, checks, budgets and escalation."
+      },
+      "edge_id": "edition1371_09a07ef76708_0058",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C06",
+      "practice": "PAT:033",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "The next attempt is admitted against a recorded budget and history; the mapping identifies listing 049 and the staged-orchestration budget gate.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter matches an observed failure to the smallest suitable mechanism and tests the selection framework on a customer-support case involving retrieval, checks, budgets and escalation."
+      },
+      "edge_id": "edition1371_09a07ef76708_0059",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C06",
+      "practice": "PAT:034",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "The action guardrail separates evidence of a passing check from permission to perform an operation; chapter 6 maps this to listings 050–051 and human handoff cases.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter matches an observed failure to the smallest suitable mechanism and tests the selection framework on a customer-support case involving retrieval, checks, budgets and escalation."
+      },
+      "edge_id": "edition1371_09a07ef76708_0060",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C06",
+      "practice": "PAT:035",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "Daily triage ranks a bounded queue with owner and impact information so a human can review the urgent candidates; the chapter maps the mechanism to listing 052.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter matches an observed failure to the smallest suitable mechanism and tests the selection framework on a customer-support case involving retrieval, checks, budgets and escalation."
+      },
+      "edge_id": "edition1371_09a07ef76708_0061",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C06",
+      "practice": "PAT:036",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "CI maintenance classifies failure before proposing a repair and keeps unknown causes visible; listing 053 and the casebook distinguish regression from a simulated flake.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter matches an observed failure to the smallest suitable mechanism and tests the selection framework on a customer-support case involving retrieval, checks, budgets and escalation."
+      },
+      "edge_id": "edition1371_09a07ef76708_0062",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C06",
+      "practice": "PAT:037",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "Dependency maintenance routes updates through risk, provenance, reversibility and authority gates; the chapter maps the mechanism to listing 054.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter matches an observed failure to the smallest suitable mechanism and tests the selection framework on a customer-support case involving retrieval, checks, budgets and escalation."
+      },
+      "edge_id": "edition1371_09a07ef76708_0063",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C06",
+      "practice": "PAT:038",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "Candidate duplicates are retrieved for semantic human confirmation; the chapter-6 mapping points to listing 055 and preserves a distinction between similarity and identity.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter matches an observed failure to the smallest suitable mechanism and tests the selection framework on a customer-support case involving retrieval, checks, budgets and escalation."
+      },
+      "edge_id": "edition1371_09a07ef76708_0064",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C06",
+      "practice": "PAT:039",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "PR readiness is checked against evidence for the current candidate revision; listing 055 leaves the merge decision to a human.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter matches an observed failure to the smallest suitable mechanism and tests the selection framework on a customer-support case involving retrieval, checks, budgets and escalation."
+      },
+      "edge_id": "edition1371_09a07ef76708_0065",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C06",
+      "practice": "PAT:040",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "Cleanup ranks proposed maintenance with ownership and obsolescence evidence; the listing and companion keep this as a review queue rather than automatic deletion.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter matches an observed failure to the smallest suitable mechanism and tests the selection framework on a customer-support case involving retrieval, checks, budgets and escalation."
+      },
+      "edge_id": "edition1371_09a07ef76708_0066",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C06",
+      "practice": "PAT:041",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "Changelog drafting ties a proposed description to merged changes and a taxonomy, retaining human editing and publication decisions; the chapter maps this to listing 055.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter matches an observed failure to the smallest suitable mechanism and tests the selection framework on a customer-support case involving retrieval, checks, budgets and escalation."
+      },
+      "edge_id": "edition1371_09a07ef76708_0067",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C06",
+      "practice": "PAT:042",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "A staged composition retries and falls back while retaining a real verifier and a budget; the mapping points to listing 056 and the orchestra case.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter matches an observed failure to the smallest suitable mechanism and tests the selection framework on a customer-support case involving retrieval, checks, budgets and escalation."
+      },
+      "edge_id": "edition1371_09a07ef76708_0068",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C02",
+      "practice": "PAT:057",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "The transition roadmap and readiness discussion connect introduction of loop work to roles, review capacity and explicit operating controls. They inform a staged enablement program; the chapter does not establish a measured training effect.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter assigns ownership, verification and escalation responsibilities to teams, compares three operating models and examines what changes when governance moves into the runtime."
+      },
+      "edge_id": "edition1371_09a07ef76708_0069",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C03",
+      "practice": "PAT:060",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "The chapter costs accepted outcomes together with context, retries, capacity and local infrastructure. These are the components needed for full-cost management; the worked inputs remain hypothetical.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter costs an accepted outcome, including review and retries, and uses a regulated maintenance example to compare local speed with delivery throughput."
+      },
+      "edge_id": "edition1371_09a07ef76708_0070",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C04",
+      "practice": "PAT:020",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "The Ralph controller reads persisted task state between fresh worker processes and checks completion independently. This is a concrete reading route for a file-backed state machine, without equating a status file with transaction-safe recovery.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter follows one work item through a fresh context, an external plan, a verifier and a checkpoint. It compares shell, stop-hook and editor-driven variants and describes when to escalate."
+      },
+      "edge_id": "edition1371_09a07ef76708_0071",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C05",
+      "practice": "PAT:030",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "The local-loop chapter separates executor choice, controlled runtime services and ordered verification. It informs tool-grounded execution within an explicit trust boundary; it is not evidence that every external tool operation is safe or authorized.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "A local reference implementation connects the model runtime, durable plan, protected verifier, retry and recovery policy, observability and human authority."
+      },
+      "edge_id": "edition1371_09a07ef76708_0072",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    },
+    {
+      "source": "PACKT:C06",
+      "practice": "PAT:025",
+      "collection": "R",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "The minimum-sufficient-control selection framework supports retaining a human-guided editor session when an added controller resolves no observed failure. This connection is an editorial inference; chapter 4 is the explicit source for the named editor-native variant.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The chapter matches an observed failure to the smallest suitable mechanism and tests the selection framework on a customer-support case involving retrieval, checks, budgets and escalation."
+      },
+      "edge_id": "edition1371_09a07ef76708_0073",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/edition_correction_review.json"
+    }
+  ]
 }

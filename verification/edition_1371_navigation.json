@@ -1,0 +1,60 @@
+{
+  "release": "13.7.1",
+  "delta_base": "13.6",
+  "static": {
+    "local_links_and_assets": 27728,
+    "local_fragments": 18126,
+    "graph_node_links": 694,
+    "public_html_files": 98
+  },
+  "source_revision": {
+    "passed_checks": 1267,
+    "reviewed_edge_rationales": 529,
+    "added_records_checked": 30,
+    "catalogue_exports_checked": 8
+  },
+  "edition_revision": {
+    "passed_checks": 16912,
+    "retired_nodes": 32,
+    "node_aliases": 32,
+    "published_books": 7,
+    "reviewed_chapters": 18,
+    "retained_b_records": 101,
+    "practice_reviewed_r_chapters": 18,
+    "current_public_html_checked": 90
+  },
+  "book_navigation": {
+    "browser": "151.0.7922.34",
+    "passed_checks": 266,
+    "chapter_checks": 36,
+    "topic_to_corpus_record_routes": 4,
+    "book_routes": 4,
+    "mobile_volume_pages": 2,
+    "graph_round_trips": 2,
+    "book_chapter_of_visible_edges": 18,
+    "book_chapter_topic_visible_edges": 63,
+    "preset_new_topics": 5
+  },
+  "source_navigation": {
+    "browser": "151.0.7922.34",
+    "passed_checks": 245,
+    "source_record_presence_checks": 60,
+    "bidirectional_reading_routes": 40,
+    "new_record_search_filters": 2,
+    "new_record_graph_routes": 2
+  },
+  "replacement_navigation": {
+    "browser": "151.0.7922.34",
+    "passed_checks": 59
+  },
+  "passed": true,
+  "failures": [],
+  "presentation_navigation": {
+    "browser": "151.0.7922.34",
+    "passed_checks": 15
+  },
+  "validation_sequence": [
+    "Full browser audit of current graph, book and source routes, and retired-ID navigation passed on the final 15,463-edge graph.",
+    "Subsequent presentation-only refinements expose ESA metadata and current audit links. Static, source and edition audits and the targeted presentation browser audit were rerun after the final build."
+  ]
+}

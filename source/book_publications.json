@@ -1,10 +1,10 @@
 {
   "schema_version": 2,
   "kind": "atlas_publication_registry/2",
-  "release": "13.6",
+  "release": "13.7.1",
   "baseline_release": "13.5",
   "date": "2026-11-23",
-  "reviewed_on": "2026-11-23",
+  "reviewed_on": "2026-12-01",
   "series": {
     "title": "Non-Deterministic series",
     "amazon_url": "https://www.amazon.com/dp/B0GHCXPBRM",
@@ -108,7 +108,13 @@
       "cover_alt": "Engineering Software with Agentic AI by Enrico Papalini",
       "amazon_url": "https://www.amazon.com/dp/B0HSPH86CG",
       "amazon_asin": "B0HSPH86CG",
-      "amazon_verification": "Exact product destination supplied by the author."
+      "amazon_verification": "The exact Amazon ASIN supplied by the author is also linked from the author’s public publication announcement. Direct Amazon product fields were not retrievable.",
+      "metadata_source": "ESA_EN_5_6_2.epub; ESA_EN_5_6_2_7x10.pdf, copyright page and Contents pp. iii–iv",
+      "publication_date": "2026-11-23",
+      "production_revision": "5.6.2",
+      "production_revision_date": "2026-11-27",
+      "imprint": "Independently published",
+      "isbn_7x10": "9798145287479"
     }
   ],
   "evidence_note": "Book links and chapter locators for ESA and Packt follow the edition evidence in source/book_chapter_review.json. Earlier artwork is identified as series artwork.",
@@ -138,19 +144,7 @@
     ],
     "transformations": "None; original image bytes copied unchanged."
   },
-  "archived_books": [
-    {
-      "volume_id": "V05-H",
-      "node_id": "PUB:V11:V05",
-      "amazon_asin": "B0H9W2ST3F",
-      "amazon_language": "English",
-      "amazon_verification": "Amazon.com product title, English language and paperback details inspected on 2026-10-18.",
-      "amazon_evidence_urls": [
-        "https://www.amazon.com/Non-Deterministic-Loop-Engineering-Reliable-Agentic/dp/B0H9W2ST3F"
-      ],
-      "amazon_url": "https://www.amazon.com/dp/B0H9W2ST3F",
-      "original_atlas_volume_id": "V05"
-    }
-  ],
-  "baseline_commit": "e4efb753f222f5fdc2264592fbf28c8e26011f83"
+  "archived_books": [],
+  "baseline_commit": "e4efb753f222f5fdc2264592fbf28c8e26011f83",
+  "edition_correction_review": "source/edition_correction_review.json"
 }

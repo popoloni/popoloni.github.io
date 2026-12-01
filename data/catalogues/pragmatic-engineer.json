@@ -1,9 +1,9 @@
 {
   "meta": {
     "source": "atlas_current.html",
-    "snapshot": "2026-11-23",
-    "site_version": "13.6",
-    "count": 127,
+    "snapshot": "2026-12-01",
+    "site_version": "13.7.1",
+    "count": 131,
     "note": "Materialized view of the current audited graph; complete node fields retained. Source inspection and publication status are recorded per item. The builder performs no new empirical validation."
   },
   "records": [
@@ -8699,12 +8699,27 @@
         "byline_and_contributors": "Gergely Orosz (introduction); Philip Kiely (guest excerpt)",
         "ndse2_actual_chapters_json": "[]",
         "ndse2_in_bibliography": false,
-        "ndse2_citation_basis": "Final 13.7.1 active EN/ITA source tree; index links and nocite are not chapter citations"
+        "ndse2_citation_basis": "Final 13.7.1 active EN/ITA source tree; index links and nocite are not chapter citations",
+        "atlas_revision_history": [
+          {
+            "release": "13.7",
+            "date": "2026-12-01",
+            "reason": "The retained source explicitly covers batching, inference caching, quantization and autoscaling.",
+            "field": "topics",
+            "previous_present": true,
+            "previous": [
+              "K:Architecture and modularity",
+              "K:Economic costs and return",
+              "K:Evaluation methodology and baselines"
+            ]
+          }
+        ]
       },
       "topics": [
         "K:Architecture and modularity",
         "K:Economic costs and return",
-        "K:Evaluation methodology and baselines"
+        "K:Evaluation methodology and baselines",
+        "K:Inference serving and runtime efficiency"
       ],
       "volumes": []
     },
@@ -10181,7 +10196,13 @@
         "book_use_access_boundary": "Inspected public passages only; corpus-level full-text restrictions unchanged",
         "ndse2_actual_chapters_json": "[\"C:C03\"]",
         "ndse2_in_bibliography": true,
-        "ndse2_citation_basis": "Final 13.7.1 active EN/ITA source tree; index links and nocite are not chapter citations"
+        "ndse2_citation_basis": "Final 13.7.1 active EN/ITA source tree; index links and nocite are not chapter citations",
+        "edition_review": {
+          "release": "13.7.1",
+          "reviewed_on": "2026-12-01",
+          "review_path": "source/edition_correction_review.json",
+          "scope": "Independent external source: remove only membership of the retired edition. Preserve all unrelated evidence, original authorship, NDSE2 citations and source versions."
+        }
       },
       "topics": [
         "K:Long-running agent execution",
@@ -10189,8 +10210,7 @@
         "K:Economic costs and return"
       ],
       "volumes": [
-        "V06",
-        "V05-H"
+        "V06"
       ]
     },
     {
@@ -11838,6 +11858,1695 @@
         ],
         "atlas_added_release": "13.4",
         "atlas_added_date": "2026-11-06"
+      }
+    },
+    {
+      "id": "P128",
+      "label": "Software correctness & supply chain security, with Sean Allen",
+      "summary": "Sean Allen connects software correctness to explicit invariants and fault-injected workloads with separate validation. He contrasts example-based tests with properties and compiler-enforced constraints. The public Bank Test example illustrates gaps in random-operation coverage; the overview also flags dependency-trust problems and quality work throughout design.",
+      "limitation": "Expert interview, not comparative empirical evaluation. Paid sections, linked systems and language-family generalizations were not independently validated; the supply-chain mapping relies on the public overview.",
+      "url": "https://newsletter.pragmaticengineer.com/p/software-correctness",
+      "authors": "Gergely Orosz (interviewer); Sean Allen (interviewee)",
+      "year": "2026-11-10",
+      "kind": "practitioner_article",
+      "collection": "P",
+      "category": null,
+      "topics": [
+        "K:Independent verification and oracles",
+        "K:Specifications and governance",
+        "K:Concurrency and idempotency",
+        "K:Dependencies and agent supply chain"
+      ],
+      "streams": [
+        "T:Verification & review",
+        "T:Code quality & security",
+        "T:Engineering structure"
+      ],
+      "mapped": [
+        "C:C04",
+        "C:C05",
+        "C:C06",
+        "C:C07"
+      ],
+      "actual": [],
+      "printed": false,
+      "volumes": [],
+      "attributes": {
+        "canonical_url": "https://newsletter.pragmaticengineer.com/p/software-correctness",
+        "publication_date": "2026-11-10",
+        "publication_timestamp": "2026-11-10T15:00:21.256Z",
+        "updated_date": "2026-11-11",
+        "publisher_updated_at": "2026-11-11T17:04:06.694Z",
+        "updated_date_is_metadata_only": true,
+        "updated_date_basis": "Publisher modification metadata; no substantive revision is inferred from its timestamp.",
+        "publisher_post_id": "224311208",
+        "publisher_type": "newsletter",
+        "source_section": "Deepdives",
+        "source_platform": "newsletter",
+        "source_scope_basis": "Official post metadata: type=newsletter, section_id=132248 (Deepdives).",
+        "page_byline_authors": [
+          "Gergely Orosz"
+        ],
+        "evidence_class": "Industry/practitioner publication — expert interview",
+        "reviewed_evidence_class": "Industry/practitioner publication — expert interview",
+        "access_status": "paid_preview",
+        "source_access": "restricted_preview",
+        "review_status": "PUBLIC_PREVIEW_REVIEWED",
+        "review_date": "2026-12-01",
+        "verification_scope": "Official page metadata and public RSS: introduction/overview, sections 1–3 and opening of section 4. Later subscriber sections were not read.",
+        "source_review_scope": "Official page metadata and public RSS: introduction/overview, sections 1–3 and opening of section 4. Later subscriber sections were not read.",
+        "source_evidence_urls": [
+          "https://newsletter.pragmaticengineer.com/p/software-correctness",
+          "https://newsletter.pragmaticengineer.com/feed"
+        ],
+        "source_body_in_release": false,
+        "primary_research": false,
+        "original_data_replicated": false,
+        "new_manuscript_citation": false,
+        "mapping_status": "Independent editorial reading suggestions, not literal citations or empirical validation.",
+        "manuscript_citation_status": "COMPANION_READING_ABSENT_FROM_CURRENT_BOOK",
+        "discovery_category": "new_publication",
+        "discovery_url": "https://newsletter.pragmaticengineer.com/feed",
+        "full_manuscript_audited": "NO: subscriber-only remainder not accessed",
+        "credited_contributors": [
+          {
+            "name": "Sean Allen",
+            "role": "interviewee; Antithesis distinguished engineer; Pony contributor"
+          }
+        ],
+        "lead_author": "Gergely Orosz",
+        "authors_json": [
+          "Gergely Orosz",
+          "Sean Allen"
+        ],
+        "relevance": "GENERAL_SE;AI_FOR_SE",
+        "inspection_note": "The embedded video does not change eligibility: the publisher classifies this written interview as a Deepdive, not a podcast.",
+        "evidence_review": {
+          "reviewed_on": "2026-12-01",
+          "review_date": "2026-12-01",
+          "access": "restricted_preview",
+          "access_state": "restricted_preview",
+          "scope": "Official page metadata and public RSS: introduction/overview, sections 1–3 and opening of section 4. Later subscriber sections were not read.",
+          "url": "https://newsletter.pragmaticengineer.com/p/software-correctness",
+          "primary_url": "https://newsletter.pragmaticengineer.com/p/software-correctness",
+          "inspection_depth": "public_preview",
+          "empirical_replication": false
+        },
+        "publication_status": "Practitioner article, not peer-reviewed",
+        "provenance": "Official publisher archive/feed and inspected public text; December 2026 incremental review.",
+        "node_class": "CURATED_PRACTITIONER_NOT_PEER_REVIEWED_RESEARCH",
+        "label": "Software correctness & supply chain security, with Sean Allen",
+        "contribution": "Sean Allen connects software correctness to explicit invariants and fault-injected workloads with separate validation. He contrasts example-based tests with properties and compiler-enforced constraints. The public Bank Test example illustrates gaps in random-operation coverage; the overview also flags dependency-trust problems and quality work throughout design.",
+        "limitation": "Expert interview, not comparative empirical evaluation. Paid sections, linked systems and language-family generalizations were not independently validated; the supply-chain mapping relies on the public overview.",
+        "source": "https://newsletter.pragmaticengineer.com/p/software-correctness",
+        "authors": "Gergely Orosz (interviewer); Sean Allen (interviewee)",
+        "year": "2026-11-10",
+        "summary": "Sean Allen connects software correctness to explicit invariants and fault-injected workloads with separate validation. He contrasts example-based tests with properties and compiler-enforced constraints. The public Bank Test example illustrates gaps in random-operation coverage; the overview also flags dependency-trust problems and quality work throughout design.",
+        "atlas_added_release": "13.7",
+        "atlas_added_date": "2026-12-01",
+        "ndse2_actual_chapters_json": "[]",
+        "ndse2_in_bibliography": false
+      }
+    },
+    {
+      "id": "P129",
+      "label": "Inference engineering for software engineers",
+      "summary": "Interviews with Modal, Fireworks AI and Baseten explain choosing models, providers and deployment modes using task evaluations, cost and latency requirements. The preview distinguishes client-perceived delay from model-serving time and introduces cache behavior and shared-capacity tradeoffs.",
+      "limitation": "Vendor-informed practitioner guidance. Product claims, prices and benchmarks were not independently replicated. Later subscriber sections on dedicated GPU configuration and speculative decoding were not inspected.",
+      "url": "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers",
+      "authors": "Gergely Orosz; Ivan Klaric",
+      "year": "2026-11-17",
+      "kind": "practitioner_article",
+      "collection": "P",
+      "category": null,
+      "topics": [
+        "K:Inference serving and runtime efficiency",
+        "K:Economic costs and return",
+        "K:Evaluation methodology and baselines",
+        "K:Architecture and modularity",
+        "K:Operational diagnosis and recovery"
+      ],
+      "streams": [
+        "T:Engineering structure",
+        "T:Economics",
+        "T:Verification & review"
+      ],
+      "mapped": [
+        "C:C05",
+        "C:C07",
+        "C:C12"
+      ],
+      "actual": [],
+      "printed": false,
+      "volumes": [],
+      "attributes": {
+        "canonical_url": "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers",
+        "publication_date": "2026-11-17",
+        "publication_timestamp": "2026-11-17T16:11:23.724Z",
+        "updated_date": "2026-11-17",
+        "publisher_updated_at": "2026-11-17T16:37:00.133Z",
+        "updated_date_is_metadata_only": true,
+        "updated_date_basis": "Publisher modification metadata; no substantive revision is inferred from its timestamp.",
+        "publisher_post_id": "225360725",
+        "publisher_type": "newsletter",
+        "source_section": "Deepdives",
+        "source_platform": "newsletter",
+        "source_scope_basis": "Official post metadata: type=newsletter, section_id=132248 (Deepdives).",
+        "page_byline_authors": [
+          "Gergely Orosz",
+          "Ivan Klaric"
+        ],
+        "evidence_class": "Industry/practitioner publication — reported technical interviews",
+        "reviewed_evidence_class": "Industry/practitioner publication — reported technical interviews",
+        "access_status": "paid_preview",
+        "source_access": "restricted_preview",
+        "review_status": "PUBLIC_PREVIEW_REVIEWED",
+        "review_date": "2026-12-01",
+        "verification_scope": "Official page metadata and public RSS: overview, sections 1–3 and section 4 through the opening caching discussion; remaining paid text not read.",
+        "source_review_scope": "Official page metadata and public RSS: overview, sections 1–3 and section 4 through the opening caching discussion; remaining paid text not read.",
+        "source_evidence_urls": [
+          "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers",
+          "https://newsletter.pragmaticengineer.com/feed"
+        ],
+        "source_body_in_release": false,
+        "primary_research": false,
+        "original_data_replicated": false,
+        "new_manuscript_citation": false,
+        "mapping_status": "Independent editorial reading suggestions, not literal citations or empirical validation.",
+        "manuscript_citation_status": "COMPANION_READING_ABSENT_FROM_CURRENT_BOOK",
+        "discovery_category": "new_publication",
+        "discovery_url": "https://newsletter.pragmaticengineer.com/feed",
+        "full_manuscript_audited": "NO: subscriber-only remainder not accessed",
+        "authors_json": [
+          "Gergely Orosz",
+          "Ivan Klaric"
+        ],
+        "lead_author": "Gergely Orosz",
+        "credited_contributors": [
+          {
+            "name": "Richard Gong",
+            "role": "interview contributor; Inference Lead, Modal"
+          },
+          {
+            "name": "Dmytro Dzhulgakov",
+            "role": "interview contributor; cofounder and CTO, Fireworks AI"
+          },
+          {
+            "name": "Philip Kiely",
+            "role": "interview contributor; Special Projects, Baseten"
+          }
+        ],
+        "relevance": "SE_FOR_AI",
+        "non_mappings": [
+          {
+            "target": "K:Agent context and persistent memory",
+            "reason": "KV/prompt caching is runtime reuse; it does not establish a persistent semantic memory mechanism."
+          },
+          {
+            "target": "PAT:065",
+            "reason": "Provider/model selection is not the failure-diagnosed regeneration workflow defined by this practice."
+          }
+        ],
+        "evidence_review": {
+          "reviewed_on": "2026-12-01",
+          "review_date": "2026-12-01",
+          "access": "restricted_preview",
+          "access_state": "restricted_preview",
+          "scope": "Official page metadata and public RSS: overview, sections 1–3 and section 4 through the opening caching discussion; remaining paid text not read.",
+          "url": "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers",
+          "primary_url": "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers",
+          "inspection_depth": "public_preview",
+          "empirical_replication": false
+        },
+        "publication_status": "Practitioner article, not peer-reviewed",
+        "provenance": "Official publisher archive/feed and inspected public text; December 2026 incremental review.",
+        "node_class": "CURATED_PRACTITIONER_NOT_PEER_REVIEWED_RESEARCH",
+        "label": "Inference engineering for software engineers",
+        "contribution": "Interviews with Modal, Fireworks AI and Baseten explain choosing models, providers and deployment modes using task evaluations, cost and latency requirements. The preview distinguishes client-perceived delay from model-serving time and introduces cache behavior and shared-capacity tradeoffs.",
+        "limitation": "Vendor-informed practitioner guidance. Product claims, prices and benchmarks were not independently replicated. Later subscriber sections on dedicated GPU configuration and speculative decoding were not inspected.",
+        "source": "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers",
+        "authors": "Gergely Orosz; Ivan Klaric",
+        "year": "2026-11-17",
+        "summary": "Interviews with Modal, Fireworks AI and Baseten explain choosing models, providers and deployment modes using task evaluations, cost and latency requirements. The preview distinguishes client-perceived delay from model-serving time and introduces cache behavior and shared-capacity tradeoffs.",
+        "atlas_added_release": "13.7",
+        "atlas_added_date": "2026-12-01",
+        "ndse2_actual_chapters_json": "[]",
+        "ndse2_in_bibliography": false
+      }
+    },
+    {
+      "id": "P130",
+      "label": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)",
+      "summary": "A curated essay selection presents accounts by Anton Zaides, David Veszelovszki and Jacob Bartlett about review, solo development and engineering judgment. Zaides describes how removing review weakened shared understanding; Bartlett describes parallel work in separate checkouts. The excerpts contrast generated output with product decisions and the human work needed to coordinate parallel agents.",
+      "limitation": "Contest-selected self-reports, not a representative sample or causal productivity study. Lines of code and personal before/after ratios are not quality-adjusted gains. Linked original essays and charts were not independently audited.",
+      "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
+      "authors": "Gergely Orosz, Jessica Salmon and Ivan Klaric (editors); Anton Zaides, David Veszelovszki and Jacob Bartlett (winning essay excerpts)",
+      "year": "2026-11-24",
+      "kind": "practitioner_article",
+      "collection": "P",
+      "category": null,
+      "topics": [
+        "K:Output versus shipped value",
+        "K:Review capacity and maintainers",
+        "K:Ownership and knowledge transfer",
+        "K:Human cognitive load",
+        "K:Human-agent collaboration",
+        "K:Developer workflow and adoption"
+      ],
+      "streams": [
+        "T:Productivity",
+        "T:Engineering structure",
+        "T:Verification & review",
+        "T:System knowledge & memory"
+      ],
+      "mapped": [
+        "C:C02",
+        "C:C08",
+        "C:C09",
+        "C:C11"
+      ],
+      "actual": [],
+      "printed": false,
+      "volumes": [],
+      "attributes": {
+        "canonical_url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
+        "publication_date": "2026-11-24",
+        "publication_timestamp": "2026-11-24T19:16:38.303Z",
+        "updated_date": "2026-11-24",
+        "publisher_updated_at": "2026-11-24T22:08:36.568Z",
+        "updated_date_is_metadata_only": true,
+        "updated_date_basis": "Publisher modification metadata; no substantive revision is inferred from its timestamp.",
+        "publisher_post_id": "226374821",
+        "publisher_type": "newsletter",
+        "source_section": "Deepdives",
+        "source_platform": "newsletter",
+        "source_scope_basis": "Official post metadata: type=newsletter, section_id=132248 (Deepdives).",
+        "page_byline_authors": [
+          "Gergely Orosz",
+          "Jessica Salmon",
+          "Ivan Klaric"
+        ],
+        "evidence_class": "Self-report / commercial evidence — curated practitioner essays",
+        "reviewed_evidence_class": "Self-report / commercial evidence — curated practitioner essays",
+        "access_status": "public_text",
+        "source_access": "full_public",
+        "review_status": "PUBLIC_ARTICLE_TEXT_REVIEWED",
+        "review_date": "2026-12-01",
+        "verification_scope": "Public article, editorial framing and winner excerpts reviewed; other essays retained as outbound references, not separately validated research records.",
+        "source_review_scope": "Public article, editorial framing and winner excerpts reviewed; other essays retained as outbound references, not separately validated research records.",
+        "source_evidence_urls": [
+          "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
+          "https://newsletter.pragmaticengineer.com/feed"
+        ],
+        "source_body_in_release": false,
+        "primary_research": false,
+        "original_data_replicated": false,
+        "new_manuscript_citation": false,
+        "mapping_status": "Independent editorial reading suggestions, not literal citations or empirical validation.",
+        "manuscript_citation_status": "COMPANION_READING_ABSENT_FROM_CURRENT_BOOK",
+        "discovery_category": "new_publication",
+        "discovery_url": "https://newsletter.pragmaticengineer.com/feed",
+        "full_manuscript_audited": "Public article read; linked originals and underlying data not audited",
+        "authors_json": [
+          "Gergely Orosz",
+          "Jessica Salmon",
+          "Ivan Klaric",
+          "Anton Zaides",
+          "David Veszelovszki",
+          "Jacob Bartlett"
+        ],
+        "lead_author": "Gergely Orosz",
+        "credited_contributors": [
+          {
+            "name": "Anton Zaides",
+            "role": "winning essay author; Engineering Manager, HoneyBook"
+          },
+          {
+            "name": "David Veszelovszki",
+            "role": "winning essay author; creator of Cmdr"
+          },
+          {
+            "name": "Jacob Bartlett",
+            "role": "winning essay author; Granola engineer"
+          }
+        ],
+        "relevance": "AI_FOR_SE",
+        "inspection_note": "One anthology record; linked essays are not counted as forty additional independent studies.",
+        "evidence_review": {
+          "reviewed_on": "2026-12-01",
+          "review_date": "2026-12-01",
+          "access": "full_public",
+          "access_state": "full_public",
+          "scope": "Public article, editorial framing and winner excerpts reviewed; other essays retained as outbound references, not separately validated research records.",
+          "url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
+          "primary_url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
+          "inspection_depth": "public_article",
+          "empirical_replication": false
+        },
+        "publication_status": "Practitioner article, not peer-reviewed",
+        "provenance": "Official publisher archive/feed and inspected public text; December 2026 incremental review.",
+        "node_class": "CURATED_PRACTITIONER_NOT_PEER_REVIEWED_RESEARCH",
+        "label": "The Pragmatic Engineer Essay Challenge: Category Winners (Part 1)",
+        "contribution": "A curated essay selection presents accounts by Anton Zaides, David Veszelovszki and Jacob Bartlett about review, solo development and engineering judgment. Zaides describes how removing review weakened shared understanding; Bartlett describes parallel work in separate checkouts. The excerpts contrast generated output with product decisions and the human work needed to coordinate parallel agents.",
+        "limitation": "Contest-selected self-reports, not a representative sample or causal productivity study. Lines of code and personal before/after ratios are not quality-adjusted gains. Linked original essays and charts were not independently audited.",
+        "source": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
+        "authors": "Gergely Orosz, Jessica Salmon and Ivan Klaric (editors); Anton Zaides, David Veszelovszki and Jacob Bartlett (winning essay excerpts)",
+        "year": "2026-11-24",
+        "summary": "A curated essay selection presents accounts by Anton Zaides, David Veszelovszki and Jacob Bartlett about review, solo development and engineering judgment. Zaides describes how removing review weakened shared understanding; Bartlett describes parallel work in separate checkouts. The excerpts contrast generated output with product decisions and the human work needed to coordinate parallel agents.",
+        "atlas_added_release": "13.7",
+        "atlas_added_date": "2026-12-01",
+        "ndse2_actual_chapters_json": "[]",
+        "ndse2_in_bibliography": false
+      }
+    },
+    {
+      "id": "P131",
+      "label": "Inside Ramp's AI Transformation",
+      "summary": "A Ramp visit reports an in-house router and managed agent harness. The preview describes layered regression checks that constrain progression, separate authoring and review agents, adversarial testing, risk-based review routing and retained human release accountability. Router telemetry tracks model/provider use and cost. The overview contrasts higher code activity with unchanged product-release counts.",
+      "limitation": "One company’s reported practices, with selected employee interviews and no independent outcome replication. The preview supports workflow comparisons, not general effectiveness claims; decisions 4–7 and later outcome discussion were not read in full.",
+      "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+      "authors": "Gergely Orosz; Jessica Salmon; Ivan Klaric",
+      "year": "2026-12-01",
+      "kind": "practitioner_article",
+      "collection": "P",
+      "category": null,
+      "topics": [
+        "K:Inference serving and runtime efficiency",
+        "K:Independent verification and oracles",
+        "K:Review capacity and maintainers",
+        "K:Ownership and knowledge transfer",
+        "K:Output versus shipped value",
+        "K:Economic costs and return",
+        "K:Architecture and modularity",
+        "K:Operational diagnosis and recovery"
+      ],
+      "streams": [
+        "T:Engineering structure",
+        "T:Verification & review",
+        "T:Productivity",
+        "T:Economics",
+        "T:System knowledge & memory"
+      ],
+      "mapped": [
+        "C:C07",
+        "C:C08",
+        "C:C09",
+        "C:C11",
+        "C:C12"
+      ],
+      "actual": [],
+      "printed": false,
+      "volumes": [],
+      "attributes": {
+        "canonical_url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+        "publication_date": "2026-12-01",
+        "publication_timestamp": "2026-12-01T16:17:11.730Z",
+        "updated_date": "2026-12-01",
+        "publisher_updated_at": "2026-12-01T16:21:55.346Z",
+        "updated_date_is_metadata_only": true,
+        "updated_date_basis": "Publisher modification metadata; no substantive revision is inferred from its timestamp.",
+        "publisher_post_id": "227377180",
+        "publisher_type": "newsletter",
+        "source_section": "Deepdives",
+        "source_platform": "newsletter",
+        "source_scope_basis": "Official post metadata: type=newsletter, section_id=132248 (Deepdives).",
+        "page_byline_authors": [
+          "Gergely Orosz",
+          "Jessica Salmon",
+          "Ivan Klaric"
+        ],
+        "evidence_class": "Industry/practitioner publication — company case study",
+        "reviewed_evidence_class": "Industry/practitioner publication — company case study",
+        "access_status": "paid_preview",
+        "source_access": "restricted_preview",
+        "review_status": "PUBLIC_PREVIEW_REVIEWED",
+        "review_date": "2026-12-01",
+        "verification_scope": "Official metadata and public RSS: overview, decisions 1–3 and opening of decision 4. Later decisions and outcomes used only at explicitly visible overview depth.",
+        "source_review_scope": "Official metadata and public RSS: overview, decisions 1–3 and opening of decision 4. Later decisions and outcomes used only at explicitly visible overview depth.",
+        "source_evidence_urls": [
+          "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+          "https://newsletter.pragmaticengineer.com/feed"
+        ],
+        "source_body_in_release": false,
+        "primary_research": false,
+        "original_data_replicated": false,
+        "new_manuscript_citation": false,
+        "mapping_status": "Independent editorial reading suggestions, not literal citations or empirical validation.",
+        "manuscript_citation_status": "COMPANION_READING_ABSENT_FROM_CURRENT_BOOK",
+        "discovery_category": "new_publication",
+        "discovery_url": "https://newsletter.pragmaticengineer.com/feed",
+        "full_manuscript_audited": "NO: subscriber-only remainder not accessed",
+        "authors_json": [
+          "Gergely Orosz",
+          "Jessica Salmon",
+          "Ivan Klaric"
+        ],
+        "lead_author": "Gergely Orosz",
+        "credited_contributors": [
+          {
+            "name": "Rahul Sengottuvelu",
+            "role": "Ramp CTO; interview contributor"
+          },
+          {
+            "name": "Veeral Patel",
+            "role": "Ramp Head of Applied AI; interview contributor"
+          },
+          {
+            "name": "Olivier Beaulieu",
+            "role": "Ramp Director of Engineering; contributor"
+          },
+          {
+            "name": "Dylan Garcia",
+            "role": "Ramp Senior Staff engineer on Inspect; interview contributor"
+          },
+          {
+            "name": "Brian Schroeder",
+            "role": "Ramp platform engineer; interview contributor"
+          },
+          {
+            "name": "Pranjal Vachaspati",
+            "role": "Ramp platform engineer; interview contributor"
+          },
+          {
+            "name": "Ben Levick",
+            "role": "Ramp Head of Product and Customer Operations; contributor"
+          },
+          {
+            "name": "Jennifer John",
+            "role": "Ramp AI Operations Lead; contributor"
+          },
+          {
+            "name": "Matt Shalhoub",
+            "role": "Ramp Chief of Staff; contributor"
+          }
+        ],
+        "relevance": "AI_FOR_SE;SE_FOR_AI",
+        "inspection_note": "Published today at 16:17:11 UTC (17:17 Europe/Rome), before retrieval. The web-search renderer failed, but the canonical page, JSON-LD, public RSS and sitemap were retrieved directly from the publisher.",
+        "evidence_review": {
+          "reviewed_on": "2026-12-01",
+          "review_date": "2026-12-01",
+          "access": "restricted_preview",
+          "access_state": "restricted_preview",
+          "scope": "Official metadata and public RSS: overview, decisions 1–3 and opening of decision 4. Later decisions and outcomes used only at explicitly visible overview depth.",
+          "url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+          "primary_url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+          "inspection_depth": "public_preview",
+          "empirical_replication": false
+        },
+        "publication_status": "Practitioner article, not peer-reviewed",
+        "provenance": "Official publisher archive/feed and inspected public text; December 2026 incremental review.",
+        "node_class": "CURATED_PRACTITIONER_NOT_PEER_REVIEWED_RESEARCH",
+        "label": "Inside Ramp's AI Transformation",
+        "contribution": "A Ramp visit reports an in-house router and managed agent harness. The preview describes layered regression checks that constrain progression, separate authoring and review agents, adversarial testing, risk-based review routing and retained human release accountability. Router telemetry tracks model/provider use and cost. The overview contrasts higher code activity with unchanged product-release counts.",
+        "limitation": "One company’s reported practices, with selected employee interviews and no independent outcome replication. The preview supports workflow comparisons, not general effectiveness claims; decisions 4–7 and later outcome discussion were not read in full.",
+        "source": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+        "authors": "Gergely Orosz; Jessica Salmon; Ivan Klaric",
+        "year": "2026-12-01",
+        "summary": "A Ramp visit reports an in-house router and managed agent harness. The preview describes layered regression checks that constrain progression, separate authoring and review agents, adversarial testing, risk-based review routing and retained human release accountability. Router telemetry tracks model/provider use and cost. The overview contrasts higher code activity with unchanged product-release counts.",
+        "atlas_added_release": "13.7",
+        "atlas_added_date": "2026-12-01",
+        "ndse2_actual_chapters_json": "[]",
+        "ndse2_in_bibliography": false
+      }
+    }
+  ],
+  "editorial_relationships": [
+    {
+      "source": "W230",
+      "target": "P125",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.13396v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Compares an observational research design with workplace reporting about AI spend and throughput; neither establishes generic causal ROI.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W236",
+      "target": "P118",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.18939v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Adds research context to reporting on changing review strategies, with different evidence types.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W237",
+      "target": "P124",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.04466v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Relates resilient-agent reporting to trace-based inspection and recovery.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W242",
+      "target": "P104",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://heclift.github.io/website/files/papers/LIFT_WP_2026-02.pdf",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Connects empirical labor-flow context to reporting about software-engineering hiring markets.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W244",
+      "target": "P125",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://www.dallasfed.org/research/economics/2026/0707",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Contrasts aggregate productivity context with workplace cost/throughput reporting.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W245",
+      "target": "P006",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://doi.org/10.1145/3815122",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Connects debugging practice with explicit causal diagnosis, without equating a conceptual proposal with a tested debugger.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W248",
+      "target": "P066",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2610.13647v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Places architecture-document generation beside practitioner reasoning about good architecture.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "P128",
+      "target": "NDSE2:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Connect behavioral obligations with explicit invariants.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P128",
+      "target": "NDSE2:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare design constraints with downstream quality checks.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P128",
+      "target": "NDSE2:C06",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Use the overview as qualified supply-chain reading.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P128",
+      "target": "NDSE2:C07",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Examine checker expectations and workload coverage.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P128",
+      "target": "PACKT:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Inform the verification harness of a bounded local loop.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P128",
+      "target": "ESA:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Turn desired behavior into an inspectable acceptance condition.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P128",
+      "target": "ESA:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare test examples, properties and independently checked outcomes.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P128",
+      "target": "O051",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Compare executable verification guidance with invariant-led expert advice.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P128",
+      "target": "F016",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Compare application dependencies with the broader agent toolchain attack surface.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P128",
+      "target": "W043",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Distinguish generated nonexistent packages from compromise of existing dependencies.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "NDSE2:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare runtime architecture and provider dependencies.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "NDSE2:C07",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Discuss task-specific evaluations for a changed execution route.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "NDSE2:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Separate serving expense from complete engineering return.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "PACKT:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Supply runtime-cost context for loop economics.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "PACKT:C06",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare candidate routes against observed constraints.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "ESA:C04",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Locate provider and runtime boundaries.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "ESA:C11",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Distinguish measured client latency from server execution time.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Account for infrastructure in the cost of accepted work.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "P094",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Follow the earlier inference introduction with deployment-selection questions.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "P124",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Compare serving choices with provider-failure and recovery concerns.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "P075",
+      "relation": "SOURCE_RECOMMENDS_READING",
+      "family": "reading",
+      "attributes": {
+        "basis": "explicit article-body hyperlink",
+        "not_independent_validation": true,
+        "hyperlink_evidence": {
+          "source_url": "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers",
+          "inspected_on": "2026-12-01",
+          "inspection_scope": "Public publisher RSS article content, checked against canonical metadata",
+          "href": "https://newsletter.pragmaticengineer.com/p/evals",
+          "locator": "Public section 2, selecting a model for representative traffic"
+        },
+        "relation": "SOURCE_RECOMMENDS_READING",
+        "rationale": "The public body links to the existing evaluation guide.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "P115",
+      "relation": "SOURCE_REUSES_REPORTED_CASE",
+      "family": "dependency",
+      "attributes": {
+        "basis": "explicit article-body hyperlink to the Ramp/Inspect report",
+        "not_independent_validation": true,
+        "dependency_scope": "Reuses the earlier Ramp router example; no shared empirical dataset is asserted for the rest of the inference article.",
+        "hyperlink_evidence": {
+          "source_url": "https://newsletter.pragmaticengineer.com/p/inference-engineering-for-software-engineers",
+          "inspected_on": "2026-12-01",
+          "inspection_scope": "Public publisher RSS article content, checked against canonical metadata",
+          "href": "https://newsletter.pragmaticengineer.com/p/why-ramp-built-inspect",
+          "locator": "Public section 1, provider reliability and fallback gateways"
+        },
+        "relation": "SOURCE_REUSES_REPORTED_CASE",
+        "rationale": "The public body reuses the earlier Ramp router account.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "O054",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Distinguish agent harness control from the model-serving layer.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "F028",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Contrast local deployment constraints with hosted inference choices.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "F030",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Compare code-context demand with serving-side cost controls.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "W012",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison; W012 refreshed by the Polimi review",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Compare operational telemetry with provider guidance; measurement populations and evidence designs differ.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "W095",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Place inference expense within the broader verification-and-delivery cost boundary.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "NDSE2:C02",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare activity counts with accepted outcomes.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "NDSE2:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Discuss review omissions and understanding.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "NDSE2:C09",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Examine ownership when generation is delegated.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "NDSE2:C11",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare solo and organizational coordination constraints.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "PACKT:C02",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Connect individual loops to team responsibility.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "PACKT:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Question unadjusted productivity ratios.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "ESA:C09",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Keep accountable review and release visible.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Use reported experience to formulate, not conclude, an adoption evaluation.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "P127",
+      "relation": "SOURCE_SHARED_REPORTING",
+      "family": "dependency",
+      "attributes": {
+        "basis": "explicit article-body hyperlink and shared editorial selection process",
+        "not_independent_validation": true,
+        "dependency_scope": "Shared essay contest and editorial selection only; different essay authors. No participant-level or dataset overlap is asserted.",
+        "hyperlink_evidence": {
+          "source_url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
+          "inspected_on": "2026-12-01",
+          "inspection_scope": "Public publisher RSS article content, checked against canonical metadata",
+          "href": "https://newsletter.pragmaticengineer.com/p/how-software-engineering-is-changing",
+          "locator": "Public introduction identifying the previously published grand-prize winner"
+        },
+        "relation": "SOURCE_SHARED_REPORTING",
+        "rationale": "Same contest; the introduction points to its previously indexed grand-prize winner.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "P080",
+      "relation": "SOURCE_EXTENDS_DISCUSSION",
+      "family": "dependency",
+      "attributes": {
+        "basis": "explicit article-body hyperlink",
+        "not_independent_validation": true,
+        "dependency_scope": "An explicitly linked continuation of an earlier editorial question; not reuse of an empirical result.",
+        "hyperlink_evidence": {
+          "source_url": "https://newsletter.pragmaticengineer.com/p/the-pragmatic-engineer-essay-challenge",
+          "inspected_on": "2026-12-01",
+          "inspection_scope": "Public publisher RSS article content, checked against canonical metadata",
+          "href": "https://newsletter.pragmaticengineer.com/p/when-ai-writes-almost-all-code-what",
+          "locator": "Public section 1 opening, revisiting the earlier engineering question"
+        },
+        "relation": "SOURCE_EXTENDS_DISCUSSION",
+        "rationale": "The introduction explicitly revisits the earlier almost-all-code question.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "P118",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Compare review changes with earlier reported review responses.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "O052",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Compare parallel work with the human capacity to integrate it.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "F027",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Relate the accounts to human responsibility around agent loops.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "W117",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Compare experience reports with a proposed cognitive-offloading mechanism, without empirical equivalence.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "W021",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Compare activity growth and downstream burden across different observational sources.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "NDSE2:C07",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare layered testing with oracle independence.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "NDSE2:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Examine automated review and retained human accountability.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "NDSE2:C09",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Discuss stewardship without reading every generated line.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "NDSE2:C11",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare company workflow roles and coordination.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "NDSE2:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Separate runtime savings from delivered outcomes.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "PACKT:C02",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Locate organizational responsibilities around multiple loops.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "PACKT:C03",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare execution expense with complete workflow economics.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "PACKT:C05",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare harness components and acceptance controls.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "ESA:C08",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Question independence of multiple checking layers.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "ESA:C09",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Keep the release decision attributable.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "ESA:C11",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Compare post-deployment observations with repair proposals.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "ESA:C12",
+      "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+      "family": "reading",
+      "attributes": {
+        "relation": "SOURCE_RECOMMENDED_FOR_CHAPTER",
+        "rationale": "Evaluate the organization-specific adoption boundary.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "P115",
+      "relation": "SOURCE_UPDATES_REPORTING",
+      "family": "dependency",
+      "attributes": {
+        "basis": "explicit body link to the earlier Ramp/Inspect article",
+        "not_independent_validation": true,
+        "dependency_scope": "Follow-up reporting on the same company and platform; new reporting is not an independent replication of the earlier case.",
+        "hyperlink_evidence": {
+          "source_url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+          "inspected_on": "2026-12-01",
+          "inspection_scope": "Public publisher RSS article content, checked against canonical metadata",
+          "href": "https://newsletter.pragmaticengineer.com/p/why-ramp-built-inspect",
+          "locator": "Public introduction, explicitly recalling the August Ramp/Inspect report"
+        },
+        "relation": "SOURCE_UPDATES_REPORTING",
+        "rationale": "Revisits Ramp and Inspect; overlapping company evidence must not be double counted.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "P129",
+      "relation": "SOURCE_RECOMMENDS_READING",
+      "family": "reading",
+      "attributes": {
+        "basis": "explicit article-body hyperlink via post id 225360725",
+        "not_independent_validation": true,
+        "hyperlink_evidence": {
+          "source_url": "https://newsletter.pragmaticengineer.com/p/inside-ramps-ai-transformation",
+          "inspected_on": "2026-12-01",
+          "inspection_scope": "Public publisher RSS article content, checked against canonical metadata",
+          "href": "https://newsletter.pragmaticengineer.com/i/225360725/caching-issues-cost-and-latency",
+          "locator": "Public decision 1, Laminar observability and cache-hit metrics"
+        },
+        "relation": "SOURCE_RECOMMENDS_READING",
+        "rationale": "The harness discussion explicitly links to the inference article’s caching section.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "P128",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Distinguish correctness built into design from treating late release gates as sufficient.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "O008",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Compare reported factory roles with the conceptual light/dark taxonomy.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "F027",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Compare organizational loops and retained human responsibility.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "W208",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Contrast one factory account with benchmark limits of unattended code review.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "W230",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison; W230 independently scoped by the Polimi review",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Compare spending inputs and activity proxies with accepted outcomes; neither source establishes causal ROI.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "P125",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Connect company-specific spending visibility with the earlier cross-company ROI question.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "W049",
+      "target": "P128",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Package identity checks complement the discussion of supply-chain ownership and correctness; reducing invented-package references does not establish dependency safety.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
       }
     }
   ],
@@ -13627,6 +15336,329 @@
       "edge_id": "practice_fb4b974ef9ded41f1196ae68",
       "reviewed_on": "2026-11-07",
       "provenance": "Reviewed source-to-practice classification from the frozen Atlas annotations or exact historical occurrence route, 2026-11-07"
+    },
+    {
+      "source": "P128",
+      "practice": "PAT:043",
+      "collection": "P",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": true,
+      "rationale": "Use invariants to make intended behavior inspectable before implementation.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "explicit invariants"
+      },
+      "edge_id": "dec2026_380af223cd21_00386",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/december_review.json"
+    },
+    {
+      "source": "P128",
+      "practice": "PAT:044",
+      "collection": "P",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "Compare example tests with properties; test order alone does not establish a sound oracle.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "contrasts example-based tests with properties and compiler-enforced constraints"
+      },
+      "edge_id": "dec2026_380af223cd21_00387",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/december_review.json"
+    },
+    {
+      "source": "P128",
+      "practice": "PAT:014",
+      "collection": "P",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "Fault workloads inform harness design; deterministic reproduction is an additional requirement.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "fault-injected workloads with separate validation"
+      },
+      "edge_id": "dec2026_380af223cd21_00388",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/december_review.json"
+    },
+    {
+      "source": "P128",
+      "practice": "PAT:079",
+      "collection": "P",
+      "relation": "CAUTIONS_PRACTICE",
+      "relation_label": "Cautions about practice",
+      "primary": false,
+      "rationale": "The public overview cautions that dependency-trust checks are incomplete.",
+      "scope": "boundary",
+      "basis": {
+        "field": "summary",
+        "excerpt": "the overview also flags dependency-trust problems"
+      },
+      "edge_id": "dec2026_380af223cd21_00389",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/december_review.json"
+    },
+    {
+      "source": "P129",
+      "practice": "PAT:060",
+      "collection": "P",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": true,
+      "rationale": "Include infrastructure and evaluation costs in route selection.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "choosing models, providers and deployment modes using task evaluations, cost and latency requirements"
+      },
+      "edge_id": "dec2026_380af223cd21_00412",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/december_review.json"
+    },
+    {
+      "source": "P129",
+      "practice": "PAT:033",
+      "collection": "P",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "Use observed latency and resource consumption to price an execution route.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "task evaluations, cost and latency requirements"
+      },
+      "edge_id": "dec2026_380af223cd21_00413",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/december_review.json"
+    },
+    {
+      "source": "P129",
+      "practice": "PAT:059",
+      "collection": "P",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "Measure task-specific quality alongside operational metrics.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "using task evaluations, cost and latency requirements"
+      },
+      "edge_id": "dec2026_380af223cd21_00414",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/december_review.json"
+    },
+    {
+      "source": "P130",
+      "practice": "PAT:059",
+      "collection": "P",
+      "relation": "CAUTIONS_PRACTICE",
+      "relation_label": "Cautions about practice",
+      "primary": false,
+      "rationale": "Activity ratios need explicit denominators and outcome checks.",
+      "scope": "boundary",
+      "basis": {
+        "field": "limitation",
+        "excerpt": "Lines of code and personal before/after ratios are not quality-adjusted gains."
+      },
+      "edge_id": "dec2026_380af223cd21_00446",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/december_review.json"
+    },
+    {
+      "source": "P130",
+      "practice": "PAT:052",
+      "collection": "P",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": true,
+      "rationale": "Compare review allocation with maintained shared understanding.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "Zaides describes how removing review weakened shared understanding"
+      },
+      "edge_id": "dec2026_380af223cd21_00447",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/december_review.json"
+    },
+    {
+      "source": "P130",
+      "practice": "PAT:048",
+      "collection": "P",
+      "relation": "CAUTIONS_PRACTICE",
+      "relation_label": "Cautions about practice",
+      "primary": false,
+      "rationale": "Delegated generation can leave understanding unexamined.",
+      "scope": "boundary",
+      "basis": {
+        "field": "summary",
+        "excerpt": "removing review weakened shared understanding"
+      },
+      "edge_id": "dec2026_380af223cd21_00448",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/december_review.json"
+    },
+    {
+      "source": "P130",
+      "practice": "PAT:031",
+      "collection": "P",
+      "relation": "ILLUSTRATES_PRACTICE",
+      "relation_label": "Illustrates practice",
+      "primary": false,
+      "rationale": "Bartlett describes separate checkouts; isolation alone does not prove safe integration.",
+      "scope": "reported_application",
+      "basis": {
+        "field": "summary",
+        "excerpt": "Bartlett describes parallel work in separate checkouts."
+      },
+      "edge_id": "dec2026_380af223cd21_00449",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/december_review.json"
+    },
+    {
+      "source": "P130",
+      "practice": "PAT:056",
+      "collection": "P",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "Evaluate coordination and review capacity before increasing concurrency.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "the human work needed to coordinate parallel agents"
+      },
+      "edge_id": "dec2026_380af223cd21_00450",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/december_review.json"
+    },
+    {
+      "source": "P131",
+      "practice": "PAT:009",
+      "collection": "P",
+      "relation": "ILLUSTRATES_PRACTICE",
+      "relation_label": "Illustrates practice",
+      "primary": false,
+      "rationale": "Checks constrain progression; the report does not verify every permission boundary.",
+      "scope": "reported_application",
+      "basis": {
+        "field": "summary",
+        "excerpt": "layered regression checks that constrain progression"
+      },
+      "edge_id": "dec2026_380af223cd21_00488",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/december_review.json"
+    },
+    {
+      "source": "P131",
+      "practice": "PAT:015",
+      "collection": "P",
+      "relation": "ILLUSTRATES_PRACTICE",
+      "relation_label": "Illustrates practice",
+      "primary": false,
+      "rationale": "Layered regression checks illustrate one component of an acceptance strategy.",
+      "scope": "reported_application",
+      "basis": {
+        "field": "summary",
+        "excerpt": "layered regression checks"
+      },
+      "edge_id": "dec2026_380af223cd21_00489",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/december_review.json"
+    },
+    {
+      "source": "P131",
+      "practice": "PAT:027",
+      "collection": "P",
+      "relation": "ILLUSTRATES_PRACTICE",
+      "relation_label": "Illustrates practice",
+      "primary": true,
+      "rationale": "Separate author/reviewer roles illustrate role separation, not proof of independent oracles.",
+      "scope": "reported_application",
+      "basis": {
+        "field": "summary",
+        "excerpt": "separate authoring and review agents"
+      },
+      "edge_id": "dec2026_380af223cd21_00490",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/december_review.json"
+    },
+    {
+      "source": "P131",
+      "practice": "PAT:080",
+      "collection": "P",
+      "relation": "ILLUSTRATES_PRACTICE",
+      "relation_label": "Illustrates practice",
+      "primary": false,
+      "rationale": "Adversarial testing illustrates a checker role; independence remains an additional question.",
+      "scope": "reported_application",
+      "basis": {
+        "field": "summary",
+        "excerpt": "adversarial testing"
+      },
+      "edge_id": "dec2026_380af223cd21_00491",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/december_review.json"
+    },
+    {
+      "source": "P131",
+      "practice": "PAT:052",
+      "collection": "P",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "Risk-sensitive review routing informs allocation of human attention.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "risk-based review routing"
+      },
+      "edge_id": "dec2026_380af223cd21_00492",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/december_review.json"
+    },
+    {
+      "source": "P131",
+      "practice": "PAT:060",
+      "collection": "P",
+      "relation": "INFORMS_PRACTICE",
+      "relation_label": "Informs practice",
+      "primary": false,
+      "rationale": "Router telemetry informs runtime-cost accounting, not complete ROI.",
+      "scope": "thematic",
+      "basis": {
+        "field": "summary",
+        "excerpt": "Router telemetry tracks model/provider use and cost."
+      },
+      "edge_id": "dec2026_380af223cd21_00493",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/december_review.json"
+    },
+    {
+      "source": "P131",
+      "practice": "PAT:059",
+      "collection": "P",
+      "relation": "CAUTIONS_PRACTICE",
+      "relation_label": "Cautions about practice",
+      "primary": false,
+      "rationale": "The public overview distinguishes code activity from product-release throughput.",
+      "scope": "boundary",
+      "basis": {
+        "field": "summary",
+        "excerpt": "The overview contrasts higher code activity with unchanged product-release counts."
+      },
+      "edge_id": "dec2026_380af223cd21_00494",
+      "reviewed_on": "2026-12-01",
+      "provenance": "source/december_review.json"
     }
   ]
 }

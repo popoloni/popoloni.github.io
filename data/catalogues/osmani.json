@@ -1,8 +1,8 @@
 {
   "meta": {
     "source": "atlas_current.html",
-    "snapshot": "2026-11-23",
-    "site_version": "13.6",
+    "snapshot": "2026-12-01",
+    "site_version": "13.7.1",
     "count": 62,
     "note": "Materialized view of the current audited graph; complete node fields retained. Source inspection and publication status are recorded per item. The builder performs no new empirical validation."
   },
@@ -334,12 +334,27 @@
         "manuscript_citation_basis": "LaTeX \\osmanicite parsed within containing \\section, Oct 10 edition integrity review",
         "ndse2_actual_chapters_json": "[\"C:C09\"]",
         "ndse2_in_bibliography": true,
-        "ndse2_citation_basis": "Final 13.7.1 active EN/ITA source tree; index links and nocite are not chapter citations"
+        "ndse2_citation_basis": "Final 13.7.1 active EN/ITA source tree; index links and nocite are not chapter citations",
+        "atlas_revision_history": [
+          {
+            "release": "13.7",
+            "date": "2026-12-01",
+            "reason": "The retained annotation explicitly calls agent configuration and memory perishable assets requiring periodic revalidation.",
+            "field": "topics",
+            "previous_present": true,
+            "previous": [
+              "K:Agent context and persistent memory",
+              "K:Dependencies and agent supply chain",
+              "K:Specifications and governance"
+            ]
+          }
+        ]
       },
       "topics": [
         "K:Agent context and persistent memory",
         "K:Dependencies and agent supply chain",
-        "K:Specifications and governance"
+        "K:Specifications and governance",
+        "K:Agent instructions and conformance"
       ],
       "volumes": [
         "V06"
@@ -983,7 +998,13 @@
         "manuscript_citation_basis": "LaTeX \\osmanicite parsed within containing \\section, Oct 10 edition integrity review",
         "ndse2_actual_chapters_json": "[\"C:C03\"]",
         "ndse2_in_bibliography": true,
-        "ndse2_citation_basis": "Final 13.7.1 active EN/ITA source tree; index links and nocite are not chapter citations"
+        "ndse2_citation_basis": "Final 13.7.1 active EN/ITA source tree; index links and nocite are not chapter citations",
+        "edition_review": {
+          "release": "13.7.1",
+          "reviewed_on": "2026-12-01",
+          "review_path": "source/edition_correction_review.json",
+          "scope": "Independent external source: remove only membership of the retired edition. Preserve all unrelated evidence, original authorship, NDSE2 citations and source versions."
+        }
       },
       "topics": [
         "K:Long-running agent execution",
@@ -991,8 +1012,7 @@
         "K:Economic costs and return"
       ],
       "volumes": [
-        "V06",
-        "V05-H"
+        "V06"
       ]
     },
     {
@@ -4365,7 +4385,8 @@
         "K:Agent context and persistent memory",
         "K:Specifications and governance",
         "K:Independent verification and oracles",
-        "K:Developer workflow and adoption"
+        "K:Developer workflow and adoption",
+        "K:Agent instructions and conformance"
       ],
       "volumes": [],
       "attributes": {
@@ -4416,7 +4437,22 @@
         "limitation": "Maintainer-authored project explanation and practice guidance, not independent evidence of effectiveness. Instruction files do not by themselves guarantee compliance, and product commands and interoperability claims are version-specific.",
         "source": "https://addyosmani.com/blog/agent-skills/",
         "atlas_added_release": "13.4",
-        "atlas_added_date": "2026-11-06"
+        "atlas_added_date": "2026-11-06",
+        "atlas_revision_history": [
+          {
+            "release": "13.7",
+            "date": "2026-12-01",
+            "reason": "The retained annotation describes reusable skill instructions, checkpoints and completion evidence while denying guaranteed compliance.",
+            "field": "topics",
+            "previous_present": true,
+            "previous": [
+              "K:Agent context and persistent memory",
+              "K:Specifications and governance",
+              "K:Independent verification and oracles",
+              "K:Developer workflow and adoption"
+            ]
+          }
+        ]
       }
     },
     {
@@ -4980,6 +5016,513 @@
         "source": "https://addyosmani.com/blog/earning-judgment/",
         "atlas_added_release": "13.4",
         "atlas_added_date": "2026-11-06"
+      }
+    }
+  ],
+  "editorial_relationships": [
+    {
+      "source": "W230",
+      "target": "O029",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.13396v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Connects outcome-oriented productivity guidance to the limits of an input metric.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W231",
+      "target": "O059",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.15310v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Relates missing rationale to intent debt without equating a concept with measured effects.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W232",
+      "target": "O051",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.09808v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Connects verification guidance to the distinction between an attributed patch and an independently checked security outcome.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W233",
+      "target": "O007",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.32676v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Offers research context for code-quality guidance without treating the guidance as an evaluated intervention.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W234",
+      "target": "O051",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://doi.org/10.1145/3812808",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Places agentic-verification guidance beside a formal acceptance design.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W235",
+      "target": "O024",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.30894v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Connects explanation use with retaining independent critical judgment.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W236",
+      "target": "O011",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.18939v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Compares practitioner guidance about the acceptance bottleneck with a mixed-method company study.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W237",
+      "target": "O013",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.04466v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Connects long-running-agent guidance to an evaluated supervision interface.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W238",
+      "target": "O057",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.14664v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Relates learning-preservation guidance to students’ observed use of assistants.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W239",
+      "target": "O003",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.24216v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Relates skill-preservation advice to measured short-task comprehension differences.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W240",
+      "target": "O059",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.21501v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Relates recorded intent to whether a person actually understands and endorses it.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W241",
+      "target": "O041",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.21240v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Relates team-enablement guidance to heterogeneity in developer experience.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W243",
+      "target": "O025",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.26668v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Places orchestration guidance beside empirical accounts of collaboration.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W246",
+      "target": "O002",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.05457v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Connects brownfield-agent guidance with heterogeneous repository and runtime-context constraints.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W247",
+      "target": "O004",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2610.31306v2",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Compares agent-file auditing advice with an exploratory unresolved-reference measurement.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W247",
+      "target": "O059",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2610.31306v2",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Connects missing durable rationale with a proposal for decision and contract records.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W249",
+      "target": "O018",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.20195v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Places advice on writing agent specifications beside a bounded experiment on explicitness.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W250",
+      "target": "O054",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.03219v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Relates harness-engineering guidance to cross-task regression risks.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W251",
+      "target": "O004",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.29916v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Provides empirical context for agent-file audits while qualifying simple missing-path counts.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W252",
+      "target": "O055",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.29727v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Qualifies skill-workflow guidance with a study separating rule governance from effectiveness.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W253",
+      "target": "O055",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.02383v2",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Relates reusable skill design to the risk of losing specific developer intent.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W254",
+      "target": "O055",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.13709v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Tests a boundary relevant to checkpoint-bearing instruction workflows, not the effectiveness of Osmani’s project.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "W255",
+      "target": "O051",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "provenance": "source/december_review.json",
+        "reviewed_on": "2026-12-01",
+        "source_url": "https://arxiv.org/abs/2611.01181v1",
+        "not_a_manuscript_citation": true,
+        "literal_book_citation": false,
+        "empirical_validation": false,
+        "independent_replication": false,
+        "basis": "Current primary annotation and retained Atlas annotation of comparison target; target full text was not re-reviewed in this pass.",
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Relates independent-verification guidance to the gap between stated-task success and broader correctness.",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+      }
+    },
+    {
+      "source": "P128",
+      "target": "O051",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Compare executable verification guidance with invariant-led expert advice.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P129",
+      "target": "O054",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Distinguish agent harness control from the model-serving layer.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P130",
+      "target": "O052",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Compare parallel work with the human capacity to integrate it.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
+      }
+    },
+    {
+      "source": "P131",
+      "target": "O008",
+      "relation": "SOURCE_COMPARISON",
+      "family": "comparison",
+      "attributes": {
+        "basis": "editorial comparison with retained Atlas source record",
+        "not_independent_validation": true,
+        "relation": "SOURCE_COMPARISON",
+        "rationale": "Compare reported factory roles with the conceptual light/dark taxonomy.",
+        "reviewed_on": "2026-12-01",
+        "provenance": "source/december_review.json",
+        "review_digest": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc",
+        "literal_book_citation": false,
+        "empirical_validation": false
       }
     }
   ],

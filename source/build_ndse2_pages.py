@@ -54,7 +54,7 @@ def book_cover(path, link, book, *, caption=""):
 
 
 class BookCompanion:
-    def __init__(self, source: Path, *, required=False, metadata_link="source/ndse2_book.json", collection_path="catalogues/ndse2.html", publication=None):
+    def __init__(self, source: Path, *, required=False, metadata_link="source/ndse2_book.json", collection_path="catalogues/ndse2.html", publication=None, replacement_aliases=None):
         if required and not source.is_file():
             raise FileNotFoundError(f"NDSE2 chapter metadata is required: {source}")
         self.data = json.loads(source.read_text(encoding="utf-8")) if source.is_file() else {}
@@ -62,6 +62,7 @@ class BookCompanion:
         self.book.update(publication_fields(publication))
         self.metadata_link = metadata_link
         self.collection_path = collection_path
+        self.replacement_aliases = dict(replacement_aliases or {})
         self.volume_id = self.book.get("id", "V06")
         self.volume_path = f"catalogues/volumes/{self.volume_id.lower()}.html"
         self.chapters = sorted(self.data.get("chapters", []), key=lambda c: c["number"])
@@ -197,6 +198,13 @@ class BookCompanion:
             node = by_id.get(ident)
             if node:
                 source = link(path, record_file(node), f'<span class="mono">{esc(ident)}</span> · {esc(node["label"])}')
+            elif ident in self.replacement_aliases:
+                replacement = by_id.get(self.replacement_aliases[ident])
+                if replacement is None:
+                    raise ValueError('Withdrawn citation has no current replacement: ' + ident)
+                source = 'Reference to a withdrawn edition in the supplied manuscript; current reading: '
+                source += link(path, record_file(replacement), esc(replacement['label']))
+                source += '.<br><span class="micro">This replacement is editorial, not a literal Packt citation. The original citation locators are retained below.</span>'
             else:
                 title = entry.get('title') or first.get('bibkey') or 'Auxiliary reference'
                 href = valid_url(entry.get('url'))

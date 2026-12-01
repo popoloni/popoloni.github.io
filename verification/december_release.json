@@ -1,0 +1,1052 @@
+{
+  "status": "passed",
+  "release": "13.7",
+  "review_date": "2026-12-01",
+  "baseline_commit": "02ec3faa823ddc4091ac50384a6f1984c938c8b2",
+  "baseline_payload_sha256": "00f14d8955c01e90eb5487a720ab399465f4a2e3bbfce3d189b85340e854c5d3",
+  "result_payload_sha256": "c35d27f9c8456b0387cd31cd36feb01b7b025f15e8ae17a755b1387b0ca7198f",
+  "baseline_nodes": 2030,
+  "baseline_edges": 15271,
+  "nodes": 2062,
+  "edges": 15800,
+  "topics": 37,
+  "source_counts": {
+    "W": 255,
+    "O": 62,
+    "P": 131,
+    "B": 111,
+    "PAT": 84,
+    "F": 41,
+    "N": 13,
+    "R": 18
+  },
+  "added_node_ids": [
+    "K:Agent instructions and conformance",
+    "K:Inference serving and runtime efficiency",
+    "W230",
+    "W231",
+    "W232",
+    "W233",
+    "W234",
+    "W235",
+    "W236",
+    "W237",
+    "W238",
+    "W239",
+    "W240",
+    "W241",
+    "W242",
+    "W243",
+    "W244",
+    "W245",
+    "W246",
+    "W247",
+    "W248",
+    "W249",
+    "W250",
+    "W251",
+    "W252",
+    "W253",
+    "W254",
+    "W255",
+    "P128",
+    "P129",
+    "P130",
+    "P131"
+  ],
+  "changed_node_ids": [
+    "F025",
+    "ISSUE:V6:W118_NORMALIZATION",
+    "O004",
+    "O055",
+    "P094",
+    "W012",
+    "W016",
+    "W049",
+    "W105",
+    "W118",
+    "W151",
+    "W152",
+    "W196",
+    "W198",
+    "W228"
+  ],
+  "added_edge_count": 529,
+  "revalidated_practice_edge_ids": [
+    "practice_32d866a732dfa238c478a37e",
+    "practice_15d45b395068fa29af74414b",
+    "practice_2e0a9bdbe7233c348bbdd08d",
+    "practice_5a78c7e6bddcb6d222a2cf6d",
+    "practice_a952989d798ffb02cc47d338",
+    "practice_d04e3df3731e52e1ff5282d8",
+    "practice_04e40865d3e7e355a9ccfc10",
+    "practice_a6cbe822b7abf345d1db66c7",
+    "practice_416900f2bb1b4dfb981dd6a6",
+    "practice_849afb1f424d836d4b0372aa",
+    "practice_4a7cf3bd5b74d7ebcc97e742",
+    "practice_a75a2ae3a869b333f5969eaf",
+    "practice_4ea333b952c9b4cfbb270886",
+    "practice_70ada0130a23779949777be3",
+    "practice_cc58a8dad7a2089fdf37d106",
+    "practice_ac23bae551d1c250dea0770d",
+    "practice_9d665d3ee6f1c12156b81c25",
+    "practice_e63992d5566d9c7d4e51fcb4",
+    "practice_320b7c2dfc9e1066eadd52f9",
+    "practice_3c68de840d45fc3cdccafac0",
+    "practice_d9fa1c6f1ba7b423fb7d0880",
+    "practice_70fafe663b1593f5e5a31788",
+    "practice_e4a3e60f9b5ca93a2f17892a",
+    "practice_eddba8e41e18eee66011fabe",
+    "practice_812e40ee390984034a187dd3",
+    "practice_a13b5a9fd80421015d55e7cf",
+    "practice_6011597b986b28c4313f9ec6",
+    "practice_e0a5a830f4f40a8d8b656358",
+    "practice_dfb3d064bbf50ed5ad62b7e8",
+    "practice_fc74d8aa441e8a94cdd5ff66",
+    "practice_8704b63bbbf9ebd9351c9354",
+    "practice_92b36177f14f27a7389500af",
+    "practice_0e6e832a34685d785b08c96c",
+    "practice_194e8921ece8214496745790",
+    "practice_785ddb8ea029e2b44d90ad07",
+    "practice_61f079b82de5f9591f2f6f1a",
+    "practice_654a7df115db8d1723a560c3",
+    "practice_66d2710c50d25a3f7b2cabfe",
+    "practice_f9a15d56a4d381edf6d9a092",
+    "practice_88cbc3d0e0712444514915a4",
+    "practice_47bf1665cfcdb6a154c1ac3b",
+    "practice_a3a098b00f77cf5a3ccad56d",
+    "practice_118a11afb3ffcf8a13c0fc2b",
+    "practice_8bbe44bedc01c2087f7682e1",
+    "practice_214b71aff236e0657f37782f",
+    "practice_a6a30bf034cf5273b5e275fb",
+    "practice_b5f35961961a6c72c9121692"
+  ],
+  "historical_node_ids_preserved": true,
+  "historical_keyed_edge_identity_preserved": true,
+  "published_chapter_and_practice_records_unchanged": true,
+  "literal_book_citation_membership_unchanged": true,
+  "fowler_review_scope_unchanged": true,
+  "practice_coverage": {
+    "source_count": 613,
+    "reviewed_source_count": 613,
+    "mapped_source_count": 528,
+    "excluded_source_count": 85,
+    "eligible_source_count": 528,
+    "eligible_coverage_percent": 100,
+    "practice_count": 84,
+    "link_count": 761,
+    "source_counts": {
+      "W": 255,
+      "O": 62,
+      "P": 131,
+      "F": 41,
+      "B": 111,
+      "N": 13
+    },
+    "mapped_source_counts": {
+      "W": 227,
+      "O": 62,
+      "P": 96,
+      "F": 41,
+      "B": 89,
+      "N": 13
+    },
+    "excluded_source_counts": {
+      "W": 28,
+      "O": 0,
+      "P": 35,
+      "F": 0,
+      "B": 22,
+      "N": 0
+    },
+    "link_counts_by_source_collection": {
+      "B": 183,
+      "F": 56,
+      "N": 26,
+      "O": 76,
+      "P": 124,
+      "W": 296
+    },
+    "relation_counts": {
+      "CAUTIONS_PRACTICE": 175,
+      "DOCUMENTS_PRACTICE": 87,
+      "EVALUATES_PRACTICE": 24,
+      "ILLUSTRATES_PRACTICE": 64,
+      "INFORMS_PRACTICE": 411
+    },
+    "primary_count": 528,
+    "unclassified_sources": [
+      "B001",
+      "B002",
+      "B011",
+      "B012",
+      "B019",
+      "B021",
+      "B032",
+      "B033",
+      "B036",
+      "B037",
+      "B047",
+      "B048",
+      "B053",
+      "B069",
+      "B082",
+      "B083",
+      "B084",
+      "B101",
+      "B102",
+      "B103",
+      "B110",
+      "B111",
+      "P001",
+      "P003",
+      "P007",
+      "P009",
+      "P010",
+      "P012",
+      "P016",
+      "P019",
+      "P022",
+      "P023",
+      "P024",
+      "P025",
+      "P026",
+      "P030",
+      "P033",
+      "P036",
+      "P045",
+      "P055",
+      "P059",
+      "P060",
+      "P064",
+      "P068",
+      "P071",
+      "P072",
+      "P088",
+      "P093",
+      "P096",
+      "P099",
+      "P102",
+      "P103",
+      "P104",
+      "P108",
+      "P109",
+      "P114",
+      "P123",
+      "W123",
+      "W124",
+      "W125",
+      "W126",
+      "W128",
+      "W129",
+      "W130",
+      "W131",
+      "W132",
+      "W133",
+      "W134",
+      "W135",
+      "W136",
+      "W137",
+      "W138",
+      "W139",
+      "W140",
+      "W141",
+      "W142",
+      "W143",
+      "W144",
+      "W216",
+      "W217",
+      "W218",
+      "W219",
+      "W220",
+      "W242",
+      "W244"
+    ],
+    "unreviewed_sources": [],
+    "uncovered_practices": [],
+    "all_mapped_sources_have_exactly_one_primary": true
+  },
+  "changes": [
+    {
+      "id": "W152",
+      "field": "url",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W152",
+      "field": "attributes.source",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W152",
+      "field": "authors",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W152",
+      "field": "attributes.authors",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W152",
+      "field": "attributes.doi",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W152",
+      "field": "attributes.publication_status",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W152",
+      "field": "attributes.publication_venue",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W152",
+      "field": "attributes.publication_source_url",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W152",
+      "field": "attributes.preprint_url",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W152",
+      "field": "attributes.publication_period",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W152",
+      "field": "attributes.publication_date_precision",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W152",
+      "field": "attributes.publication_citation_year",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W152",
+      "field": "attributes.publication_status_note",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W152",
+      "field": "attributes.provenance",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W152",
+      "field": "attributes.publication_date",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W152",
+      "field": "attributes.evidence_review",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W016",
+      "field": "url",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W016",
+      "field": "attributes.source",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W016",
+      "field": "authors",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W016",
+      "field": "attributes.authors",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W016",
+      "field": "attributes.doi",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W016",
+      "field": "attributes.publication_status",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W016",
+      "field": "attributes.publication_venue",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W016",
+      "field": "attributes.publication_source_url",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W016",
+      "field": "attributes.preprint_url",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W016",
+      "field": "attributes.publication_period",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W016",
+      "field": "attributes.publication_date_precision",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W016",
+      "field": "attributes.publication_citation_year",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W016",
+      "field": "attributes.publication_status_note",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W016",
+      "field": "attributes.provenance",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W016",
+      "field": "attributes.publication_date",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W016",
+      "field": "attributes.evidence_review",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W196",
+      "field": "url",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W196",
+      "field": "attributes.source",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W196",
+      "field": "authors",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W196",
+      "field": "attributes.authors",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W196",
+      "field": "attributes.doi",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W196",
+      "field": "attributes.publication_status",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W196",
+      "field": "attributes.publication_venue",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W196",
+      "field": "attributes.publication_source_url",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W196",
+      "field": "attributes.publication_period",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W196",
+      "field": "attributes.publication_date_precision",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W196",
+      "field": "attributes.publication_citation_year",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W196",
+      "field": "attributes.publication_status_note",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W196",
+      "field": "attributes.provenance",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W196",
+      "field": "attributes.publication_pages",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W196",
+      "field": "attributes.evidence_review",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W151",
+      "field": "url",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W151",
+      "field": "attributes.source",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W151",
+      "field": "authors",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W151",
+      "field": "attributes.authors",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W151",
+      "field": "attributes.doi",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W151",
+      "field": "attributes.publication_status",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W151",
+      "field": "attributes.publication_venue",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W151",
+      "field": "attributes.publication_source_url",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W151",
+      "field": "attributes.preprint_url",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W151",
+      "field": "attributes.publication_period",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W151",
+      "field": "attributes.publication_date_precision",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W151",
+      "field": "attributes.publication_citation_year",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W151",
+      "field": "attributes.publication_status_note",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W151",
+      "field": "attributes.provenance",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W151",
+      "field": "attributes.publication_pages",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W151",
+      "field": "attributes.evidence_review",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W105",
+      "field": "url",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W105",
+      "field": "attributes.source",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W105",
+      "field": "authors",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W105",
+      "field": "attributes.authors",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W105",
+      "field": "attributes.doi",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W105",
+      "field": "attributes.publication_status",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W105",
+      "field": "attributes.publication_venue",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W105",
+      "field": "attributes.publication_source_url",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W105",
+      "field": "attributes.preprint_url",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W105",
+      "field": "attributes.publication_period",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W105",
+      "field": "attributes.publication_date_precision",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W105",
+      "field": "attributes.publication_citation_year",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W105",
+      "field": "attributes.publication_status_note",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W105",
+      "field": "attributes.provenance",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W105",
+      "field": "attributes.publication_pages",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W105",
+      "field": "attributes.publication_date",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W105",
+      "field": "attributes.evidence_review",
+      "reason": "Replace preprint as preferred citation with the published record; retain the preprint as an alternate locator."
+    },
+    {
+      "id": "W118",
+      "field": "summary",
+      "reason": "Version 3 methods §4.1 and main results §5.2.2 inspected; assistant identity and corrected normalization checked against 4.15/27. No participant-data reanalysis."
+    },
+    {
+      "id": "W118",
+      "field": "attributes.contribution",
+      "reason": "Version 3 methods §4.1 and main results §5.2.2 inspected; assistant identity and corrected normalization checked against 4.15/27. No participant-data reanalysis."
+    },
+    {
+      "id": "W118",
+      "field": "attributes.summary",
+      "reason": "Version 3 methods §4.1 and main results §5.2.2 inspected; assistant identity and corrected normalization checked against 4.15/27. No participant-data reanalysis."
+    },
+    {
+      "id": "W118",
+      "field": "limitation",
+      "reason": "Version 3 methods §4.1 and main results §5.2.2 inspected; assistant identity and corrected normalization checked against 4.15/27. No participant-data reanalysis."
+    },
+    {
+      "id": "W118",
+      "field": "attributes.limitation",
+      "reason": "Version 3 methods §4.1 and main results §5.2.2 inspected; assistant identity and corrected normalization checked against 4.15/27. No participant-data reanalysis."
+    },
+    {
+      "id": "W118",
+      "field": "url",
+      "reason": "Version 3 methods §4.1 and main results §5.2.2 inspected; assistant identity and corrected normalization checked against 4.15/27. No participant-data reanalysis."
+    },
+    {
+      "id": "W118",
+      "field": "attributes.source",
+      "reason": "Version 3 methods §4.1 and main results §5.2.2 inspected; assistant identity and corrected normalization checked against 4.15/27. No participant-data reanalysis."
+    },
+    {
+      "id": "W118",
+      "field": "authors",
+      "reason": "Version 3 methods §4.1 and main results §5.2.2 inspected; assistant identity and corrected normalization checked against 4.15/27. No participant-data reanalysis."
+    },
+    {
+      "id": "W118",
+      "field": "attributes.authors",
+      "reason": "Version 3 methods §4.1 and main results §5.2.2 inspected; assistant identity and corrected normalization checked against 4.15/27. No participant-data reanalysis."
+    },
+    {
+      "id": "W118",
+      "field": "attributes.arxiv_id",
+      "reason": "Version 3 methods §4.1 and main results §5.2.2 inspected; assistant identity and corrected normalization checked against 4.15/27. No participant-data reanalysis."
+    },
+    {
+      "id": "W118",
+      "field": "attributes.updated_date",
+      "reason": "Version 3 methods §4.1 and main results §5.2.2 inspected; assistant identity and corrected normalization checked against 4.15/27. No participant-data reanalysis."
+    },
+    {
+      "id": "W118",
+      "field": "attributes.model_used",
+      "reason": "Version 3 methods §4.1 and main results §5.2.2 inspected; assistant identity and corrected normalization checked against 4.15/27. No participant-data reanalysis."
+    },
+    {
+      "id": "W118",
+      "field": "attributes.corrected_quiz_difference_points",
+      "reason": "Version 3 methods §4.1 and main results §5.2.2 inspected; assistant identity and corrected normalization checked against 4.15/27. No participant-data reanalysis."
+    },
+    {
+      "id": "W118",
+      "field": "attributes.quiz_maximum_points",
+      "reason": "Version 3 methods §4.1 and main results §5.2.2 inspected; assistant identity and corrected normalization checked against 4.15/27. No participant-data reanalysis."
+    },
+    {
+      "id": "W118",
+      "field": "attributes.corrected_quiz_difference_percentage_points",
+      "reason": "Version 3 methods §4.1 and main results §5.2.2 inspected; assistant identity and corrected normalization checked against 4.15/27. No participant-data reanalysis."
+    },
+    {
+      "id": "W118",
+      "field": "attributes.correction_note",
+      "reason": "Version 3 methods §4.1 and main results §5.2.2 inspected; assistant identity and corrected normalization checked against 4.15/27. No participant-data reanalysis."
+    },
+    {
+      "id": "W118",
+      "field": "attributes.resolved_atlas_issue",
+      "reason": "Version 3 methods §4.1 and main results §5.2.2 inspected; assistant identity and corrected normalization checked against 4.15/27. No participant-data reanalysis."
+    },
+    {
+      "id": "W118",
+      "field": "attributes.evidence_review",
+      "reason": "Version 3 methods §4.1 and main results §5.2.2 inspected; assistant identity and corrected normalization checked against 4.15/27. No participant-data reanalysis."
+    },
+    {
+      "id": "W118",
+      "field": "attributes.publication_status",
+      "reason": "Version 3 methods §4.1 and main results §5.2.2 inspected; assistant identity and corrected normalization checked against 4.15/27. No participant-data reanalysis."
+    },
+    {
+      "id": "W118",
+      "field": "attributes.preprint_version",
+      "reason": "Version 3 methods §4.1 and main results §5.2.2 inspected; assistant identity and corrected normalization checked against 4.15/27. No participant-data reanalysis."
+    },
+    {
+      "id": "W118",
+      "field": "attributes.provenance",
+      "reason": "Version 3 methods §4.1 and main results §5.2.2 inspected; assistant identity and corrected normalization checked against 4.15/27. No participant-data reanalysis."
+    },
+    {
+      "id": "W049",
+      "field": "summary",
+      "reason": "Version 4 PDF abstract, §4.7 measurement denominators, §5.1 headline rates and §7 correction tables inspected. No rerun of models or package-registry revalidation."
+    },
+    {
+      "id": "W049",
+      "field": "attributes.contribution",
+      "reason": "Version 4 PDF abstract, §4.7 measurement denominators, §5.1 headline rates and §7 correction tables inspected. No rerun of models or package-registry revalidation."
+    },
+    {
+      "id": "W049",
+      "field": "attributes.summary",
+      "reason": "Version 4 PDF abstract, §4.7 measurement denominators, §5.1 headline rates and §7 correction tables inspected. No rerun of models or package-registry revalidation."
+    },
+    {
+      "id": "W049",
+      "field": "limitation",
+      "reason": "Version 4 PDF abstract, §4.7 measurement denominators, §5.1 headline rates and §7 correction tables inspected. No rerun of models or package-registry revalidation."
+    },
+    {
+      "id": "W049",
+      "field": "attributes.limitation",
+      "reason": "Version 4 PDF abstract, §4.7 measurement denominators, §5.1 headline rates and §7 correction tables inspected. No rerun of models or package-registry revalidation."
+    },
+    {
+      "id": "W049",
+      "field": "url",
+      "reason": "Version 4 PDF abstract, §4.7 measurement denominators, §5.1 headline rates and §7 correction tables inspected. No rerun of models or package-registry revalidation."
+    },
+    {
+      "id": "W049",
+      "field": "attributes.source",
+      "reason": "Version 4 PDF abstract, §4.7 measurement denominators, §5.1 headline rates and §7 correction tables inspected. No rerun of models or package-registry revalidation."
+    },
+    {
+      "id": "W049",
+      "field": "authors",
+      "reason": "Version 4 PDF abstract, §4.7 measurement denominators, §5.1 headline rates and §7 correction tables inspected. No rerun of models or package-registry revalidation."
+    },
+    {
+      "id": "W049",
+      "field": "attributes.authors",
+      "reason": "Version 4 PDF abstract, §4.7 measurement denominators, §5.1 headline rates and §7 correction tables inspected. No rerun of models or package-registry revalidation."
+    },
+    {
+      "id": "W049",
+      "field": "attributes.arxiv_id",
+      "reason": "Version 4 PDF abstract, §4.7 measurement denominators, §5.1 headline rates and §7 correction tables inspected. No rerun of models or package-registry revalidation."
+    },
+    {
+      "id": "W049",
+      "field": "attributes.updated_date",
+      "reason": "Version 4 PDF abstract, §4.7 measurement denominators, §5.1 headline rates and §7 correction tables inspected. No rerun of models or package-registry revalidation."
+    },
+    {
+      "id": "W049",
+      "field": "attributes.correction_note",
+      "reason": "Version 4 PDF abstract, §4.7 measurement denominators, §5.1 headline rates and §7 correction tables inspected. No rerun of models or package-registry revalidation."
+    },
+    {
+      "id": "W049",
+      "field": "attributes.primary_text_url",
+      "reason": "Version 4 PDF abstract, §4.7 measurement denominators, §5.1 headline rates and §7 correction tables inspected. No rerun of models or package-registry revalidation."
+    },
+    {
+      "id": "W049",
+      "field": "attributes.evidence_review",
+      "reason": "Version 4 PDF abstract, §4.7 measurement denominators, §5.1 headline rates and §7 correction tables inspected. No rerun of models or package-registry revalidation."
+    },
+    {
+      "id": "W049",
+      "field": "attributes.publication_status",
+      "reason": "Version 4 PDF abstract, §4.7 measurement denominators, §5.1 headline rates and §7 correction tables inspected. No rerun of models or package-registry revalidation."
+    },
+    {
+      "id": "W049",
+      "field": "attributes.preprint_version",
+      "reason": "Version 4 PDF abstract, §4.7 measurement denominators, §5.1 headline rates and §7 correction tables inspected. No rerun of models or package-registry revalidation."
+    },
+    {
+      "id": "W049",
+      "field": "attributes.provenance",
+      "reason": "Version 4 PDF abstract, §4.7 measurement denominators, §5.1 headline rates and §7 correction tables inspected. No rerun of models or package-registry revalidation."
+    },
+    {
+      "id": "W012",
+      "field": "label",
+      "reason": "Version 2 full-text title, §2.2/Table 3 dataset, §4 inference-cache behavior and §§8–9 policy evaluations inspected. No trace reanalysis or independent policy replication."
+    },
+    {
+      "id": "W012",
+      "field": "attributes.label",
+      "reason": "Version 2 full-text title, §2.2/Table 3 dataset, §4 inference-cache behavior and §§8–9 policy evaluations inspected. No trace reanalysis or independent policy replication."
+    },
+    {
+      "id": "W012",
+      "field": "summary",
+      "reason": "Version 2 full-text title, §2.2/Table 3 dataset, §4 inference-cache behavior and §§8–9 policy evaluations inspected. No trace reanalysis or independent policy replication."
+    },
+    {
+      "id": "W012",
+      "field": "attributes.contribution",
+      "reason": "Version 2 full-text title, §2.2/Table 3 dataset, §4 inference-cache behavior and §§8–9 policy evaluations inspected. No trace reanalysis or independent policy replication."
+    },
+    {
+      "id": "W012",
+      "field": "attributes.summary",
+      "reason": "Version 2 full-text title, §2.2/Table 3 dataset, §4 inference-cache behavior and §§8–9 policy evaluations inspected. No trace reanalysis or independent policy replication."
+    },
+    {
+      "id": "W012",
+      "field": "limitation",
+      "reason": "Version 2 full-text title, §2.2/Table 3 dataset, §4 inference-cache behavior and §§8–9 policy evaluations inspected. No trace reanalysis or independent policy replication."
+    },
+    {
+      "id": "W012",
+      "field": "attributes.limitation",
+      "reason": "Version 2 full-text title, §2.2/Table 3 dataset, §4 inference-cache behavior and §§8–9 policy evaluations inspected. No trace reanalysis or independent policy replication."
+    },
+    {
+      "id": "W012",
+      "field": "url",
+      "reason": "Version 2 full-text title, §2.2/Table 3 dataset, §4 inference-cache behavior and §§8–9 policy evaluations inspected. No trace reanalysis or independent policy replication."
+    },
+    {
+      "id": "W012",
+      "field": "attributes.source",
+      "reason": "Version 2 full-text title, §2.2/Table 3 dataset, §4 inference-cache behavior and §§8–9 policy evaluations inspected. No trace reanalysis or independent policy replication."
+    },
+    {
+      "id": "W012",
+      "field": "authors",
+      "reason": "Version 2 full-text title, §2.2/Table 3 dataset, §4 inference-cache behavior and §§8–9 policy evaluations inspected. No trace reanalysis or independent policy replication."
+    },
+    {
+      "id": "W012",
+      "field": "attributes.authors",
+      "reason": "Version 2 full-text title, §2.2/Table 3 dataset, §4 inference-cache behavior and §§8–9 policy evaluations inspected. No trace reanalysis or independent policy replication."
+    },
+    {
+      "id": "W012",
+      "field": "attributes.arxiv_id",
+      "reason": "Version 2 full-text title, §2.2/Table 3 dataset, §4 inference-cache behavior and §§8–9 policy evaluations inspected. No trace reanalysis or independent policy replication."
+    },
+    {
+      "id": "W012",
+      "field": "attributes.updated_date",
+      "reason": "Version 2 full-text title, §2.2/Table 3 dataset, §4 inference-cache behavior and §§8–9 policy evaluations inspected. No trace reanalysis or independent policy replication."
+    },
+    {
+      "id": "W012",
+      "field": "attributes.title_aliases",
+      "reason": "Version 2 full-text title, §2.2/Table 3 dataset, §4 inference-cache behavior and §§8–9 policy evaluations inspected. No trace reanalysis or independent policy replication."
+    },
+    {
+      "id": "W012",
+      "field": "attributes.title_metadata_note",
+      "reason": "Version 2 full-text title, §2.2/Table 3 dataset, §4 inference-cache behavior and §§8–9 policy evaluations inspected. No trace reanalysis or independent policy replication."
+    },
+    {
+      "id": "W012",
+      "field": "attributes.primary_text_url",
+      "reason": "Version 2 full-text title, §2.2/Table 3 dataset, §4 inference-cache behavior and §§8–9 policy evaluations inspected. No trace reanalysis or independent policy replication."
+    },
+    {
+      "id": "W012",
+      "field": "attributes.evidence_review",
+      "reason": "Version 2 full-text title, §2.2/Table 3 dataset, §4 inference-cache behavior and §§8–9 policy evaluations inspected. No trace reanalysis or independent policy replication."
+    },
+    {
+      "id": "W012",
+      "field": "attributes.publication_status",
+      "reason": "Version 2 full-text title, §2.2/Table 3 dataset, §4 inference-cache behavior and §§8–9 policy evaluations inspected. No trace reanalysis or independent policy replication."
+    },
+    {
+      "id": "W012",
+      "field": "attributes.preprint_version",
+      "reason": "Version 2 full-text title, §2.2/Table 3 dataset, §4 inference-cache behavior and §§8–9 policy evaluations inspected. No trace reanalysis or independent policy replication."
+    },
+    {
+      "id": "W012",
+      "field": "attributes.provenance",
+      "reason": "Version 2 full-text title, §2.2/Table 3 dataset, §4 inference-cache behavior and §§8–9 policy evaluations inspected. No trace reanalysis or independent policy replication."
+    },
+    {
+      "id": "ISSUE:V6:W118_NORMALIZATION",
+      "field": "label",
+      "reason": "The source v3 explicitly corrects the percentage to 15.4%; retain the historical book response and prior issue values."
+    },
+    {
+      "id": "ISSUE:V6:W118_NORMALIZATION",
+      "field": "attributes.label",
+      "reason": "The source v3 explicitly corrects the percentage to 15.4%; retain the historical book response and prior issue values."
+    },
+    {
+      "id": "ISSUE:V6:W118_NORMALIZATION",
+      "field": "summary",
+      "reason": "The source v3 explicitly corrects the percentage to 15.4%; retain the historical book response and prior issue values."
+    },
+    {
+      "id": "ISSUE:V6:W118_NORMALIZATION",
+      "field": "attributes.summary",
+      "reason": "The source v3 explicitly corrects the percentage to 15.4%; retain the historical book response and prior issue values."
+    },
+    {
+      "id": "ISSUE:V6:W118_NORMALIZATION",
+      "field": "url",
+      "reason": "The source v3 explicitly corrects the percentage to 15.4%; retain the historical book response and prior issue values."
+    },
+    {
+      "id": "ISSUE:V6:W118_NORMALIZATION",
+      "field": "attributes.status",
+      "reason": "The source v3 explicitly corrects the percentage to 15.4%; retain the historical book response and prior issue values."
+    },
+    {
+      "id": "ISSUE:V6:W118_NORMALIZATION",
+      "field": "attributes.resolution_date",
+      "reason": "The source v3 explicitly corrects the percentage to 15.4%; retain the historical book response and prior issue values."
+    },
+    {
+      "id": "ISSUE:V6:W118_NORMALIZATION",
+      "field": "attributes.resolution_url",
+      "reason": "The source v3 explicitly corrects the percentage to 15.4%; retain the historical book response and prior issue values."
+    },
+    {
+      "id": "ISSUE:V6:W118_NORMALIZATION",
+      "field": "attributes.resolution",
+      "reason": "The source v3 explicitly corrects the percentage to 15.4%; retain the historical book response and prior issue values."
+    },
+    {
+      "id": "ISSUE:V6:W118_NORMALIZATION",
+      "field": "attributes.current_source_version",
+      "reason": "The source v3 explicitly corrects the percentage to 15.4%; retain the historical book response and prior issue values."
+    },
+    {
+      "id": "ISSUE:V6:W118_NORMALIZATION",
+      "field": "attributes.historical_scope",
+      "reason": "The source v3 explicitly corrects the percentage to 15.4%; retain the historical book response and prior issue values."
+    },
+    {
+      "id": "O004",
+      "field": "topics",
+      "reason": "The retained annotation explicitly calls agent configuration and memory perishable assets requiring periodic revalidation."
+    },
+    {
+      "id": "O055",
+      "field": "topics",
+      "reason": "The retained annotation describes reusable skill instructions, checkpoints and completion evidence while denying guaranteed compliance."
+    },
+    {
+      "id": "F025",
+      "field": "topics",
+      "reason": "The retained annotation discusses rules, skills and hooks, with explicit cautions about contradictions and illusory control."
+    },
+    {
+      "id": "W228",
+      "field": "topics",
+      "reason": "The retained annotation measures conflicts between installed skills and loss of distinctive requirements despite apparent task success."
+    },
+    {
+      "id": "W198",
+      "field": "topics",
+      "reason": "The retained annotation concerns security implications of agent memory files; inspect instruction content as an operational input."
+    },
+    {
+      "id": "W012",
+      "field": "topics",
+      "reason": "Version 2 measures LLM-call workload and cache behavior and evaluates workload-aware serving policies."
+    },
+    {
+      "id": "P094",
+      "field": "topics",
+      "reason": "The retained source explicitly covers batching, inference caching, quantization and autoscaling."
+    }
+  ],
+  "operations_sha256": "380af223cd2198cfd8cf042fef725d1b07fece05c54b4f235a228b4fdcb6d5cc"
+}

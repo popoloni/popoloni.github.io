@@ -35,6 +35,12 @@ REVIEWED_VOLUMES={v for n in REVIEWED_CHAPTERS for v in n['volumes']}
 BOOK_REVIEW=C.get('book_revision_json','source/book_chapter_review.json')
 EDITION_REVIEW=json.loads((ROOT/BOOK_REVIEW).read_text(encoding='utf-8')) if C.get('book_revision_json') else {}
 EDITION_SOURCES={b['volume']:b for b in EDITION_REVIEW.get('books',[])}
+DECEMBER_REVIEW_PATH=C.get('december_review_json','')
+DECEMBER_REVIEW=json.loads((ROOT/DECEMBER_REVIEW_PATH).read_text(encoding='utf-8')) if DECEMBER_REVIEW_PATH else {}
+EDITION_CORRECTION_PATH=C.get('edition_correction_json','')
+EDITION_CORRECTION=json.loads((ROOT/EDITION_CORRECTION_PATH).read_text(encoding='utf-8')) if EDITION_CORRECTION_PATH else {}
+NODE_ALIASES=EDITION_CORRECTION.get('node_aliases',{})
+VOLUME_ALIASES=EDITION_CORRECTION.get('volume_aliases',{})
 ARCHIVED_BOOKS={n['attributes']['volume_id']:n for n in D['nodes'] if n['kind']=='archived_book_edition'}
 BOOK_VOLUME_IDS={n.get('attributes',{}).get('volume_id') for n in BOOKS}
 VOLUMES=[g for g in D['volumes'] if g['id'] in BOOK_VOLUME_IDS]
@@ -43,10 +49,11 @@ EARLIER_VOLUMES=[g for g in D['volumes'] if g['id'] in EARLIER_VOLUME_IDS]
 BOOK_METADATA=C.get('book_json','source/ndse2_book.json')
 NDSE2=BookCompanion(ROOT/BOOK_METADATA,required='N' in COLS,metadata_link=BOOK_METADATA,
  collection_path='catalogues/'+COLS.get('N',{}).get('slug','ndse2')+'.html',
- publication=PUBLICATIONS_BY_VOLUME.get('V06'))
+ publication=PUBLICATIONS_BY_VOLUME.get('V06'),replacement_aliases=NODE_ALIASES)
 RELEASE_NOTES=C.get('release_notes','UPDATE_20261018.html')
+DECEMBER_RELEASE_NOTES=C.get('december_release_notes','UPDATE_v13_7_20261201.html') if EDITION_CORRECTION else RELEASE_NOTES
 RESEARCH_AUDIT=C.get('research_audit','data/updates/source_review_20261018.json')
-SOURCE_REVIEW_DATE=C.get('practitioner_update',{}).get('date',C['graph_snapshot'])
+SOURCE_REVIEW_DATE=DECEMBER_REVIEW.get('review_date',C.get('practitioner_update',{}).get('date',C['graph_snapshot']))
 POLIMI_UPDATE=C.get('polimi_update',{})
 NAMES={n['id']:n['label'] for n in D['nodes']}
 NAMES.update({g['id']:g['label'] for k in ['themes','chapters','topics','volumes'] for g in D[k]})
@@ -160,20 +167,33 @@ BOOK_RELATION_LABELS={
  'BOOK_EDITION_OF_WORK':('Work shared by these editions','Editions of this work'),
  'HISTORICAL_CHAPTER_COUNTERPART':('Earlier treatment in the self-published edition','Related chapter in the Packt edition'),
 }
+SOURCE_RELATION_LABELS={
+ 'SOURCE_RECOMMENDED_FOR_CHAPTER':('Editorial reading for these chapters','Editorial reading suggestions'),
+ 'SOURCE_COMPARISON':('Editorial source comparisons','Editorial source comparisons'),
+ 'SOURCE_RECOMMENDS_READING':('Further reading linked by this source','Recommended reading in these sources'),
+ 'SOURCE_REUSES_REPORTED_CASE':('Case reporting reused from','Reporting reused by'),
+ 'SOURCE_REUSES_DATASET':('Dataset reused from','Studies reusing this dataset'),
+ 'SOURCE_SHARED_REPORTING':('Shared reporting','Shared reporting'),
+ 'SOURCE_EXTENDS_DISCUSSION':('Earlier discussions developed further','Follow-up discussion'),
+ 'SOURCE_UPDATES_REPORTING':('Earlier reporting updated','Follow-up reporting'),
+}
+CONNECTION_LABELS={**BOOK_RELATION_LABELS,**SOURCE_RELATION_LABELS}
 
 def book_connections(path,node_id,relations=None):
  groups=collections.defaultdict(list)
  for other_id,edge,direction in ADJ[node_id]:
   relation=edge['relation']
-  if relation not in BOOK_RELATION_LABELS or (relations is not None and relation not in relations):continue
+  if relation not in CONNECTION_LABELS or (relations is not None and relation not in relations):continue
   other=BY[other_id]
   attributes=edge.get('attributes',{})
-  heading=BOOK_RELATION_LABELS[relation][direction=='in']
+  heading=CONNECTION_LABELS[relation][direction=='in']
   line=link(path,record_file(other),esc(chapter_label(other)))
   reason=attributes.get('rationale') or edge.get('rationale','')
   if reason:line+=' · '+esc(reason)
   loc=attributes.get('source_locator','')
   if loc and loc!=reason:line+='<br><small>'+esc(loc)+'</small>'
+  dependency_scope=attributes.get('dependency_scope','')
+  if dependency_scope and dependency_scope!=reason:line+='<br><small>Relationship scope: '+esc(dependency_scope)+'</small>'
   groups[heading].append(line)
  if not groups:return ''
  return '<div class="chapter-connections">'+''.join('<h3>'+esc(h)+'</h3><ul>'+''.join('<li>'+v+'</li>' for v in rows)+'</ul>' for h,rows in groups.items())+'</div>'
@@ -198,6 +218,28 @@ def reviewed_book_navigation(path):
  books=[b for b in BOOKS if b['attributes']['volume_id'] in REVIEWED_VOLUMES]
  if not books:return ''
  return '<p>'+ ' · '.join(link(path,record_file(b),esc(b['attributes'].get('title') or b['label'])) for b in books)+'</p>'
+
+def retired_route_anchors(path,prefix):
+ """Keep old bookmarks useful without adding retired records to a catalogue."""
+ aliases=[(old,target) for old,target in NODE_ALIASES.items() if old.startswith(prefix)]
+ if not aliases:return ''
+ out='<details class="section retired-routes"><summary>Bookmarks from earlier releases</summary><p>These identifiers were retired when the loop book was replaced by the Packt edition. The links open current reading destinations; they do not assert identical wording or transfer published citations.</p><ul>'
+ for old,target in aliases:
+  if target not in BY:raise ValueError('Retired route points to an absent node: '+old+' → '+target)
+  out+='<li id="'+esc(old)+'">'+esc(old)+' → '+link(path,record_file(BY[target]),esc(chapter_label(BY[target])))+'</li>'
+ return out+'</ul></details>'
+
+def build_retired_volume_routes():
+ for old,current in VOLUME_ALIASES.items():
+  book=next((book for book in BOOKS if book['attributes']['volume_id']==current),None)
+  if not book:raise ValueError('Retired volume points to an absent book: '+old+' → '+current)
+  path=groupfile('volumes',{'id':old})
+  body=heading('This book record has moved','Updated edition','The current loop-engineering book in this Atlas is the Packt edition. Follow the link to its publication details, six chapters, topics and related reading.')
+  body+='<p>'+link(path,record_file(book),esc(book['attributes'].get('title') or book['label']),'button primary')+'</p><p>'+link(path,RELEASE_NOTES,'Read the edition correction')+'</p>'
+  for old_id,target in NODE_ALIASES.items():
+   if old_id.startswith('PUB:') and target==book['id']:
+    body+='<span id="'+esc(old_id)+'" aria-hidden="true"></span>'
+  page(path,'Current loop-engineering edition',body,'A compatibility route to the current Packt edition; the earlier book is no longer an Atlas record.')
 
 def record(n,path):
  if n['kind']=='practice_descriptor':return practice_record(n,path)
@@ -264,7 +306,7 @@ def record(n,path):
   more+='<div class="mapping"><h3>Cited in published NDSE2 chapters</h3>'+ ('<br>'.join(named_group_link(path,x,'chapters') for x in actual) if actual else '<span class="muted">No literal chapter citation recorded in the published edition.</span>')
   more+='<h3>Editorial chapter mappings</h3>'+ ('<br>'.join(named_group_link(path,x,'chapters') for x in mapped) if mapped else '<span class="muted">None recorded.</span>')+'<p class="micro">Editorial reading suggestions can extend beyond the published citations. Chapter guides show the outline and traceable source references.</p></div>'
  if c!='R' and n.get('topics'):more+='<p><strong>Topics.</strong> '+' · '.join(named_group_link(path,g,'topics') for g in n['topics'])+'</p>'
- source_conn=[(BY[other],e,direction) for other,e,direction in ADJ[n['id']] if e.get('family')!='practice' and e['relation'] not in BOOK_RELATION_LABELS and e['relation']!='BOOK_CHAPTER_OF' and (BY[other].get('collection') in COLS or (n['kind']=='practice_occurrence' and BY[other]['kind']=='practice_descriptor'))]
+ source_conn=[(BY[other],e,direction) for other,e,direction in ADJ[n['id']] if e.get('family')!='practice' and e['relation'] not in CONNECTION_LABELS and e['relation']!='BOOK_CHAPTER_OF' and (BY[other].get('collection') in COLS or (n['kind']=='practice_occurrence' and BY[other]['kind']=='practice_descriptor'))]
  if source_conn:
   more+=f'<details><summary>{len(source_conn)} recorded source relationships</summary><ul class="compact-list">'
   for other,e,direction in source_conn:
@@ -377,15 +419,17 @@ def build_practice_map():
  if not PRACTICE_LINKS.enabled:return
  path='catalogues/practice-map.html'
  body='<div class="crumbs">'+link(path,'index.html','Home')+' / '+link(path,'catalogues/practices.html','Practices')+' / Corpus classification</div>'
- body+=heading('Source-to-practice classification','Reviewed reading map','Review decisions cover the W, O, P, F, B and N collections. Each classified record has a rationale or an explicit scope decision.')
+ body+=heading('Source-to-practice classification','Reviewed reading map','Review decisions cover the W, O, P, F, B, N and R collections. Each classified record has a rationale or an explicit scope decision.')
  body+=PRACTICE_LINKS.coverage_section(path,link)
  body+=filter_bar(path,len(PRACTICE_LINKS.sources),practice_mode='coverage')+PRACTICE_LINKS.coverage_records(path,link,record_file)
  page(path,'Source-to-practice classification',body,'Reviewed source-to-practice relationships and explicit scope decisions for the collections in the practice review.')
 def write_dataset(name,records):
  obj={'meta':{'source':ATLAS_SOURCE.name,'snapshot':C['graph_snapshot'],'site_version':C['site_version'],'count':len(records),'note':'Materialized view of the current audited graph; complete node fields retained. Source inspection and publication status are recorded per item. The builder performs no new empirical validation.'},'records':records}
+ ids={n['id'] for n in records}
+ editorial=[{'source':D['nodes'][e['source']]['id'],'target':D['nodes'][e['target']]['id'],'relation':e['relation'],'family':e.get('family',''),'attributes':e.get('attributes',{})} for e in D['edges'] if e['relation'] in SOURCE_RELATION_LABELS and (D['nodes'][e['source']]['id'] in ids or D['nodes'][e['target']]['id'] in ids)]
+ if editorial:obj['editorial_relationships']=editorial
  if any(n.get('collection')=='R' for n in records) or name=='published-books':
-  ids={n['id'] for n in records}
-  obj['reviewed_book_relationships']=[{'source':D['nodes'][e['source']]['id'],'target':D['nodes'][e['target']]['id'],'relation':e['relation'],'rationale':e.get('attributes',{}).get('rationale',''),'source_locator':e.get('attributes',{}).get('source_locator','')} for e in D['edges'] if (e['relation'] in BOOK_RELATION_LABELS or e['relation'] in ('BOOK_CHAPTER_OF','BOOK_SUPPLEMENT_OF')) and (D['nodes'][e['source']]['id'] in ids or D['nodes'][e['target']]['id'] in ids)]
+  obj['reviewed_book_relationships']=[{'source':D['nodes'][e['source']]['id'],'target':D['nodes'][e['target']]['id'],'relation':e['relation'],'rationale':e.get('attributes',{}).get('rationale',''),'source_locator':e.get('attributes',{}).get('source_locator','')} for e in D['edges'] if (e['relation'] in BOOK_RELATION_LABELS or e['relation'] in ('BOOK_CHAPTER_OF','BOOK_SUPPLEMENT_OF','SOURCE_RECOMMENDED_FOR_CHAPTER')) and (D['nodes'][e['source']]['id'] in ids or D['nodes'][e['target']]['id'] in ids)]
  if PRACTICE_LINKS.enabled:obj['practice_relationships']=PRACTICE_LINKS.export_relationships(records)
  p=ROOT/f'data/catalogues/{name}.json';p.write_text(json.dumps(obj,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
  keys=['id','title','authors_as_recorded','date_as_recorded','collection','kind','summary','limitation','recorded_url','streams','topics','actual_chapter_citations','editorial_chapter_mappings','source_path','source_sha256','title_it','publication_date','updated_date','publication_status','parent_volume']
@@ -418,11 +462,16 @@ def profile(path,big=False):
  return f'<section class="profile {"bio-big" if big else ""}"><img src="{esc(rel(path,"assets/enrico-papalini.jpg"))}" width="155" height="157" alt="Author photograph of Enrico Papalini from his published author biography" loading="lazy"><div><p class="eyebrow">About the author</p><h2>Enrico Papalini</h2><p>{esc(C["bio"])}</p><p class="micro">{esc(C["bio_note"])}</p>'+link(path,'about.html','About this project →','card-link')+'</div></section>'
 def ack(path):
  current=''
- if POLIMI_UPDATE:
-  current=f'<p><strong>November research update:</strong> {COUNTS["W"]} W records, including {len(POLIMI_UPDATE.get("added_ids",[]))} additions and {len(POLIMI_UPDATE.get("revised_ids",[]))} revised records. '+link(path,POLIMI_UPDATE.get('release_notes',RELEASE_NOTES),'Read the SEPolimi update and source-check scope')+'. New annotations are written from the primary sources; source access and evidence limits remain explicit.</p>'
+ if DECEMBER_REVIEW:
+  additions=collections.Counter(n['collection'] for n in DECEMBER_REVIEW.get('added',[]))
+  current='<p><strong>Current source update · '+esc(SOURCE_REVIEW_DATE)+':</strong> '+str(additions['W'])+' SEPolimi-discovered research additions and '+str(additions['P'])+' Pragmatic Engineer additions, with '+str(len(DECEMBER_REVIEW.get('revised',[])))+' existing records updated. '+link(path,DECEMBER_RELEASE_NOTES,'Review the additions, corrections and source-access limits')+'. The W catalogue now contains '+str(COUNTS['W'])+' records and the P catalogue '+str(COUNTS['P'])+'.</p>'
+ elif POLIMI_UPDATE:
+  current=f'<p><strong>SEPolimi source review · {esc(POLIMI_UPDATE.get("date",C["graph_snapshot"]))}:</strong> {len(POLIMI_UPDATE.get("added_ids",[]))} additions and {len(POLIMI_UPDATE.get("revised_ids",[]))} revised records in that review. The current W catalogue contains {COUNTS["W"]} records. '+link(path,POLIMI_UPDATE.get('release_notes',RELEASE_NOTES),'Read the SEPolimi update and source-check scope')+'. Independent annotations identify the inspected primary material and its access limits.</p>'
  if C.get('practitioner_update'):
   update=C['practitioner_update']
-  current+='<p><strong>Practitioner source review:</strong> Osmani, The Pragmatic Engineer and Martin Fowler’s website checked through '+esc(update['date'])+'. '+link(path,update.get('release_notes',RELEASE_NOTES),'Read the new articles, review decisions and access limits')+'.</p>'
+  current+='<p><strong>'+('Earlier practitioner source review' if DECEMBER_REVIEW else 'Practitioner source review')+':</strong> Osmani, The Pragmatic Engineer and Martin Fowler’s website checked through '+esc(update['date'])+'. '+link(path,update.get('release_notes',RELEASE_NOTES),'Read that review’s articles, decisions and access limits')+'.</p>'
+ if EDITION_CORRECTION:
+  current+='<p><strong>Book editions · Atlas v'+esc(C['site_version'])+':</strong> The Packt volume is the current loop-engineering book. Its six chapters and the twelve chapters of the published ESA book connect to topics, practices and reading across the Atlas. '+link(path,RELEASE_NOTES,'Review the edition correction')+'.</p>'
  if PRACTICE_LINKS.enabled:
   coverage=PRACTICE_LINKS.coverage()
   current+='<p><strong>Practice connections:</strong> '+str(coverage['mapped_source_count'])+' source records have reviewed links to '+str(coverage['linked_practice_count'])+' practices. '+link(path,'catalogues/practices.html','Explore practices and their sources')+' · '+link(path,'catalogues/practice-map.html','Inspect the full classification and scope decisions')+'.</p>'
@@ -594,7 +643,7 @@ def build_group_pages():
      b+='<p>'+link(path,collection_file('N'),'NDSE2 · published second edition →','card-link')+'</p>'
     else:
      if book:
-      b+=fmt_meta(book['attributes'],[('title','Published title'),('subtitle','Subtitle'),('year','Year'),('edition_number','Edition'),('isbn','ISBN, as recorded'),('publisher','Publisher'),('metadata_verification','Metadata basis')])
+      b+=fmt_meta(book['attributes'],[('title','Published title'),('subtitle','Subtitle'),('year','Year'),('edition_number','Edition'),('publication_date','First publication'),('production_revision','Production revision'),('production_revision_date','Production revision date'),('isbn','ISBN, as recorded'),('isbn_7x10','ISBN · 7 × 10 print edition'),('publisher','Publisher'),('metadata_source','Publication sources checked'),('metadata_verification','Metadata basis')])
    if kind=='chapters':
     if chapter:
      b+='<section class="section"><h2>Chapter guide</h2>'+NDSE2.chapter_content(chapter,path,link,BY,record_file,include_evidence=False)+'</section>'
@@ -680,14 +729,14 @@ def build_about_page():
  body=heading('About this project','Independent work by Enrico Papalini','A companion for asking better questions about AI and software engineering, built around source provenance.')+profile(path,True)
  body+=f"""<div class="prose"><h2>Why an atlas?</h2><p>The project connects research records, practitioner publications and the engineering questions explored in the author’s books, including the <em>Non-Deterministic</em> series and Packt’s volume on loop engineering. The interactive atlas exposes relationships; the catalogues make each record accessible as an ordinary web page.</p><h2>What the labels mean</h2><p>{esc(labels)} identify collections and their provenance. Papers, interviews, conceptual essays, book chapters and small experiments retain their distinct source types. Records show access restrictions, caveats and the scope of source inspection.</p><h2>The published second edition</h2><p>NDSE2 is represented by {COUNTS['N']} chapter records. Guides include English and Italian titles, learning goals, outlines and source references. {esc(NDSE2.publication_note())} Publication details are shown only when supplied in the edition metadata.</p><p>"""
  body+=link(path,'catalogues/ndse2.html','NDSE2 · published second edition →')+'</p>'
- body+='<h2>Biography and photograph</h2><p>The biography and author photograph come from the author’s own <em>Non-Deterministic Loop Engineering</em> materials (About the Author, PDF page 277; printed page 265). The photograph was extracted, resized and saved locally for this project.</p><p>'+link(path,'source/author_provenance.json','Photo and biography provenance')+'</p><p>Connect through '+link(path,'https://github.com/popoloni','GitHub',external=True)+' or explore the '+link(path,'https://www.amazon.com/dp/B0GHCXPBRM','Non-Deterministic series',external=True)+'.</p></div>'+ack(path)
+ body+='<h2>Biography and photograph</h2><p>The biography and author photograph come from author-supplied publication materials. The original source and page locators are retained in the provenance record. The photograph was extracted, resized and saved locally for this project.</p><p>'+link(path,'source/author_provenance.json','Photo and biography provenance')+'</p><p>Connect through '+link(path,'https://github.com/popoloni','GitHub',external=True)+' or explore the '+link(path,'https://www.amazon.com/dp/B0GHCXPBRM','Non-Deterministic series',external=True)+'.</p></div>'+ack(path)
  page(path,'About Enrico Papalini and the project',body,'Author biography and the purpose of the independent Knowledge Atlas.',active='About')
 
 def build_attribution():
  path='attribution.html'
  f_printed=sum(bool(n.get('printed')) for n in SOURCES if n.get('collection')=='F')
  body=heading('Credits & provenance','Attribution is part of the model','The starting bibliography, source authors, editorial additions and evidence boundaries.')
- body+=f"""<div class="prose"><h2>The starting collection: Software Engineering @ PoliMi</h2><p><em>The SE &amp; AI Annotated Bibliography</em> was curated by <strong>Alfonso Fuggetta, Damian Andrew Tamburri and Alessandro Margara</strong>, Software Engineering @ PoliMi. The retained original snapshot contains 193 works, dated 8 October 2026 and published on 9 October. Credit for the original collection, classification and annotations belongs to the curators.</p><p><a href="https://www.sepolimi.com/p/se-ai-annotated-bibliography" target="_blank" rel="noopener noreferrer">Original annotated bibliography ↗</a></p><h2>Independent editorial additions</h2><p>Enrico Papalini developed the graph, interface, independent summaries, cross-source comparisons, practice genealogy and book mappings with AI assistance. These are separate from the curators’ original work. No endorsement by Polimi, the source authors or their institutions is implied.</p><h2>Practitioner collections</h2><p>The Osmani collection credits Addy Osmani. The Pragmatic Engineer collection preserves named authors, interview participants and guest contributors. Publisher affiliation is not a substitute for an article byline.</p><p>The Fowler website collection contains {COUNTS['F']} records. It preserves the original <a href="https://martinfowler.com/articles/exploring-gen-ai.html" target="_blank" rel="noopener noreferrer">Exploring Generative AI</a> series and explicitly labels the adjacent website articles added in this refresh. Individual bylines remain attached to each article; Birgitta Böckeler’s contribution as writer and editor is acknowledged. Hosting on martinfowler.com does not establish Martin Fowler authorship or Thoughtworks endorsement.</p><h2>Books and published citations</h2><p>The {COUNTS['B']} B records describe chapters and informative files in {len(EARLIER_VOLUMES)} historical book editions. The {COUNTS['R']} R records identify chapters of the Packt and ESA books. The {COUNTS['N']} N records describe the published second edition of <em>Non-Deterministic Software Engineering</em>. Its guides trace literal citations in the English and Italian chapter sources separately from general bibliography membership and the identifier index. {f_printed} Fowler records occur in the published bibliography; newly suggested reading is labelled according to its actual status.</p><p>The {len(PRACTICES)} practice descriptors and {len(OCCURRENCES)} historical occurrences record conceptual genealogy. Repeated discussion of an idea is not independent empirical support.</p><h2>Evidence and access boundaries</h2><p>This release combines the retained historical graph with the documented {esc(SOURCE_REVIEW_DATE)} source refresh and the published-book citation extraction. Inspection scope and access limitations are recorded per source. The builder reproduces those audited records; it does not execute studies, replicate statistical analyses or perform a production pilot. W records can contain lead-author-only metadata; consult the original publication for full bibliographic details.</p><p>The current graph contains {len(D['nodes']):,} nodes, {len(D['edges']):,} keyed relationships and {len(D['relations']):,} relation types. Historical IDs and the original PoliMi starting collection remain available. Literal source citations, source-published links and editorial mappings have distinct meanings.</p><p>"""
+ body+=f"""<div class="prose"><h2>The starting collection: Software Engineering @ PoliMi</h2><p><em>The SE &amp; AI Annotated Bibliography</em> was curated by <strong>Alfonso Fuggetta, Damian Andrew Tamburri and Alessandro Margara</strong>, Software Engineering @ PoliMi. The retained original snapshot contains 193 works, dated 8 October 2026 and published on 9 October. Credit for the original collection, classification and annotations belongs to the curators.</p><p><a href="https://www.sepolimi.com/p/se-ai-annotated-bibliography" target="_blank" rel="noopener noreferrer">Original annotated bibliography ↗</a></p><h2>Independent editorial additions</h2><p>Enrico Papalini developed the graph, interface, independent summaries, cross-source comparisons, practice genealogy and book mappings with AI assistance. These are separate from the curators’ original work. No endorsement by Polimi, the source authors or their institutions is implied.</p><h2>Practitioner collections</h2><p>The Osmani collection credits Addy Osmani. The Pragmatic Engineer collection preserves named authors, interview participants and guest contributors. Publisher affiliation is not a substitute for an article byline.</p><p>The Fowler website collection contains {COUNTS['F']} records. It preserves the original <a href="https://martinfowler.com/articles/exploring-gen-ai.html" target="_blank" rel="noopener noreferrer">Exploring Generative AI</a> series and explicitly labels the retained adjacent website articles. Individual bylines remain attached to each article; Birgitta Böckeler’s contribution as writer and editor is acknowledged. Hosting on martinfowler.com does not establish Martin Fowler authorship or Thoughtworks endorsement.</p><h2>Books and published citations</h2><p>The {COUNTS['B']} B records describe chapters and informative files in {len(EARLIER_VOLUMES)} historical book editions. The {COUNTS['R']} R records identify chapters of the Packt and ESA books. The {COUNTS['N']} N records describe the published second edition of <em>Non-Deterministic Software Engineering</em>. Its guides trace literal citations in the English and Italian chapter sources separately from general bibliography membership and the identifier index. {f_printed} Fowler records occur in the published bibliography; newly suggested reading is labelled according to its actual status.</p><p>The {len(PRACTICES)} practice descriptors and {len(OCCURRENCES)} historical occurrences record conceptual genealogy. Repeated discussion of an idea is not independent empirical support.</p><h2>Evidence and access boundaries</h2><p>This release combines the retained historical graph with the documented {esc(SOURCE_REVIEW_DATE)} source refresh and the published-book citation extraction. Inspection scope and access limitations are recorded per source. The builder reproduces those audited records; it does not execute studies, replicate statistical analyses or perform a production pilot. W records can contain lead-author-only metadata; consult the original publication for full bibliographic details.</p><p>The current graph contains {len(D['nodes']):,} nodes, {len(D['edges']):,} keyed relationships and {len(D['relations']):,} relation types. The original PoliMi starting collection remains available. Retired book identifiers have explicit replacement routes documented in the current edition review. Literal source citations, source-published links and editorial mappings have distinct meanings.</p><p>"""
  body+=link(path,RESEARCH_AUDIT,'Read the source-review audit')+' · '+link(path,RELEASE_NOTES,'Read the update notes')+'</p>'
  body+='<h2>Rights and redistribution</h2><p>The inherited attribution record notes the SE@PoliMi publication’s stated CC BY-NC-ND 4.0 terms unless otherwise noted. Third-party works retain their own terms. This package contains metadata, concise paraphrases, chapter guides and provenance records. It grants no new rights to full articles, subscriber material, figures or datasets.</p><p>No blanket licence is assigned to every source in the atlas. The author photograph is supplied for this project. Complete third-party articles and complete book manuscripts are not distributed in the website package.</p></div>'
  page(path,'Credits, provenance and evidence boundaries',body,'Credits to the original curators and source authors, with evidence and access boundaries.')
@@ -751,6 +800,46 @@ def build_downloads():
 
 def write_readme_and_deployment():
  rows='\n'.join(f'| {c["code"]} | [{c["title"]}]({collection_file(c["code"])}) | {COUNTS[c["code"]]} |' for c in C['collections'])
+ current_migration=''
+ edition_note='Older self-published loop records remain in the historical catalogue for existing citations.'
+ stability_note='Source IDs and established links remain stable.'
+ if EDITION_CORRECTION:
+  edition_note=f"The Packt publication is the sole current loop-engineering edition. Retired identifiers resolve through explicit replacement routes; the old edition is absent from current records and graph exports. The [edition correction review]({EDITION_CORRECTION_PATH}) records the removal, replacement mappings and ESA verification."
+  stability_note='Retained source IDs remain stable. Retired edition identifiers have explicit replacement routes.'
+  current_migration=f"""## Rebuild Atlas v{C['site_version']}
+
+[AGGIORNARE_v13_7_1.md](AGGIORNARE_v13_7_1.md) explains how to apply the complete package or the cumulative delta from **v13.6**. Both include the December source update and this edition correction.
+
+Run the reviewed migrations from the complete package root against a clean copy of the pinned v13.6 baseline:
+
+```sh
+python -B source/automation/update_december.py --baseline /path/to/clean-v13.6 --destination .
+python -B source/automation/update_edition_1371.py --destination .
+python -B source/build_site.py
+python -B source/check_1371_navigation.py --baseline /path/to/clean-v13.6 --report verification/edition_1371_navigation.json
+```
+
+The December migration materializes the reviewed research and practitioner additions. The edition correction then removes the superseded loop edition, redirects retired reading routes to the reviewed Packt destinations and verifies ESA's published-book record. Historical citations are not relabelled as literal Packt citations. Python Playwright and Chromium are required for browser checks; `--browser /path/to/chromium` selects an explicit executable.
+
+Review [the current verification record](verification/edition_1371_release.json) and [the edition decisions]({EDITION_CORRECTION_PATH}) before publication. Frozen reports for earlier releases describe those releases only.
+
+"""
+ elif DECEMBER_REVIEW:
+  current_migration=f"""## Rebuild this December release
+
+This v{C['site_version']} package is built by the named December migration in [DECEMBER_UPDATE.md](source/automation/DECEMBER_UPDATE.md). [AGGIORNARE_v13_7.md](AGGIORNARE_v13_7.md) explains how to apply the complete package or the delta to the published repository.
+
+To replay the reviewed changes, run from the complete package root with a clean copy of the pinned v13.6 baseline:
+
+```sh
+python -B source/automation/update_december.py --baseline /path/to/clean-v13.6 --destination .
+python -B source/build_site.py
+python -B source/check_december_navigation.py --baseline /path/to/clean-v13.6 --report verification/december_navigation.json
+```
+
+The migration uses the frozen December review inputs and preserves the existing book editions and literal citations. Its navigation checks use Python Playwright and Chromium; `--browser /path/to/chromium` selects an explicit executable. Review the current [verification record](verification/december_release.json) and migration guide before packaging or publishing.
+
+"""
  readme=f"""# {C['title']}
 
 An independent, source-traceable map of research and practitioner writing about AI-assisted software development, by **Enrico Papalini**. The graph and static catalogues connect publications, topics, engineering practices and book chapters while retaining their evidence limits.
@@ -761,7 +850,7 @@ An independent, source-traceable map of research and practitioner writing about 
 
 The foundation is **[The SE & AI Annotated Bibliography](https://www.sepolimi.com/p/se-ai-annotated-bibliography)**, curated by **Alfonso Fuggetta, Damian Andrew Tamburri and Alessandro Margara**, **Software Engineering @ PoliMi**. Its original 8 October 2026 snapshot contains 193 works. The original classification and annotations are the curators’ contribution. This independent atlas and its editorial extensions do not imply institutional endorsement.
 
-The atlas opens with the current **{COUNTS['W']}-record PoliMi collection**. Additional collections, context and relationship controls are available through the interface. Source IDs and established links remain stable. The [current release notes]({RELEASE_NOTES}) identify additions, corrections, publication status, and the depth of primary-source checks.
+The atlas opens with the current **{COUNTS['W']}-record PoliMi collection**. Additional collections, context and relationship controls are available through the interface. {stability_note} The [current release notes]({RELEASE_NOTES}) identify additions, corrections, publication status, and the depth of primary-source checks.
 
 ## Current catalogues
 
@@ -781,7 +870,7 @@ The **{COUNTS['N']} chapter records** contain concise English summaries, Italian
 
 ## Reviewed book chapters
 
-[Browse the {COUNTS['R']} Packt and ESA chapter records]({collection_file('R') if 'R' in COLS else 'catalogues/volumes.html'}). Each record identifies its parent volume and topics. Related-reading links explain the connection between chapters. The [edition review]({BOOK_REVIEW}) records the sources used. Older self-published loop records remain in the historical catalogue for existing citations.
+[Browse the {COUNTS['R']} Packt and ESA chapter records]({collection_file('R') if 'R' in COLS else 'catalogues/volumes.html'}). Each record identifies its parent volume and topics. Related-reading links explain the connection between chapters. The [edition review]({BOOK_REVIEW}) records the sources used. {edition_note}
 
 ## Book editions and destinations
 
@@ -805,7 +894,7 @@ The Fowler collection credits each article’s actual author and acknowledges **
 
 {C['bio']}
 
-Photo and biography are adapted from the author’s own *Non-Deterministic Loop Engineering* author page. [Photo provenance](source/author_provenance.json) · [About the project](about.html) · [GitHub](https://github.com/popoloni). This project expresses the author’s views, not those of his employers or cited institutions.
+Photo and biography are adapted from author-supplied publication materials, with the original source retained in [Photo provenance](source/author_provenance.json). [About the project](about.html) · [GitHub](https://github.com/popoloni). This project expresses the author’s views, not those of his employers or cited institutions.
 
 ## Publish or update the static site
 
@@ -813,7 +902,7 @@ Copy the package contents to the configured Pages publishing folder, preserving 
 
 No server application, API key, framework or CDN is required. See [DEPLOYMENT.md](DEPLOYMENT.md) for local preview and the complete update procedure.
 
-## Repeat the update
+{current_migration}## {'Routine future updates' if DECEMBER_REVIEW else 'Repeat the update'}
 
 Use `python source/automation/atlas_cli.py` with the sequence **prepare → discover → build → check → package** for routine O/P/F source updates. `prepare` requires the exact full ZIP confirmed as the currently published site and freezes its SHA-256. Complete the generated `review.json` after checking discovered source candidates, then build from those reviewed inputs. Book metadata remains unchanged unless a reviewed manuscript revision is supplied explicitly.
 
@@ -848,7 +937,7 @@ python -m http.server 8000
 
 Open `http://localhost:8000/`. External source links still follow the publisher’s access conditions.
 
-## Repeat an Atlas update
+{current_migration}## {'Routine future Atlas updates' if DECEMBER_REVIEW else 'Repeat an Atlas update'}
 
 Start from the **exact complete ZIP currently published**, or an archive of an explicit published repository commit whose content has been checked against the live site. Record the repository, full commit SHA, archive hash and comparison evidence before starting. The updater freezes the ZIP hash and file inventory, then works on an isolated copy. A previous delta or an unverified moving-branch snapshot is not an update baseline.
 
@@ -943,12 +1032,143 @@ def build_book_release():
  body+='</ul></section>'
  page(path,'Release verification',body)
 
+def build_december_release():
+ """Present the reviewed source delta without changing historical book notes."""
+ if not DECEMBER_REVIEW:return
+ if EDITION_CORRECTION:return # Preserve the frozen v13.7 notes; the current correction has its own page.
+ if str(DECEMBER_REVIEW['release'])!=str(C['site_version']):
+  raise ValueError('December review release does not match the site configuration')
+ added=DECEMBER_REVIEW.get('added',[])
+ revised=DECEMBER_REVIEW.get('revised',[])
+ excluded=DECEMBER_REVIEW.get('excluded',[])
+ added_counts=collections.Counter(item['collection'] for item in added)
+ revised_counts=collections.Counter(item['collection'] for item in revised)
+ coverage=DECEMBER_REVIEW.get('coverage',{})
+ path=RELEASE_NOTES
+ body=heading('December source update',f"Atlas v{C['site_version']} · {SOURCE_REVIEW_DATE}",'New research and practitioner reading, connected to the existing topics, practices and book chapters.')
+ body+='<p>'+str(len(added))+' source records added · '+str(len(revised))+' existing records updated · '+str(len(DECEMBER_REVIEW.get('relations_added',[])))+' editorial relationships added.</p>'
+ body+='<section class="section"><h2>Review scope</h2><div class="table-wrap"><table><thead><tr><th>Collection</th><th>Added</th><th>Updated</th><th>Current records</th></tr></thead><tbody>'
+ for code in ('W','P'):
+  body+='<tr><th>'+link(path,collection_file(code),esc(COLS[code]['title']))+'</th><td>'+str(added_counts[code])+'</td><td>'+str(revised_counts[code])+'</td><td>'+str(COUNTS[code])+'</td></tr>'
+ body+='</tbody></table></div>'
+ polimi=coverage.get('polimi',{})
+ if polimi:
+  body+='<h3>Software Engineering @ PoliMi</h3><p>'
+  if safeurl(polimi.get('url','')):body+=link(path,polimi['url'],'December bulletin ↗',external=True)+'. '
+  if polimi.get('publication_date'):body+='Bulletin publication date: '+esc(polimi['publication_date'])+'. '
+  if polimi.get('coverage_start') and polimi.get('coverage_end'):body+='The bulletin’s coverage window is '+esc(polimi['coverage_start'])+' to '+esc(polimi['coverage_end'])+'. '
+  body+='The bulletin is the discovery source; individual records identify the primary material inspected and distinguish new entries from revised existing works.</p>'
+ pragmatic=coverage.get('pragmatic',{})
+ if pragmatic:
+  body+='<h3>The Pragmatic Engineer</h3><p>'
+  if safeurl(pragmatic.get('url','')):body+=link(path,pragmatic['url'],'Publisher’s source index ↗',external=True)+'. '
+  if pragmatic.get('previous_review_date'):body+='The review resumes after '+esc(pragmatic['previous_review_date'])+'. '
+  body+='Written articles retain their actual bylines. The Pulse and podcast exclusions remain in force; preview access is distinguished from access to a complete article.</p>'
+ body+='<p>Source access and review depth vary by record. Editorial connections explain relevance and comparison; they add reading paths without changing the books’ published citations. Earlier Osmani and Fowler review dates remain attached to those retained records.</p></section>'
+
+ def review_item(item,*,revision=False):
+  sid=item['id']
+  if sid not in BY:raise ValueError('Release review refers to an absent record: '+sid)
+  result='<li><strong>'+link(path,record_file(BY[sid]),esc(sid+' · '+item.get('title',BY[sid]['label'])))+'</strong>'
+  description=item.get('reason') if revision else item.get('summary')
+  if description:result+='<p>'+esc(description)+'</p>'
+  ev=item.get('evidence_review') or {}
+  scope=ev.get('scope') or ev.get('review_scope') or ''
+  access=ev.get('access_state') or ev.get('access') or ''
+  if scope or access:
+   result+='<p class="micro">'+(('<strong>'+esc(access.replace('_',' '))+'.</strong> ') if access else '')+esc(scope)+'</p>'
+  primary=safeurl(ev.get('primary_url') or ev.get('url') or item.get('url',''))
+  if primary:result+='<p class="micro">'+link(path,primary,'Inspected source ↗',external=True)+'</p>'
+  return result+'</li>'
+
+ for code in ('W','P'):
+  items=[item for item in added if item['collection']==code]
+  if items:
+   body+='<section class="section"><h2>Added to '+esc(COLS[code]['title'])+'</h2><ul class="compact-list">'+''.join(review_item(item) for item in items)+'</ul></section>'
+ if revised:
+  body+='<section class="section"><h2>Corrections and revised records</h2><ul class="compact-list">'+''.join(review_item(item,revision=True) for item in revised)+'</ul><p>The review file retains the field-level changes alongside their reasons.</p></section>'
+ topics=DECEMBER_REVIEW.get('topics_added',[])
+ if topics:
+  body+='<section class="section"><h2>New topics</h2><dl>'
+  for topic in topics:
+   body+='<dt>'+link(path,groupfile('topics',topic),esc(topic['label']))+'</dt><dd>'+esc(topic.get('definition',''))+'</dd>'
+  body+='</dl></section>'
+ relationships=collections.Counter(item['relation'] for item in DECEMBER_REVIEW.get('relations_added',[]))
+ body+='<section class="section"><h2>Connected reading</h2><p>Each new record links to its thematic streams and topics. Where the source supports a specific mechanism, its practice classification explains the match; other records retain an explicit scope decision. Chapter recommendations and source comparisons carry an individual rationale.</p><ul>'
+ for relation,count in sorted(relationships.items()):
+  body+='<li>'+esc(relation)+' · '+str(count)+' relationships</li>'
+ body+='</ul><p>'+link(path,'catalogues/reviewed-chapters.html','Packt and ESA chapters')+' · '+link(path,'catalogues/ndse2.html','NDSE2 chapter guides')+' · '+link(path,'catalogues/practice-map.html','Source-to-practice classification')+'</p></section>'
+ if excluded:
+  body+='<section class="section"><h2>Items excluded from this update</h2><p>These are discovery decisions, retained so that omissions and duplicate checks can be reviewed.</p><details><summary>'+str(len(excluded))+' recorded decisions</summary><ul class="compact-list">'
+  for item in excluded:
+   title=esc(item.get('title') or item.get('url',''))
+   destination=safeurl(item.get('url',''))
+   body+='<li><strong>'+(link(path,destination,title,external=True) if destination else title)+'</strong><p>'+esc(item.get('reason',''))+'</p></li>'
+  body+='</ul></details></section>'
+ body+='<div class="actions">'+link(path,DECEMBER_REVIEW_PATH,'Review decisions and relationship rationales','button')+link(path,'verification/report.html','Current release checks','button')+link(path,'downloads.html','Downloads','button')+'</div>'
+ page(path,'December source update',body)
+
+ path='verification/report.html'
+ audit=C.get('release_verification_json','verification/december_release.json')
+ body=heading('Release verification',f"Atlas v{C['site_version']} · {C['build_date']}",'Current release checks and separately labelled historical verification records.')
+ body+='<p>'+link(path,audit,'Open the current release verification record','button primary')+'</p><p>'+link(path,RELEASE_NOTES,'Read the source additions and corrections')+' · '+link(path,DECEMBER_REVIEW_PATH,'Inspect source review decisions and editorial relationships')+'</p>'
+ body+='<section class="section"><h2>Earlier verification</h2><p>The following reports document their named releases. Their dates and findings are preserved separately from the current source update.</p><ul>'
+ body+='<li>'+link(path,'verification/book_release.json','v13.6 book and chapter checks')+' · '+link(path,C.get('book_release_notes','UPDATE_v13_6_20261123.html'),'v13.6 book and chapter release notes')+'</li>'
+ for name in ('structure','browser','reproducibility'):
+  body+='<li>'+link(path,'verification/automation_'+name+'.json','v13.5 '+name+' checks')+'</li>'
+ body+='</ul></section>'
+ page(path,'Release verification',body)
+
+def build_edition_correction_release():
+ """Make the edition correction and cumulative source update independently reviewable."""
+ if not EDITION_CORRECTION:return
+ if str(EDITION_CORRECTION['release'])!=str(C['site_version']):
+  raise ValueError('Edition correction release does not match the site configuration')
+ if ARCHIVED_BOOKS:raise ValueError('The corrected release must not retain an archived loop book')
+ path=RELEASE_NOTES
+ body=heading('Current book editions and source update',f"Atlas v{C['site_version']} · {C['build_date']}",'The Packt loop-engineering edition replaces the self-published book in the current knowledge base. The published ESA book and all December source additions remain connected to the Atlas.')
+ body+='<section class="section"><h2>One current loop-engineering book</h2><p>The Packt edition is represented once, with its own six chapter records. The superseded edition and its ten file and chapter records have been retired from current catalogues and graph exports. Replacement routes keep earlier bookmarks useful without creating duplicate book entities.</p><p>Chapter recommendations, practice links and topic mappings identify the current Packt chapter they refer to. An editorial replacement route does not turn a citation to a different edition into a literal citation to the Packt book.</p></section>'
+ for node_id in ('PUB:PACKT','PUB:ESA'):
+  book=BY[node_id];volume=book['attributes']['volume_id']
+  chapters=sorted((n for n in REVIEWED_CHAPTERS if volume in n['volumes']),key=lambda n:int(n['attributes']['chapter_number']))
+  body+='<section class="section"><h2>'+link(path,record_file(book),esc(book['attributes'].get('title') or book['label']))+'</h2>'+book_actions(path,book)
+  body+='<p>'+str(len(chapters))+' chapter records, connected to their book, topics and related reading.</p><ol>'
+  for chapter in chapters:body+='<li>'+link(path,record_file(chapter),esc(chapter['label']))+'</li>'
+  body+='</ol>'
+  if node_id=='PUB:ESA':
+   evidence=EDITION_CORRECTION.get('esa_verification',{})
+   missions=sum(n['kind']=='book_mission' and n.get('attributes',{}).get('volume_id')==volume for n in D['nodes'])
+   appendices=sum(n['kind']=='book_appendix' and n.get('attributes',{}).get('volume_id')==volume for n in D['nodes'])
+   body+='<p>The published ESA record was verified against the final English PDF and EPUB, production revision '+esc(evidence.get('production_revision',''))+'. The '+str(len(chapters))+' chapters, '+str(missions)+' missions and '+str(appendices)+' appendices retain their verified titles and printed page locators. First publication: '+esc(evidence.get('publication_date',''))+'; production revision: '+esc(evidence.get('production_revision_date',''))+'. The book remains the first edition.</p>'
+  body+='</section>'
+ added=DECEMBER_REVIEW.get('added',[])
+ additions=collections.Counter(item['collection'] for item in added)
+ body+='<section class="section"><h2>December additions included</h2><p>This complete release and the cumulative delta from v13.6 retain all '+str(len(added))+' additions: '+str(additions['W'])+' research records discovered through SEPolimi and '+str(additions['P'])+' Pragmatic Engineer records. The '+str(len(DECEMBER_REVIEW.get('revised',[])))+' corrections to existing sources are also included.</p><p>'+link(path,DECEMBER_RELEASE_NOTES,'Read the December source review and access limits')+' · '+link(path,DECEMBER_REVIEW_PATH,'Inspect every source and relationship decision')+'</p></section>'
+ body+='<section class="section"><h2>Review and publication</h2><p>The edition review records retired identifiers, replacement destinations, affected relationships and the verification of ESA. Frozen notes and reports retain their original release labels.</p><ul>'
+ for target,label in [(EDITION_CORRECTION_PATH,'Edition correction and ESA verification'),('AGGIORNARE_v13_7_1.md','Apply the full package or the cumulative v13.6 delta'),('verification/report.html','Current release verification'),('downloads.html','Current graph and catalogue exports')]:
+  body+='<li>'+link(path,target,label)+'</li>'
+ body+='</ul></section>'
+ page(path,'Atlas v'+C['site_version']+' · current book editions',body)
+ path='verification/report.html'
+ audit=C.get('release_verification_json','verification/edition_1371_release.json')
+ body=heading('Release verification',f"Atlas v{C['site_version']} · {C['build_date']}",'Current book-edition, source, navigation and cumulative-delta checks.')
+ body+='<p>'+link(path,audit,'Open the current release verification record','button primary')+'</p><p>'+link(path,RELEASE_NOTES,'Read this edition correction')+' · '+link(path,EDITION_CORRECTION_PATH,'Inspect the reviewed replacement decisions')+'</p>'
+ body+='<section class="section"><h2>Detailed checks for this release</h2><ul>'
+ for target,label in [('verification/edition_1371_navigation.json','Current graphs, catalogues, navigation and browser checks'),('verification/edition_1371_independent.json','Independent graph and source audit'),('verification/edition_1371_packaging.json','Clean rebuild and cumulative package checks')]:
+  body+='<li>'+link(path,target,label)+'</li>'
+ body+='</ul></section>'
+ body+='<section class="section"><h2>Earlier verification</h2><p>These reports describe earlier releases and are retained as an audit trail. Their historical edition counts do not describe the current graph.</p><ul>'
+ for target,label in [('verification/december_release.json','v13.7 December source update'),('verification/book_release.json','v13.6 book and chapter update'),('verification/automation_structure.json','v13.5 structural checks'),('verification/automation_browser.json','v13.5 browser checks'),('verification/automation_reproducibility.json','v13.5 reproducibility checks')]:
+  body+='<li>'+link(path,target,label)+'</li>'
+ body+='</ul></section>'
+ page(path,'Release verification',body)
+
 def build():
  # The graph engine is supplied by the audited current source; add only static-site navigation.
  PAGES.clear()
  (ROOT/'assets').mkdir(parents=True,exist_ok=True)
  (ROOT/'assets/books.css').write_text(BOOK_CSS,encoding='utf-8')
- patch=(SOURCE/'atlas_navigation_patch.js').read_text(encoding='utf-8')
+ patch='const atlasRetiredNodeAliases='+jsjson(NODE_ALIASES)+';\nconst atlasRetiredVolumeAliases='+jsjson(VOLUME_ALIASES)+';\n'+(SOURCE/'atlas_navigation_patch.js').read_text(encoding='utf-8')
  marker='buildControls();boardSize();rebuild();'
  patch_start='// ATLAS_STATIC_NAVIGATION_BEGIN'
  patch_end='// ATLAS_STATIC_NAVIGATION_END'
@@ -993,6 +1213,7 @@ def build():
   if code=='B':body+='<p>'+link(path,'catalogues/volumes.html',f'Browse all {len(VOLUMES)} current book records →')+'</p>'
   toolbar=filter_bar(path,len(records),[g for g in VOLUMES if g['id'] in REVIEWED_VOLUMES],'volumes','Book') if code=='R' else filter_bar(path,len(records),D['themes'],practice_mode='source')
   body+=toolbar+'<div class="records"'+(' id="chapter-guides"' if code=='N' else '')+'>'+''.join(record(n,path) for n in records)+'</div>'
+  if code=='B':body+=retired_route_anchors(path,'B')
   page(path,c['title'],body,c['description'],active='NDSE2' if code=='N' else 'Catalogues')
  build_practice_catalogue()
  build_practice_map()
@@ -1001,20 +1222,30 @@ def build():
   path=f'catalogues/{name}.html'
   body=heading(title,'Series practice catalogue',desc)+'<div class="actions">'+link(path,'catalogues/practices.html','Descriptors','button')+link(path,'catalogues/occurrences.html','Occurrences','button')+link(path,f'data/catalogues/{name}.json','JSON','button')+link(path,f'data/catalogues/{name}.csv','CSV','button')+'</div>'
   body+=filter_bar(path,len(records),EARLIER_VOLUMES if name=='occurrences' else None,'volumes','Volume')+'<div class="records">'+''.join(record(n,path) for n in records)+'</div>'
+  if name=='occurrences':body+=retired_route_anchors(path,'OCC:')
   page(path,title,body,desc)
  build_group_pages()
+ build_retired_volume_routes()
  build_landing_pages()
  build_about_page()
  build_attribution()
  build_downloads()
  write_readme_and_deployment()
  build_book_release()
+ build_december_release()
+ build_edition_correction_release()
  date=tuple(int(part) for part in C['build_date'][:10].split('-'))+(0,0,0)
  with zipfile.ZipFile(ROOT/'data/catalogue-data.zip','w',compression=zipfile.ZIP_DEFLATED,compresslevel=9) as archive:
   extra_data=[ROOT/'data/practice_links.json',ROOT/'data/practice_coverage.json'] if PRACTICE_LINKS.enabled else []
   if C.get('book_revision_json'):
    info=zipfile.ZipInfo('books/'+Path(BOOK_REVIEW).name,date_time=date);info.external_attr=0o644<<16
    archive.writestr(info,(ROOT/BOOK_REVIEW).read_bytes(),compress_type=zipfile.ZIP_DEFLATED,compresslevel=9)
+  if DECEMBER_REVIEW:
+   info=zipfile.ZipInfo('reviews/'+Path(DECEMBER_REVIEW_PATH).name,date_time=date);info.external_attr=0o644<<16
+   archive.writestr(info,(ROOT/DECEMBER_REVIEW_PATH).read_bytes(),compress_type=zipfile.ZIP_DEFLATED,compresslevel=9)
+  if EDITION_CORRECTION:
+   info=zipfile.ZipInfo('reviews/'+Path(EDITION_CORRECTION_PATH).name,date_time=date);info.external_attr=0o644<<16
+   archive.writestr(info,(ROOT/EDITION_CORRECTION_PATH).read_bytes(),compress_type=zipfile.ZIP_DEFLATED,compresslevel=9)
   for item in sorted(list((ROOT/'data/catalogues').glob('*'))+list((ROOT/'data/originals').glob('*'))+extra_data):
    if not item.is_file():continue
    info=zipfile.ZipInfo(item.relative_to(ROOT/'data').as_posix(),date_time=date)

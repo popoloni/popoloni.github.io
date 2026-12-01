@@ -1,0 +1,276 @@
+{
+  "release": "13.7",
+  "reviewed_on": "2026-12-01",
+  "exports": [
+    {
+      "name": "Raw JSON reconstructs every current display node and raw attribute",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Raw JSON reconstructs every keyed edge, endpoint, family and attribute",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "GraphML preserves all current graph, node, edge and mixed-key data",
+      "passed": true,
+      "details": {
+        "nodes": 2062,
+        "edges": 15800,
+        "errors": []
+      }
+    },
+    {
+      "name": "Payload metadata contains the current GraphML SHA-256",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Current graph template contains the canonical payload",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "Published graph page contains the canonical payload",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "W JSON catalogue has every current record",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "W CSV catalogue has every current record",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "W current source annotations agree with the JSON export",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "O JSON catalogue has every current record",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "O CSV catalogue has every current record",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "P JSON catalogue has every current record",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "P CSV catalogue has every current record",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "P current source annotations agree with the JSON export",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "F JSON catalogue has every current record",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "F CSV catalogue has every current record",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "B JSON catalogue has every current record",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "B CSV catalogue has every current record",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "N JSON catalogue has every current record",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "N CSV catalogue has every current record",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "R JSON catalogue has every current record",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "R CSV catalogue has every current record",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PAT JSON catalogue has every current record",
+      "passed": true,
+      "details": null
+    },
+    {
+      "name": "PAT CSV catalogue has every current record",
+      "passed": true,
+      "details": null
+    }
+  ],
+  "clean_rebuild": {
+    "passed": true,
+    "compared_generated_files": 131,
+    "method": "Clean v13.6 files plus only the reviewed input and changed generator scripts; no current graph or generated page copied into the replay.",
+    "overlay_inputs": [
+      "source/automation/update_december.py",
+      "source/build_site.py",
+      "source/automation/build_site.py",
+      "source/practice_links_ui.py",
+      "source/automation/practice_links_ui.py",
+      "source/december_review.json"
+    ],
+    "output_sha256": {
+      "ATTRIBUTION.md": "7e425049808aba60b72c82962d00f58d3f788c57e1ad34f6360b320bedb48412",
+      "DEPLOYMENT.md": "aed7cd11003eb059c5d4334ca91a6e318581224b5c61cfa7ecba483b61f36534",
+      "README.md": "6b6df25e7e26495dea443c59e7dc4b8757b143d499a2907e73e2c939c393bd0f",
+      "UPDATE_v13_7_20261201.html": "a09935d93f49f77f6261cc25351e0e3b7b7071eda7923757b45862769620897d",
+      "about.html": "0815a68c528c8ed2abc99a7ca571714f86858bf335a307d17f08adf98323e479",
+      "assets/books.css": "95dfbca7bcd3f79b10e42dafbfdee1f39efcbcb4bdc1af2ef6dd28053b9dbc0e",
+      "attribution.html": "c78dfcfd9aa5b45b08c91387b38872c8485dc49ae601c164e0c1bcb45c09a803",
+      "catalogues/books.html": "ff25677d03c26b11ab906cf742a14012454c67c8e55c34f2c143db8ee6faea7d",
+      "catalogues/chapters.html": "ea488bb856972a453f90baf0a52791725d7416011ac580122645cc17a5737072",
+      "catalogues/chapters/c01.html": "3c6e51725336b77d003c5aa1fa44a85d0b99712690c2453abb37deece3405af6",
+      "catalogues/chapters/c02.html": "99567dac1e5409f5ba96bc9aa34b59adfc2ae42250351d66576a8922f2a53233",
+      "catalogues/chapters/c03.html": "34602b9df60c843d410ce8dec7acb12ae33576cc3cef14d0d8c5d89290cc2b3b",
+      "catalogues/chapters/c04.html": "25214b693267130b86c455a776f4be26ddf9deae9006516f5bce3277da0b4c4d",
+      "catalogues/chapters/c05.html": "26f1cb18e54c7509688db92bb5918b98cdc3b138421db5daa8117ed0797345f3",
+      "catalogues/chapters/c06.html": "1ffcd584c925a0b40329c887c1d822f360df15106e3de0e8f2be2f0683296200",
+      "catalogues/chapters/c07.html": "0fa2679a309c5d555df81b15d9008a17014d9160ec13b9487db0e87f4d30a74d",
+      "catalogues/chapters/c08.html": "79962ccda2154439cb2952dac1bbf9b92716216312ae944e174fda01cc5da9ec",
+      "catalogues/chapters/c09.html": "c630c414695f35905baba40defda2a2c7ac82a3c365f85b680fad41152003c82",
+      "catalogues/chapters/c10.html": "43a8e806f13fc4db38efff91ea236e481484ba000e87ea73ec238220a92428fa",
+      "catalogues/chapters/c11.html": "afca536a4d5eabdaa18a2cd01940aee231413a5d8cfb8dfd0ba156bb66efc30d",
+      "catalogues/chapters/c12.html": "920e083ac342e9713bab9cd3538693d7e43ba4a19cd2e4023dde232ce2707d51",
+      "catalogues/chapters/c13.html": "fe912dd38085526e92de81648298dd2512c91d5227a607ff849113bcf142555c",
+      "catalogues/fowler.html": "244865ac82a3796b00603bb51489d8a5a0531051d6170ab92f2785de677b80c6",
+      "catalogues/index.html": "eb5bbd4bc7d742d88e70be652158000595b5982877a274ac93baf14fa5d0e7ed",
+      "catalogues/ndse2.html": "2c61d2a91c653e3115c4185d2d8817f20a720af58f0346080629eb89ae697c6f",
+      "catalogues/occurrences.html": "0d3a23407840db4c5e45332045fe485af3cb13eb57586e15dfb51565f250f43b",
+      "catalogues/osmani.html": "91b255fbaad31ba548c42cda8eee77a47c284c631740573f3d1c676d0facd654",
+      "catalogues/polimi.html": "31f5e04b95b7c32c2167a06f7ccc5ab0362feaab6032718f9699aac63f3af9ca",
+      "catalogues/practice-map.html": "84a0c1f0e10fb0db71f28fcc35dcc22c5b6168cd715307001756e4115a27e2b7",
+      "catalogues/practices.html": "6dc0bd9c66997f9a76c0f772c6ded686c15384169101e58636104df516718d44",
+      "catalogues/pragmatic-engineer.html": "9576df3f3885cc9e92164ef8db45bb99dd1248c58e1852ce711d83b6d5fe4a58",
+      "catalogues/reviewed-chapters.html": "d5dfc7178c72d7294b553b5cc4e6a1a5e028d2f216bc44c9d3af655fd43d15db",
+      "catalogues/streams.html": "284f0f3442ee4d81d2384f6f214c0e1b59b8ed53e646289f2cbd9c68868a6c86",
+      "catalogues/streams/code-quality-security.html": "cbfdfb1d5e213bbe2e8af0204f17b5d3f5ff703ed021c8d53ba74e9acbcaa309",
+      "catalogues/streams/economics.html": "dcb00d19973bcc20c19fec33c7a9c6f98464acb3e7f0050d73d587789c303e2e",
+      "catalogues/streams/engineering-structure.html": "db49ce39a772ef6e5f4bc7fd4953f5e34f95db8b87dd8822016e3e2688cb0ae6",
+      "catalogues/streams/jobs-roles.html": "a8f9ff08a6893523be0f1cfdfc605eb580f3f9404c35b7a292da2389b68e6e37",
+      "catalogues/streams/productivity.html": "fd7510382375abbe508aa8d0044a02cdfffa84f2a389b08408d8ce7ce16d545b",
+      "catalogues/streams/skills-learning.html": "63576d9df439b63d0f0dad5eb4d533758cb2fe3089fdb8b89ef05cb9d68a539e",
+      "catalogues/streams/system-knowledge-memory.html": "2e91c09cdaf0444aef0fbf5c2469f2362402a76088820c1108b6d12068d7f35c",
+      "catalogues/streams/verification-review.html": "62eaf560d25721a0b6bab42bc70f0513f705a99ff81e40125862f1218cace803",
+      "catalogues/streams/what-agents-can-do.html": "e17c68d5092e68fbc16287e16444efb7e03d21d36139190edd50fcfaee154935",
+      "catalogues/topics.html": "d1a4fd93c03ff9b2f0c63cfe3e06059953312b20e917f4dd17712b793fb2c7a0",
+      "catalogues/topics/agent-context-and-persistent-memory.html": "75a7fef88149361e70f3ec2eed49c7a1968dc08de51c510b209b6ffb277afe5d",
+      "catalogues/topics/agent-failure-and-escalation.html": "25c35f8cfea22fd8f16d4a3ba581e26ee681c718af1f615c353036ac4e566e1e",
+      "catalogues/topics/agent-instructions-and-conformance.html": "a4e6af41e5063fd52c19a2dadb40e8c7436806440f32b2545bea4f78d2e4c483",
+      "catalogues/topics/ai-as-reviewer.html": "cc429b9969570b2d9c1e434e8d8020aed7092b35ae023d66bc3842484653336d",
+      "catalogues/topics/architecture-and-modularity.html": "3e5180eb128fe44e601bace4165c93f2c2bc80bcb565498b72112603b08bed65",
+      "catalogues/topics/automation-bias-and-trust.html": "a1a63c47fedd56e7fe441cb64b90022d3613071b57f3a02745975b91d0bb3d84",
+      "catalogues/topics/benchmarks-and-construct-validity.html": "526c8e2e22ab8f9e3c9614ad6264bfde5c6aa4bc020c1d66ac2c2987d649561a",
+      "catalogues/topics/code-reuse-and-duplication.html": "df682e678aa026c84e8f9a4ac7eeee4bf225b0a3a4493f2c0e0a024b0015a6e5",
+      "catalogues/topics/cognitive-offloading-and-skill-debt.html": "e9719e775ac1a9a15a86f868226fad6a7fefd909856aa8f92d1b98989d17204b",
+      "catalogues/topics/compatibility-replay-and-decision-history.html": "da0dcfe9abe2dc49e43a2867e458c550120674cbc6078a75d91ce271a8e2791a",
+      "catalogues/topics/concurrency-and-idempotency.html": "40a3bedda00297dcb939782b269ab331357d49310995e333f66f10d5f00bbd61",
+      "catalogues/topics/controlled-productivity-evidence.html": "bfc1e1ee23e9b0c8d84c382dde9f1aa84222196c3e04c280aeb68dcc1bd4387e",
+      "catalogues/topics/dataset-provenance-and-dependency.html": "57ab834bdad14f2517abbab5adb3b2e441bf7d2f8f8071609c998e12760267f2",
+      "catalogues/topics/delegated-authority-and-action-budgets.html": "38c814a599cd7665278b85709f843faf0748a7e6f81677dd95aee6dc0507258b",
+      "catalogues/topics/dependencies-and-agent-supply-chain.html": "47176c54430ea57574466c235f8e131b022de64fd1af2a15ccb70b5866fbd349",
+      "catalogues/topics/developer-workflow-and-adoption.html": "d35ae843fe33eeec76765d8380e0ecf312a9103098369d344d597b951dd21d90",
+      "catalogues/topics/economic-costs-and-return.html": "ac2a3da7a6927f83e88bdbc855c7ae138ba8a2a62521d79fe6ce8a5b861e36be",
+      "catalogues/topics/employment-and-early-career-roles.html": "7399bb5fc219b2f64f87334fae5b12078b64bc41fd370395333d44c07c1a1257",
+      "catalogues/topics/evaluation-methodology-and-baselines.html": "b545490964ff0f1640c8c8fea31b58f3275a57a9c6712eea4bae29dd865c2267",
+      "catalogues/topics/expect-delegate-observe-decide-edod.html": "6395e3a3e8510a32521742743e57ae42914d8ab8879cd18df5e16da0660679bb",
+      "catalogues/topics/human-agent-collaboration.html": "1a80244360867e140a3537e9465d65d7fe83decdadfe5bb0320b39b31d4b15e3",
+      "catalogues/topics/human-cognitive-load.html": "b55a8c0987ea35962d9eefb6f23a875452e4cce0cb8344bf7678e246df6e45eb",
+      "catalogues/topics/independent-verification-and-oracles.html": "02f33eb283290f3346094d7843deafce4ec72d565614022535cedda2b31f1f06",
+      "catalogues/topics/inference-serving-and-runtime-efficiency.html": "e035f353911251ad52e226cbb0d9a3bebf505ee4ffa17cf45c06676f6f5a48d8",
+      "catalogues/topics/long-running-agent-execution.html": "979764d5b4c092ddc8b608e09be0bb0f5ebb7beb30c5ba62b99573d522192950",
+      "catalogues/topics/onboarding-and-developer-fluency.html": "e2680a74dcd7de27b72625a06111eeeedaedd2b4742b7f92c77a8d603d193cf6",
+      "catalogues/topics/operational-diagnosis-and-recovery.html": "ca976d65835650a4b2d04f086ebd5400ec4541d03400251e65f632f138107f74",
+      "catalogues/topics/output-versus-shipped-value.html": "004ad4e8b3f50b094c4bad0ef312dfc72f08da5326a52d20aacc1e76f552af97",
+      "catalogues/topics/ownership-and-knowledge-transfer.html": "db3eca43817e54989794fdc82a63e4ade39062e37b9799d0a6d607e89d4fcb98",
+      "catalogues/topics/prompt-injection-and-malicious-tools.html": "0dc4a7cc10a6c8f6a5d5083b0d7c7c92fb2883bf77e83536411e8113ff53019b",
+      "catalogues/topics/remote-work-and-apprenticeship.html": "d63ad0850b877d367c8e7a2ca7041dce9dce9ca1de2281f4b4e0c6d139c207ba",
+      "catalogues/topics/review-capacity-and-maintainers.html": "f543d7f3a2b013de6765dd6461650a7381438b5454dee4b8fcc98184e756b1c2",
+      "catalogues/topics/skills-formation-and-teaching.html": "ba8af6e906a37f83a84ff9f8407f3fd2777c35644320cb5244e576e45e9307ee",
+      "catalogues/topics/specifications-and-governance.html": "6000e69dd92e5ae790860ea55f80195cbc057edcb138985ce9a271df1d3b6a06",
+      "catalogues/topics/system-understanding-and-rationale.html": "97c0bf2f14dedea48752b9483e634d55370fc20a96ed008b097c3630604bff7c",
+      "catalogues/topics/technical-debt-and-complexity.html": "3f852ac2d40ed30ebdf99d45d8ed4a32ce4bd30187cc8002b1adc2afa8217a40",
+      "catalogues/topics/vulnerability-and-secure-code.html": "3b76c6e651259c434cc279dca1451b2fd80997457d6dc2c8604de336dabac42e",
+      "catalogues/volumes.html": "d2cf0780e7848309a0219ae5fc3c04671460b1871ce99e420884080d4f09645a",
+      "catalogues/volumes/v01.html": "ea341c53dc6b9e38c6991745c7296af191e44cc42d63df6b03d7f87bad8367af",
+      "catalogues/volumes/v02.html": "9c9c62a3d081dfae885c043ce0824fb019f3d7a2981d309dca05ce75f756fd80",
+      "catalogues/volumes/v03.html": "2c5a804421c23d5caede312e50fa0773d544385a443066170934293bb1440d46",
+      "catalogues/volumes/v04.html": "f2a31a7d0741aaac5cbd3beecdd4427edb7cdf889b963f61f33758d6f2b7d7c3",
+      "catalogues/volumes/v05-h.html": "0412e189fa48115a76296a35860f9571d88cd8c31488ad0a15268698cb7a36ff",
+      "catalogues/volumes/v05.html": "069bf6776d6582bc5a5bf3b62fbad42982ab8c32a67acd459fff7433b0bfd0b0",
+      "catalogues/volumes/v06.html": "596b6bc1014ab63c86b7968bf7c23fe5429115a30f555526d698a3194bc38046",
+      "catalogues/volumes/v07.html": "3ee0b97db1e95eb326774499379a488cc0750b76b6931dfde5cdb9953085445c",
+      "data/catalogue-data.zip": "13346b145858f2fdcd4cb5968a3bf8aaada2e7c98adaf3c8e35d8bbc0a48356e",
+      "data/catalogues/all-sources.csv": "88d9d7e7d84fc2afa30d98d76c7674caa373e87c9d909c1460e8f81407f767f4",
+      "data/catalogues/all-sources.json": "6931e34b09a3035e4429bcda36a5018b5cda748de4c1f8ca2125aeda262a9035",
+      "data/catalogues/books.csv": "c8543355e5d49847405f8ea62a4ceea42b5e8ab18b2a19e1038b2ddeabc71b29",
+      "data/catalogues/books.json": "06e67d8af3ea9ab7041ddd12f14b7287aedc9a98d475705e4639c95a89dddf43",
+      "data/catalogues/fowler.csv": "2327ed95c03d590e84c303da005673455889a9529d7d9ea3c5ca471edc86cc40",
+      "data/catalogues/fowler.json": "22095a6656183bc5162e4fdaa5e5388cc7386e6abc8cfb2751d43b140c76162d",
+      "data/catalogues/ndse2-chapter-citations.json": "787d2516ac6f82c9b49462cacbb36801b4211bfddb6d585764740df97c21b1fb",
+      "data/catalogues/ndse2-citation-occurrences.csv": "b7c18ece5c1d48407b0fd96cfc1478e0ac2fedc44e100817075d067a4c875280",
+      "data/catalogues/ndse2-sections.json": "12819e9b0b11330ccb5892eae7d657f19d88924bbf36370d619b28b51349ba0b",
+      "data/catalogues/ndse2.csv": "a02dea4680437ea6ace00a45a414de286d38da106d31f734c5f582784bca2850",
+      "data/catalogues/ndse2.json": "46971089bbc1127f9290d674699d309fa7b259fbe8f9f54d54feeae6b5afaa81",
+      "data/catalogues/occurrences.csv": "54751922ac2c0cdb9f23b8baea923ee6f010ac05be45d1216e9225aeccf55a0d",
+      "data/catalogues/occurrences.json": "70a1a24fbc824e32e6e4188dde3917a3bfc56251aa8d7bf5e3840595130b68a2",
+      "data/catalogues/osmani.csv": "ff7c0279e405b7537439120ded5d03878fa681a744ec772f9d1d26e60f7b45bc",
+      "data/catalogues/osmani.json": "959a95114fdbdd8b4e71a27407d92f05d22b5d4ff552d1217183a4762d75cc6e",
+      "data/catalogues/polimi.csv": "528d1342c5451e672f20799437fe398448c06a1221d713a9d4aeed25058d348b",
+      "data/catalogues/polimi.json": "fd4a3661e9fa40b1876f5ab2824210539f4f6ceb8259f4216f6aafcd27e728c1",
+      "data/catalogues/practice-families.csv": "0119ebee7bbc82050a470bcfaf1e22eddba0255accd54725fc469f20aa56efb2",
+      "data/catalogues/practice-families.json": "557204aea040803aa076e2dd6ea5863c663aaf3a9a09b167c2bfb2f767be3b3e",
+      "data/catalogues/practices.csv": "d85c37da5b296368c5a98ceb5553e607252d11449321ebe5ff68db6da8d4fa0e",
+      "data/catalogues/practices.json": "ca9d9ec071f47b6bb355aaa519a5ed79d853eed364d04f6e3d8936b95b27c366",
+      "data/catalogues/pragmatic-engineer.csv": "1ee6e1be07018928edb3593e71b269dab16c62d15d91400bd45fcbf74e28965d",
+      "data/catalogues/pragmatic-engineer.json": "6de720daca852801259f72df880451fb9620c212f7b14abd9a8fcb3fd3ffd71f",
+      "data/catalogues/published-books.csv": "d19d3700b072e185dcb434944af82c1921c67481a719b77b6d56f896c0ba6f28",
+      "data/catalogues/published-books.json": "c34de06eb7ac5a927a7d27c8b5f70bcfd5c0f1f78196bf00cf0f182fc0ffa760",
+      "data/catalogues/reviewed-chapters.csv": "2c17af9fafce25152faa383bbcb5eba2359c0fb2b7b1bcd0f8709e20b3dbd659",
+      "data/catalogues/reviewed-chapters.json": "33aeb598aaa9f9985a8c03260d3a53f759589141d2d65506fb9d0fe4be9a93fb",
+      "data/graph/atlas_payload_current.json": "877f6b6718267226827ba5ca4f9016be146ba1e57f1edd23b2217eebcb9bf06d",
+      "data/graph/knowledge_graph_current.graphml": "ab7cbe8b3c744a7835422cad1eed2cfb1cf0944f7d2971cecec72c9682bdfbab",
+      "data/graph/knowledge_graph_current.json": "3527c9d6a451a3a311588913b354c36b015f1bb81a6efde8139a46d8613b40fe",
+      "data/practice_coverage.json": "f697d4021a3c51abbd1a9afe775964b3bbae45388e69b7af7ee98ad7fb132931",
+      "data/practice_links.json": "744786d396fc0f43f68b7a727229bd00a543b5ea694ff31c70b188bb2eb8ce4c",
+      "downloads.html": "8e5ee6f746b69c03a215cd515de22ca427b35f46f9507db17991e6359baf6216",
+      "index.html": "c6e9a66a0253cf230be2a49c3446a1ec01502e9afc1e738becef6cec96b5d0ac",
+      "knowledge-atlas.html": "828cd2a34f30209b874459bbc88deb59395929b306069e79652b26ca9c79537d",
+      "source/atlas_current.html": "7b671ff04363b803ac6bef25a91bfbec7c0c7a92c59d1eb2da720f1e4434adfe",
+      "source/build_summary.json": "fd412155dcf3fef699970cf598d429222b3efb409d5789490a5226df0e5929cc",
+      "source/page_inventory.json": "0c81e6b0c2519c29002f5f55b3717e867a1c4d8ffc7d91384b4587ec86d34d54",
+      "source/site_config.json": "ccc0e95e7f09580ea9f21309191f62caf0334283b6a71a48368e5d168743ac78",
+      "swe_knowledge_graph.html": "19b630da1c7eb4af194a31b93be1bba6c5c3f4a4723cbda22f61ed285cbec7bb",
+      "verification/report.html": "04c9d894cf8b950aead5e05bcf9cb6071f393c772522c29982e980cce74543a1"
+    }
+  }
+}
